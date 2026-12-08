@@ -119,8 +119,7 @@ test.describe("navigation", () => {
     await nav.getByRole("button", { name: "Learn" }).click();
     await nav.getByRole("link", { name: "How it works" }).click();
     await expect(page).toHaveURL(/\/how-it-works$/);
-    const footer = page.getByRole("contentinfo");
-    await expect(footer.getByRole("link", { name: "Sources" })).toBeVisible();
+    await expect(page.getByRole("contentinfo").getByRole("link")).toHaveCount(0);
   });
 });
 
