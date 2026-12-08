@@ -42,7 +42,9 @@ describe("indexing configuration", () => {
     expect(site.pageMetadata("/jobs").alternates?.canonical).toBe("/jobs");
     const { default: sitemap } = await import("@/app/sitemap");
     const entries = sitemap();
-    const expected = GUIDE_PAGES.length + 2 + BLOG_POSTS.length + WILD_PROJECTS.length;
+    const { NAV_PAGES } = await import("@/data/navigation");
+    const { BOTS, CONNECTORS } = await import("@/lib/content/generated");
+    const expected = NAV_PAGES.length + BLOG_POSTS.length + WILD_PROJECTS.length + BOTS.length + CONNECTORS.length;
     expect(entries).toHaveLength(expected);
     expect(entries.every((entry) => entry.url.startsWith("https://guide.test/"))).toBe(true);
     expect(entries.some((e) => e.url.endsWith("/blog"))).toBe(true);

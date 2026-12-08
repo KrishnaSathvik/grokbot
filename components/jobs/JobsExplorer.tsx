@@ -112,7 +112,7 @@ export function JobsExplorer({ jobs }: { jobs: Job[] }) {
             <p className="eyebrow text-muted">Not sure where to start?</p>
             <h3 className="mt-2 text-[clamp(1.5rem,2.5vw,1.75rem)]">Good first jobs</h3>
             <p className="mt-2 max-w-[60ch] text-[16.5px] text-muted">
-              Repeatable, easy to check, and nothing sends, pays or deletes. Six this guide would pick first.
+              Repeatable, easy to check, and nothing sends, pays or deletes.
             </p>
             <div className={`${grid} mt-6`}>
               {STARTER_JOBS.map((j) => (

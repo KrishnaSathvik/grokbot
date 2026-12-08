@@ -5,7 +5,7 @@ import { METHODOLOGY } from "@/data/sources";
 export function Methodology() {
   return (
     <Section id="methodology" tone="wash">
-      <SectionHead id="methodology" label="Methodology" title="How the guide tells them apart">
+      <SectionHead id="methodology" label="How this guide works" title="Facts and advice">
         <dl className="mt-8 max-w-[920px] border-t border-rule">
           {METHODOLOGY.map((m) => (
             <div key={m.title} className="grid grid-cols-1 gap-2 border-b border-rule py-6 md:grid-cols-[minmax(11rem,30%)_minmax(0,1fr)] md:gap-x-7">
@@ -15,8 +15,7 @@ export function Methodology() {
           ))}
         </dl>
         <p className="mt-8 max-w-[60ch] text-[15px] leading-[1.55] text-muted">
-          Not affiliated with xAI. The avatar engine here is an independent implementation; the product&rsquo;s own avatars
-          may differ in detail.
+          Not affiliated with SpaceXSI.
         </p>
       </SectionHead>
     </Section>

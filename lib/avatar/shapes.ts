@@ -20,6 +20,28 @@ export const SHAPES: readonly ShapeEntry[] = [
 
 export const SHAPE_IDS = SHAPES.map((s) => s.id) as AvatarShape[];
 
+/**
+ * Extra silhouettes named after the shape vocabulary in the official Bot
+ * Marketplace data. They are this guide's procedural approximations, drawn
+ * from the name alone, not traced from official artwork.
+ */
+export const EXTENDED_SHAPES: readonly ShapeEntry[] = [
+  { id: "tablet", name: "Tablet" },
+  { id: "blob", name: "Blob" },
+  { id: "shield", name: "Shield" },
+  { id: "wedge", name: "Wedge" },
+  { id: "crystal", name: "Crystal" },
+  { id: "gem", name: "Gem" },
+  { id: "leaf", name: "Leaf" },
+  { id: "dome", name: "Dome" },
+  { id: "cylinder", name: "Cylinder" },
+  { id: "bean", name: "Bean" },
+  { id: "arch", name: "Arch" },
+  { id: "egg", name: "Egg" },
+] as const;
+
+export const ALL_SHAPES: readonly ShapeEntry[] = [...SHAPES, ...EXTENDED_SHAPES];
+
 /** Angle (radians, SVG orientation: 0 = right, +π/2 = down) for sample i. */
 export function sampleAngle(i: number): number {
   return (i / SAMPLE_COUNT) * TAU;
@@ -138,6 +160,82 @@ export const droplet = () =>
     }),
   );
 
+/** Radius of an axis-aligned superellipse with half-width a and half-height b. */
+export function superRectRadius(theta: number, a: number, b: number, n: number): number {
+  const c = Math.abs(Math.cos(theta)) / a;
+  const s = Math.abs(Math.sin(theta)) / b;
+  return Math.pow(Math.pow(c, n) + Math.pow(s, n), -1 / n);
+}
+
+export const tablet = () => normalizeProfile(profileFrom((t) => superRectRadius(t, 0.78, 1, 6)));
+
+export const blob = () =>
+  normalizeProfile(
+    profileFrom((t) => 1 + 0.09 * Math.cos(2 * t + 1.2) + 0.07 * Math.cos(3 * t + 0.4) + 0.045 * Math.cos(4 * t - 0.9)),
+  );
+
+export const shield = () =>
+  normalizeProfile(
+    profileFrom((t) => {
+      const base = superRectRadius(t, 0.92, 0.92, 5);
+      const down = Math.sin(t); // 1 at the bottom
+      if (down <= 0) return base;
+      // Taper the lower half towards a rounded point.
+      const taper = 1 - 0.42 * Math.pow(down, 1.4) * Math.pow(Math.abs(Math.cos(t)), 0.7);
+      return base * taper * (1 + 0.16 * Math.pow(down, 8));
+    }),
+  );
+
+export const wedge = () =>
+  normalizeProfile(smoothProfile(profileFrom((t) => polygonRadius(t, 3, Math.PI / 2) * (1 + 0.05 * Math.sin(t))), 4, 2));
+
+export const crystal = () =>
+  normalizeProfile(
+    smoothProfile(
+      profileFrom((t) => {
+        // A hexagon stretched vertically: scale the angle's vertical component.
+        const x = Math.cos(t);
+        const y = Math.sin(t) / 1.25;
+        const tt = Math.atan2(y, x);
+        const r = polygonRadius(tt, 6, -Math.PI / 2);
+        return r * Math.hypot(x, y * 1.25) / Math.hypot(x, y);
+      }),
+      1,
+      1,
+    ),
+  );
+
+export const gem = () => normalizeProfile(smoothProfile(profileFrom((t) => polygonRadius(t, 5, Math.PI / 2)), 1, 1));
+
+export const leaf = () =>
+  normalizeProfile(profileFrom((t) => 0.7 + 0.3 * Math.pow(Math.abs(Math.cos(t + Math.PI / 4)), 0.55)));
+
+export const dome = () =>
+  normalizeProfile(
+    profileFrom((t) => {
+      const down = Math.sin(t);
+      if (down <= 0) return 1;
+      // Flat base at y = 0.6, with softened corners.
+      return Math.min(1, 0.6 / Math.max(down, 1e-6)) * (1 - 0.06 * Math.pow(Math.abs(Math.cos(t)), 8));
+    }),
+  );
+
+export const cylinder = () => normalizeProfile(profileFrom((t) => superRectRadius(t, 0.7, 1, 5)));
+
+export const bean = () =>
+  normalizeProfile(
+    profileFrom((t) => {
+      const up = -Math.sin(t);
+      const indent = up > 0 ? 0.2 * Math.pow(up, 6) : 0;
+      return superRectRadius(t, 1, 0.78, 2.2) * (1 - indent);
+    }),
+  );
+
+export const arch = () =>
+  normalizeProfile(
+    profileFrom((t) => (Math.sin(t) < 0 ? superRectRadius(t, 0.82, 1, 2) : superRectRadius(t, 0.82, 0.82, 8))),
+  );
+
 const builders: Record<AvatarShape, () => RadialProfile> = {
   circle,
   pebble,
@@ -147,6 +245,18 @@ const builders: Record<AvatarShape, () => RadialProfile> = {
   hexagon,
   cloud,
   droplet,
+  tablet,
+  blob,
+  shield,
+  wedge,
+  crystal,
+  gem,
+  leaf,
+  dome,
+  cylinder,
+  bean,
+  arch,
+  egg: () => egg(),
 };
 
 const cache = new Map<AvatarShape, RadialProfile>();

@@ -84,17 +84,70 @@ export interface SecondaryPage {
   label: string;
 }
 
-/** Shown in the desktop header after the guide pillars. */
-export const HEADER_EXTRA: SecondaryPage[] = [
-  { href: "/blog", label: "Blog" },
-  { href: "/in-the-wild", label: "In the wild" },
+export interface NavGroup {
+  id: "learn" | "explore" | "resources" | "updates";
+  label: string;
+  pages: SecondaryPage[];
+}
+
+/**
+ * The site's grouped navigation: desktop dropdowns, the mobile menu and the
+ * footer all read from here. Every page appears in exactly one group.
+ */
+export const NAV_GROUPS: NavGroup[] = [
+  {
+    id: "learn",
+    label: "Learn",
+    pages: [
+      { href: "/", label: "Overview" },
+      { href: "/how-it-works", label: "How it works" },
+      { href: "/getting-started", label: "Getting started" },
+      { href: "/features", label: "Features" },
+      { href: "/pricing", label: "Pricing" },
+      { href: "/trust-and-cost", label: "Trust & cost" },
+      { href: "/compare", label: "Compare" },
+      { href: "/glossary", label: "Glossary" },
+    ],
+  },
+  {
+    id: "explore",
+    label: "Explore",
+    pages: [
+      { href: "/bots", label: "Bot directory" },
+      { href: "/plugins", label: "Plugins & connectors" },
+      { href: "/jobs", label: "Jobs" },
+      { href: "/skills", label: "Skill recipes" },
+      { href: "/routines", label: "Routine recipes" },
+      { href: "/collections", label: "Collections" },
+      { href: "/avatar-system", label: "Avatar system" },
+    ],
+  },
+  {
+    id: "resources",
+    label: "Resources",
+    pages: [
+      { href: "/team-bots", label: "Team Bots" },
+      { href: "/pages", label: "Pages" },
+      { href: "/templates", label: "Templates" },
+      { href: "/security", label: "Security" },
+      { href: "/troubleshooting", label: "Troubleshooting" },
+      { href: "/developers", label: "Developers" },
+      { href: "/sources", label: "Sources" },
+    ],
+  },
+  {
+    id: "updates",
+    label: "Stay updated",
+    pages: [
+      { href: "/whats-new", label: "What’s new" },
+      { href: "/changelog", label: "Changelog" },
+      { href: "/blog", label: "Blog" },
+      { href: "/in-the-wild", label: "In the wild" },
+    ],
+  },
 ];
 
-/** Mobile menu extras: discovery + Sources. */
-export const SECONDARY_PAGES: SecondaryPage[] = [
-  ...HEADER_EXTRA,
-  ...FOOTER_PAGES.map((p) => ({ href: p.href, label: p.label })),
-];
+export const NAV_PAGES: SecondaryPage[] = NAV_GROUPS.flatMap((g) => g.pages);
 
 export function guidePage(href: string): GuidePage {
   const page = GUIDE_PAGES.find((p) => p.href === href);

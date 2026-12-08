@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Section } from "@/components/layout/Section";
 import { SectionHead } from "@/components/layout/SectionHead";
 
@@ -6,9 +7,10 @@ const ITEMS = [
     title: "It works on a cloud computer",
     body: (
       <>
-        Always switched on, out in the cloud. It stays logged into your accounts between jobs, so it picks up where it
-        left off instead of starting cold. Every helper on your account shares that computer, and each one gets its own
-        screen on it.
+        A persistent computer in the cloud, not your laptop. It sleeps when idle, but its files and sign-ins stay, so it
+        picks up where it left off instead of starting cold. All your own helpers share that computer, each with its
+        own screen, so a login one helper makes is there for the others. Passwords and cards saved in Vault fill into
+        the page without the helper seeing them.
       </>
     ),
   },
@@ -16,26 +18,28 @@ const ITEMS = [
     title: "You show it once",
     body: (
       <>
-        Rather than setting anything up, you do the job yourself one time while it watches. It remembers the steps and
-        does it on its own from then on.
+        Walk it through a job one time while it records the screen, and it can save the steps as a skill to rerun.
+        Read the first few runs: it can still improvise where your demonstration didn&rsquo;t cover a case.
       </>
     ),
   },
   {
-    title: "It runs on a schedule",
+    title: "It runs on a schedule, or on a signal",
     body: (
       <>
-        Every weekday at seven, or whenever a certain kind of email lands. You can look back at what it did on any
-        given day.
+        Every weekday at seven, when a Slack message or a certain kind of email lands, or when a watched app or page
+        changes. These are <Link href="/routines">routines</Link>, and you can look back at what each run did. A run
+        still needs usage available, from your weekly pool or prepaid credit, and anything behind an approval waits for you.
       </>
     ),
   },
   {
-    title: "It learns your way",
+    title: "It remembers, and speaks up",
     body: (
       <>
-        It picks up how you write, your usual exceptions, who signs off on what, and when to interrupt you versus carry
-        on quietly.
+        Each helper keeps your preferences, the rules you give it and a dated log of its work, so you explain a job
+        once. Your main helper also checks in on its own: it offers work it spots and suggests routines, but asks
+        before risky actions and doesn&rsquo;t set up a routine without your say-so.
       </>
     ),
   },
@@ -43,13 +47,15 @@ const ITEMS = [
     title: "They work together",
     body: (
       <>
-        Put a few helpers in one chat and they hand jobs between themselves, with one of them keeping the others on
-        track. You step in for the real decisions. You can also{" "}
-        <a href="https://x.ai/news/grok-bot-and-x" target="_blank" rel="noopener">
+        Put a few helpers in one chat and they hand jobs between themselves, with your main helper coordinating. On a
+        Team or Enterprise plan, a <Link href="/team-bots">Team Bot</Link> can be shared with colleagues and used in
+        Slack or Microsoft Teams, and helpers can join Google Meet, Zoom and Teams calls on plans that include
+        meetings. They can also build <Link href="/pages">Pages</Link> (shareable reports and trackers, still rolling out) and{" "}
+        <a href="https://grok.com/news/grok-bot-and-x" target="_blank" rel="noopener">
           connect X
         </a>
         , so a helper can search posts, read your timeline and check mentions. Paid users get some free X API credits
-        to start.
+        to start. <Link href="/features">See all features</Link>.
       </>
     ),
   },

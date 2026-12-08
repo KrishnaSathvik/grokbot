@@ -1,16 +1,17 @@
 import { describe, expect, it } from "vitest";
 import { AROUND_THE_WEB } from "@/data/around-the-web";
 import { BLOG_POSTS, blogPost } from "@/data/blog";
+import { COST } from "@/data/cost";
 import { JOB_CATEGORIES, JOBS, STARTER_JOB_SLUGS, STARTER_JOBS } from "@/data/jobs";
 import { PROMPTS } from "@/data/prompts";
-import { FOOTER_PAGES, GUIDE_PAGES, guideNeighbours, HEADER_EXTRA, HEADER_PAGES, SECONDARY_PAGES } from "@/data/navigation";
+import { FOOTER_PAGES, GUIDE_PAGES, guideNeighbours, HEADER_PAGES, NAV_GROUPS, NAV_PAGES } from "@/data/navigation";
 import { SOURCES } from "@/data/sources";
 import { TRUST_LEVELS } from "@/data/trust";
 import { WILD_FILTERS, WILD_PROJECTS, wildMatches, wildProject } from "@/data/wild";
 
 describe("jobs catalogue", () => {
-  it("still has all 56 jobs", () => {
-    expect(JOBS).toHaveLength(56);
+  it("keeps at least the original 56 jobs", () => {
+    expect(JOBS.length).toBeGreaterThanOrEqual(56);
   });
   it("has a unique, URL-safe slug per job", () => {
     const slugs = JOBS.map((j) => j.slug);
@@ -51,8 +52,11 @@ describe("guide navigation", () => {
     expect(GUIDE_PAGES.map((p) => p.number)).toEqual(["01", "02", "03", "04", "05", "06", "07"]);
     expect(HEADER_PAGES.map((p) => p.href)).not.toContain("/sources");
     expect(FOOTER_PAGES.map((p) => p.href)).toEqual(["/sources"]);
-    expect(HEADER_EXTRA.map((p) => p.href)).toEqual(["/blog", "/in-the-wild"]);
-    expect(SECONDARY_PAGES.map((p) => p.href)).toEqual(["/blog", "/in-the-wild", "/sources"]);
+    expect(NAV_GROUPS.map((g) => g.label)).toEqual(["Learn", "Explore", "Resources", "Stay updated"]);
+    const hrefs = NAV_PAGES.map((p) => p.href);
+    expect(new Set(hrefs).size).toBe(hrefs.length);
+    for (const p of GUIDE_PAGES) expect(hrefs).toContain(p.href);
+    for (const h of ["/blog", "/in-the-wild", "/bots", "/plugins", "/changelog", "/whats-new", "/features", "/glossary"]) expect(hrefs).toContain(h);
   });
   it("gives every page unique metadata", () => {
     const titles = new Set(GUIDE_PAGES.map((p) => p.title));
@@ -85,9 +89,9 @@ describe("trust and sources", () => {
 });
 
 describe("blog catalogue", () => {
-  it("publishes the full twelve-post cluster with unique slugs", () => {
-    expect(BLOG_POSTS).toHaveLength(12);
-    expect(new Set(BLOG_POSTS.map((p) => p.slug)).size).toBe(12);
+  it("keeps the original twelve-post cluster with unique slugs", () => {
+    expect(BLOG_POSTS.length).toBeGreaterThanOrEqual(12);
+    expect(new Set(BLOG_POSTS.map((p) => p.slug)).size).toBe(BLOG_POSTS.length);
     expect(BLOG_POSTS.map((p) => p.slug)).toEqual(
       expect.arrayContaining([
         "real-grok-bot-projects",
@@ -158,5 +162,16 @@ describe("around the web feed", () => {
       expect(item.href.startsWith("http")).toBe(true);
       expect(item.description.length).toBeGreaterThan(20);
     }
+  });
+});
+
+describe("cost", () => {
+  it("lists the X Subscription plans that include Grok Bot", () => {
+    expect(COST.plans.map((p) => p.name)).toEqual(["Premium", "Super", "Ultra", "Teams & companies"]);
+    expect(COST.plans.find((p) => p.name === "Premium")?.amount).toBe("$30");
+  });
+  it("no longer presents retired plans as the way in", () => {
+    const text = JSON.stringify(COST.plans) + COST.intro;
+    expect(text).not.toMatch(/Cursor Pro|Cursor Teams|SuperGrok/);
   });
 });

@@ -8,12 +8,12 @@ export interface Concept {
 export const KEY_CONCEPTS: Concept[] = [
   {
     title: "It keeps working",
-    body: "The work happens on a computer in the cloud that stays on, not on your laptop. It keeps going when your laptop is shut.",
+    body: "The work happens on a persistent computer in the cloud, not on your laptop. Closing your laptop doesn't stop a task or routine that's already running.",
     href: "/how-it-works#five-things",
   },
   {
     title: "You show it once",
-    body: "Do the job yourself one time while it watches. It remembers the steps and does it on its own from then on.",
+    body: "Walk it through a job once and it can save the steps as a skill to rerun later. Check the first few runs before you stop reading them.",
     href: "/how-it-works#five-things",
   },
   {
@@ -23,7 +23,7 @@ export const KEY_CONCEPTS: Concept[] = [
   },
   {
     title: "It runs on a schedule",
-    body: "Every weekday at seven, or whenever a certain kind of email lands. You can look back at what it did on any day.",
+    body: "Every weekday at seven, when a certain kind of email lands, or when a Slack message or a watched app changes. You can look back at what it did on any day.",
     href: "/how-it-works#five-things",
   },
 ];

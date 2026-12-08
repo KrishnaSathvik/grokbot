@@ -17,7 +17,8 @@ export default function Page() {
       <PageHeader href={HREF} title="What actually happens when a helper keeps working" aside={<ProcessStrip />}>
         <p>
           A helper is not a chat window. It&rsquo;s a colleague with a computer of its own. This page explains what that
-          computer is, which Grok this is, the five things worth knowing, and one morning start to finish.
+          computer is, which Grok this is, the five things worth knowing as of Grok Bot 1.0, and one morning start to
+          finish.
         </p>
       </PageHeader>
       <main id="main">

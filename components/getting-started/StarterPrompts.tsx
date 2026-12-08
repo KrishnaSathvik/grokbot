@@ -9,8 +9,8 @@ export function StarterPrompts() {
     <Section id="day-one" tone="wash">
       <SectionHead id="day-one" label="Try it" title="Things to say on day one">
         <p className="container-read mt-5">
-          Each of these is a real message you could send a helper. Copy it, or open xAI&rsquo;s ready-made version and add
-          it to your own Grok Bot with one click.
+          Each of these is a real message you could send a helper. Copy it, or open the closest ready-made Bot in the
+          Marketplace (or the Marketplace category, where no listed Bot fits) and adapt it to your own work.
         </p>
         <ul className="mt-10 grid list-none grid-cols-1 gap-4 p-0 md:grid-cols-2">
           {PROMPTS.map((p) => (
@@ -25,7 +25,7 @@ export function StarterPrompts() {
                   Copy prompt
                 </CopyPrompt>
                 <a href={p.href} target="_blank" rel="noopener" className="pill min-h-11 text-[14px]">
-                  Open in Grok Bot ↗
+                  See it in the Marketplace ↗
                 </a>
               </div>
             </li>

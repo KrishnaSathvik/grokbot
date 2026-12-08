@@ -11,8 +11,8 @@ export const metadata: Metadata = pageMetadata(HREF);
 export default function Page() {
   return (
     <>
-      <PageHeader href={HREF} title="Sources & methodology">
-        <p>Where the information in this guide came from. {SOURCES_INTRO}</p>
+      <PageHeader href={HREF} title="Sources">
+        <p>{SOURCES_INTRO}</p>
       </PageHeader>
       <main id="main">
         <SourceList />

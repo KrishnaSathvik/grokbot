@@ -1,0 +1,143 @@
+{
+  "id": "community",
+  "source": {
+    "label": "grokbot.dev public API",
+    "url": "https://grokbot.dev/api/v1/index.json",
+    "license": "CC BY 4.0"
+  },
+  "updatedAt": "2026-12-08T01:58:47.026Z",
+  "checkedAt": "2026-12-08T01:58:47.026Z",
+  "hash": "3c08bb3bee68d54ea7c60c46e3c2a392ab6b13c7191b5fecd1afe0cb4d1a1262",
+  "count": 1,
+  "items": [
+    {
+      "name": "grokbot.dev",
+      "url": "https://grokbot.dev/",
+      "repoUrl": "https://github.com/ZeroPointRepo/GrokBotDev",
+      "license": "Code MIT; editorial content CC BY 4.0 (per the repository)",
+      "sourceGeneratedAt": "2026-10-21",
+      "stale": true,
+      "counts": {
+        "plugins": 60,
+        "use_cases": 138,
+        "collections": 16,
+        "news": 2,
+        "templates": 1904
+      },
+      "collections": [
+        {
+          "slug": "award-travel",
+          "name": "Award Travel",
+          "tagline": "Book the trip on points, for the deepest real value.",
+          "url": "https://grokbot.dev/collections/award-travel/",
+          "updatedAt": "2026-08-30"
+        },
+        {
+          "slug": "second-brain",
+          "name": "Build a Second Brain",
+          "tagline": "Research that's sourced, filed, and findable months later.",
+          "url": "https://grokbot.dev/collections/second-brain/",
+          "updatedAt": "2026-08-30"
+        },
+        {
+          "slug": "fill-the-pipeline",
+          "name": "Fill the Pipeline",
+          "tagline": "From a fresh lead list to the meeting booked.",
+          "url": "https://grokbot.dev/collections/fill-the-pipeline/",
+          "updatedAt": "2026-08-30"
+        },
+        {
+          "slug": "founder-os",
+          "name": "Founder OS",
+          "tagline": "Stand up the company, then run it from one desk.",
+          "url": "https://grokbot.dev/collections/founder-os/",
+          "updatedAt": "2026-08-30"
+        },
+        {
+          "slug": "get-found",
+          "name": "Get Found",
+          "tagline": "Rank in Google — and get named in the AI answers.",
+          "url": "https://grokbot.dev/collections/get-found/",
+          "updatedAt": "2026-08-30"
+        },
+        {
+          "slug": "grok-ship-firstmate",
+          "name": "Grok Ship + Firstmate",
+          "tagline": "Firstmate at the helm, Grok Ship as the software factory.",
+          "url": "https://grokbot.dev/collections/grok-ship-firstmate/",
+          "updatedAt": "2026-08-20"
+        },
+        {
+          "slug": "household-hq",
+          "name": "Household HQ",
+          "tagline": "Run the family: meals, school, home and the thoughtful stuff.",
+          "url": "https://grokbot.dev/collections/household-hq/",
+          "updatedAt": "2026-08-30"
+        },
+        {
+          "slug": "reclaim-your-inbox",
+          "name": "Inbox Zero, For Real",
+          "tagline": "Empty the inbox — and keep it empty.",
+          "url": "https://grokbot.dev/collections/reclaim-your-inbox/",
+          "updatedAt": "2026-08-30"
+        },
+        {
+          "slug": "look-after-yourself",
+          "name": "Look After Yourself",
+          "tagline": "The nudges and coaching to actually take care of you.",
+          "url": "https://grokbot.dev/collections/look-after-yourself/",
+          "updatedAt": "2026-08-30"
+        },
+        {
+          "slug": "never-overpay",
+          "name": "Never Overpay Again",
+          "tagline": "Shop smart, pick the right card, claw back what you're owed.",
+          "url": "https://grokbot.dev/collections/never-overpay/",
+          "updatedAt": "2026-08-30"
+        },
+        {
+          "slug": "start-here",
+          "name": "New to Grok Bot? Start Here",
+          "tagline": "Set up your first bots — and learn to build your own.",
+          "url": "https://grokbot.dev/collections/start-here/",
+          "updatedAt": "2026-08-30"
+        },
+        {
+          "slug": "content-machine",
+          "name": "One Video, a Week of Content",
+          "tagline": "Turn one recording into clips, shorts and posts everywhere.",
+          "url": "https://grokbot.dev/collections/content-machine/",
+          "updatedAt": "2026-08-30"
+        },
+        {
+          "slug": "research-you-can-trust",
+          "name": "Research You Can Trust",
+          "tagline": "Three research Bots that find the signal and show their receipts.",
+          "url": "https://grokbot.dev/collections/research-you-can-trust/",
+          "updatedAt": "2026-08-21"
+        },
+        {
+          "slug": "ship-while-you-sleep",
+          "name": "Ship While You Sleep",
+          "tagline": "Drop an idea at night, review the PR in the morning.",
+          "url": "https://grokbot.dev/collections/ship-while-you-sleep/",
+          "updatedAt": "2026-08-30"
+        },
+        {
+          "slug": "team-you-didnt-hire",
+          "name": "The Team You Didn't Hire",
+          "tagline": "Five bots doing the jobs a startup used to hire a whole team for.",
+          "url": "https://grokbot.dev/collections/team-you-didnt-hire/",
+          "updatedAt": "2026-08-30"
+        },
+        {
+          "slug": "x-account-management",
+          "name": "X Account Management",
+          "tagline": "Six shared Bots to run — and quietly read — your whole X account.",
+          "url": "https://grokbot.dev/collections/x-account-management/",
+          "updatedAt": "2026-08-30"
+        }
+      ]
+    }
+  ]
+}

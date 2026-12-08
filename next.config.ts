@@ -12,14 +12,6 @@ const nextConfig: NextConfig = {
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
         ],
       },
-      {
-        source: "/llms.txt",
-        headers: [{ key: "Content-Type", value: "text/plain; charset=utf-8" }],
-      },
-      {
-        source: "/llms-full.txt",
-        headers: [{ key: "Content-Type", value: "text/plain; charset=utf-8" }],
-      },
     ];
   },
 };

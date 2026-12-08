@@ -15,7 +15,7 @@ function HeadingLink({ href, text, className }: { href?: string; text?: string; 
   );
 }
 
-function Block({ block }: { block: BlogBlock }) {
+export function Block({ block }: { block: BlogBlock }) {
   switch (block.type) {
     case "p":
       return <p>{block.text}</p>;
@@ -83,9 +83,7 @@ export function BlogArticle({ post }: { post: BlogPost }) {
   return (
     <article>
       <ReadingContainer className="prose-flow text-body">
-        {post.blocks.map((block, i) => (
-          <Block key={`${block.type}-${i}`} block={block} />
-        ))}
+        <BlockList blocks={post.blocks} />
       </ReadingContainer>
       <ReadingContainer>
         <nav aria-label="Related guide pages" className="mt-10 border-t border-rule pt-6">
@@ -101,5 +99,16 @@ export function BlogArticle({ post }: { post: BlogPost }) {
         </nav>
       </ReadingContainer>
     </article>
+  );
+}
+
+/** Renders a run of article blocks. Shared by blog posts and reference pages. */
+export function BlockList({ blocks }: { blocks: BlogBlock[] }) {
+  return (
+    <>
+      {blocks.map((block, i) => (
+        <Block key={`${block.type}-${i}`} block={block} />
+      ))}
+    </>
   );
 }

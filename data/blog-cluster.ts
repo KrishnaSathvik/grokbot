@@ -13,7 +13,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
     ogTitle: "Grok Bot for Marketing",
     ogDescription: "Research → positioning → ads → website → analytics.",
     publishedAt: DATE,
-    modifiedAt: DATE,
+    modifiedAt: "2026-12-08",
     category: "Marketing",
     group: "role",
     related: [
@@ -29,12 +29,12 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "xAI’s marketing guide describes six specialized Bots across research, product marketing, performance marketing, website operations, analytics and project management. The human still owns judgment and live-account approvals.",
+        text: "SpaceXSI’s marketing guide describes six specialized Bots across research, product marketing, performance marketing, website operations, analytics and project management. The human still owns judgment and live-account approvals.",
       },
       {
         type: "h2",
         text: "1. Market Researcher",
-        href: "https://x.ai/bot/guides/grok-bot-for-marketing",
+        href: "https://grok.com/guides/bot/grok-bot-for-marketing",
       },
       {
         type: "p",
@@ -43,7 +43,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       {
         type: "h2",
         text: "2. Product Marketer",
-        href: "https://x.ai/bot/guides/grok-bot-for-marketing",
+        href: "https://grok.com/guides/bot/grok-bot-for-marketing",
       },
       {
         type: "p",
@@ -52,7 +52,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       {
         type: "h2",
         text: "3. Performance Marketer",
-        href: "https://x.ai/bot/guides/grok-bot-for-marketing",
+        href: "https://grok.com/guides/bot/grok-bot-for-marketing",
       },
       {
         type: "p",
@@ -61,7 +61,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       {
         type: "h2",
         text: "4. Website Ops",
-        href: "https://x.ai/bot/marketplace/bots/website-ops",
+        href: "https://grok.com/marketplace/bots/website-ops",
       },
       {
         type: "p",
@@ -69,12 +69,16 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Its anti-jobs are equally clear: never merge, push to the default branch, deploy, change DNS or hosting, or edit analytics or tag-manager code without an explicit yes in the same conversation.",
+        text: "The current Marketplace listing does not spell out its limits, so set them yourself. This guide’s advice: no merges, pushes to the default branch, deploys, DNS or hosting changes, or analytics and tag-manager edits without an explicit yes.",
+      },
+      {
+        type: "p",
+        text: "In the official guide, Website Ops wrote the page with Cursor, which was renamed Grok Build on November 30, 2026.",
       },
       {
         type: "h2",
         text: "5. Marketing Analyst",
-        href: "https://x.ai/bot/guides/grok-bot-for-marketing",
+        href: "https://grok.com/guides/bot/grok-bot-for-marketing",
       },
       {
         type: "p",
@@ -83,7 +87,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       {
         type: "h2",
         text: "6. Project Manager",
-        href: "https://x.ai/bot/guides/grok-bot-for-marketing",
+        href: "https://grok.com/guides/bot/grok-bot-for-marketing",
       },
       {
         type: "p",
@@ -99,6 +103,24 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
         type: "p",
         text: "Start with one specialist that finishes an observable artifact. Add the next Bot when the job or toolset changes. Keep live Ads writes, merges and publishes behind approval. Study the six-seat marketing example and Website Ops on In the wild when you want receipts.",
       },
+      {
+        type: "h2",
+        text: "Update, December 2026: marketing as a Team Bot",
+        href: "https://grok.com/news/team-bots",
+        badge: "OFFICIAL",
+      },
+      {
+        type: "p",
+        text: "Update, December 2026: All six seats from the guide are now listed in the Marketplace as separate Bots: Market Researcher, Product Marketer, Performance Marketer, Website Ops, Marketing Analyst and Project Manager.",
+      },
+      {
+        type: "p",
+        text: "SpaceXSI has also described a shared Marketing Bot, built as a Team Bot. When someone shares a draft for approval in Slack, it reviews the work against brand voice and the latest messaging. For website and SEO changes that pass review, it makes the change and posts a preview link in Slack for final sign-off. Team Bots need a Team or Enterprise plan.",
+      },
+      {
+        type: "p",
+        text: "On December 2, 2026, SpaceXSI listed Google Search Console, Google Analytics and Google Ads among its recently added connectors, alongside TikTok Business for growth work. The approval advice above is unchanged: connecting an ads account is not the same as handing over spend decisions.",
+      },
     ],
   },
   {
@@ -110,7 +132,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
     ogTitle: "Grok Bot for Engineering",
     ogDescription: "Sit one level above coding agents—with clear approval for merges.",
     publishedAt: DATE,
-    modifiedAt: DATE,
+    modifiedAt: "2026-12-08",
     category: "Engineering",
     group: "role",
     related: [
@@ -125,16 +147,16 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "xAI’s engineering guide describes a fleet of engineer Bots that launch cloud agents, monitor transcripts and proofs, review pull requests on a cadence, and keep work moving while the human is away, asleep or in meetings.",
+        text: "SpaceXSI’s engineering guide describes a fleet of engineer Bots that launch cloud agents, monitor transcripts and proofs, review pull requests on a cadence, and keep work moving while the human is away, asleep or in meetings.",
       },
       {
         type: "quote",
-        text: "xAI-reported results: xAI’s engineering team reports high internal output using Grok Bot, including thousands of PRs and rapid internal app builds. These are first-party examples, not independent benchmarks.",
+        text: "SpaceXSI-reported results: the guide’s author reports high internal output using Grok Bot, including one engineer shipping 2,000+ PRs in a month and a Grok Bot iOS v0 built in three weeks. These are first-party examples, not independent benchmarks.",
       },
       {
         type: "h2",
         text: "1. Bug reproduction",
-        href: "https://x.ai/bot/guides/grok-bot-for-engineering",
+        href: "https://grok.com/guides/bot/grok-bot-for-engineering",
       },
       {
         type: "p",
@@ -143,7 +165,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       {
         type: "h2",
         text: "2. Managing coding agents",
-        href: "https://x.ai/bot/guides/grok-bot-for-engineering",
+        href: "https://grok.com/guides/bot/grok-bot-for-engineering",
       },
       {
         type: "p",
@@ -152,7 +174,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       {
         type: "h2",
         text: "3. PR preparation and review loops",
-        href: "https://x.ai/bot/guides/grok-bot-for-engineering",
+        href: "https://grok.com/guides/bot/grok-bot-for-engineering",
       },
       {
         type: "p",
@@ -178,10 +200,28 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
           "Anything your security policy marks as Ask first",
         ],
       },
+      {
+        type: "h2",
+        text: "Update, December 2026: Grok Build, Team Bots and event triggers",
+        href: "https://grok.com/news/cursor-is-now-grok-build",
+        badge: "OFFICIAL",
+      },
+      {
+        type: "p",
+        text: "Update, December 2026: The guide describes engineer Bots that create Cursor cloud agents. On November 30, 2026, Cursor was renamed Grok Build; SpaceXSI says the core app experience is unchanged. If your team tags @Cursor in Slack, GitHub, Linear, Jira or other apps, switch to @Build from December 7.",
+      },
+      {
+        type: "p",
+        text: "SpaceXSI has also described an Engineering Team Bot shared by a project team. It works from the project’s Slack channel, triages bug reports, creates tickets, launches cloud agents for well-defined fixes and reports progress and blockers. SpaceXSI says this setup helped a five-person team ship more than 100 PRs a day; treat that as a first-party report.",
+      },
+      {
+        type: "p",
+        text: "Routines don’t have to run on a timer. Routine triggers can start a run when a GitHub pull request is opened or merged, a review is requested, or CI passes or fails, and when Linear, Sentry or PagerDuty items change. In this guide’s view, event triggers suit the review and incident loops above better than a fixed cadence.",
+      },
       { type: "h2", text: "What this means in practice" },
       {
         type: "p",
-        text: "Treat Grok Bot as a talented intern that manages agents and closes feedback loops. Attribute xAI’s internal productivity claims as first-party reports. Keep Trust & cost open while you decide what auto-merges.",
+        text: "Treat Grok Bot as a talented intern that manages agents and closes feedback loops. Attribute SpaceXSI’s internal productivity claims as first-party reports. Keep Trust & cost open while you decide what auto-merges.",
       },
     ],
   },
@@ -194,7 +234,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
     ogTitle: "Grok Bot for Sales & GTM",
     ogDescription: "Research can be autonomous. Sending should usually stay an approval boundary.",
     publishedAt: DATE,
-    modifiedAt: DATE,
+    modifiedAt: "2026-12-08",
     category: "Sales & GTM",
     group: "role",
     related: [
@@ -205,7 +245,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
     blocks: [
       {
         type: "p",
-        text: "xAI’s GTM guide describes a connected workflow spanning tools such as Salesforce, Gmail, Calendar, Sheets, Drive, Slack, Notion, meeting notes, Figma, X, LinkedIn and data sources—with a Chief of Staff as a common front door.",
+        text: "SpaceXSI’s GTM guide describes a connected workflow spanning tools such as Salesforce, Gmail, Calendar, Sheets, Drive, Slack, Notion, meeting notes, Figma, X, LinkedIn and data sources—with a Chief of Staff as a common front door.",
       },
       {
         type: "p",
@@ -258,6 +298,24 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
         type: "p",
         text: "Connect the tools you already use. Start with meeting prep or prospecting drafts. Keep external sends, CRM mass updates and purchases behind approval. Pair this with Getting started and Trust & cost before you widen access.",
       },
+      {
+        type: "h2",
+        text: "Update, December 2026: shared sales Bots and meetings",
+        href: "https://grok.com/news/grok-bot-sales",
+        badge: "OFFICIAL",
+      },
+      {
+        type: "p",
+        text: "Update, December 2026: SpaceXSI’s own Sales team moved from individual Bots to shared Team Bots (October 27). Account Intel Bot helps reps find prospects, prepare for conversations and keep Salesforce up to date. Quote Bot prepares pricing proposals and order forms. Deal Bot helps the Deal Desk review non-standard terms. Team Bots need a Team or Enterprise plan.",
+      },
+      {
+        type: "p",
+        text: "Bots can now join Google Meet, Zoom and Microsoft Teams calls. They take notes, answer questions in the meeting chat and send a summary and action items when the call ends. Meetings are available on Team, Enterprise, Ultra and Super plans, and Enterprise admins turn them on in settings.",
+      },
+      {
+        type: "p",
+        text: "For smaller teams, SpaceXSI’s December 2 connector announcement lists GoHighLevel, HubSpot, Zoho, WhatsApp Business and Jobber for sales and leads. The approval boundary does not change: research can run on its own, and messages to customers should wait for your yes.",
+      },
     ],
   },
   {
@@ -269,7 +327,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
     ogTitle: "Grok Bot for Product Managers",
     ogDescription: "Coordination and attention lists—not another brainstorming chat.",
     publishedAt: DATE,
-    modifiedAt: DATE,
+    modifiedAt: "2026-12-08",
     category: "Product",
     group: "role",
     related: [
@@ -284,7 +342,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "xAI’s PM guide describes an agent team and an attention list that surfaces work from the activity already happening, rather than a weekly priorities doc that goes stale by Tuesday.",
+        text: "SpaceXSI’s PM guide describes an agent team and an attention list that surfaces work from the activity already happening, rather than a weekly priorities doc that goes stale by Tuesday.",
       },
       {
         type: "quote",
@@ -293,7 +351,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       {
         type: "h2",
         text: "1. The attention list",
-        href: "https://x.ai/bot/guides/grok-bot-for-pms",
+        href: "https://grok.com/guides/bot/grok-bot-for-pms",
       },
       {
         type: "p",
@@ -329,6 +387,20 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
         type: "p",
         text: "Start with an attention list and one research or analytics seat. Keep external emails, purchases and destructive actions for final review. Read Getting started before staffing a full mini-org.",
       },
+      {
+        type: "h2",
+        text: "Update, December 2026: shared analytics and Bots that offer work",
+        href: "https://grok.com/news/data-bot",
+        badge: "OFFICIAL",
+      },
+      {
+        type: "p",
+        text: "Update, December 2026: The analytics seat no longer has to be yours alone. SpaceXSI’s Data Bot is a Team Bot that its data science team teaches through shared skills, so anyone can ask the warehouse a question. The same PM behind the guide, Kevin Niparko, uses it to get answers in minutes and follow up without starting a new analysis. Team Bots need a Team or Enterprise plan.",
+      },
+      {
+        type: "p",
+        text: "Your primary Bot can also now take initiative. It offers to take on work it spots, flags problems such as an app that signed you out, and suggests routines rather than setting them up on its own. That fits the attention-list idea: it offers first and asks before risky actions, and you still decide what gets done.",
+      },
     ],
   },
   {
@@ -340,7 +412,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
     ogTitle: "Grok Bot as a Chief of Staff",
     ogDescription: "A routing and attention role—not a magical do-everything Bot.",
     publishedAt: DATE,
-    modifiedAt: DATE,
+    modifiedAt: "2026-12-08",
     category: "Operations",
     group: "role",
     related: [
@@ -355,12 +427,12 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "xAI’s guidance recommends separate Bots when jobs differ in goals, tools, working style, approval boundaries or schedules. It warns that vague roles such as “General Helper” make saved context less useful.",
+        text: "SpaceXSI’s guidance says most Bots work best with one clear job. When the same kind of request keeps coming back with its own sources, rules or schedule, it recommends giving that work its own Bot, so the Bot builds up memory for that job.",
       },
       {
         type: "h2",
         text: "Recommended architecture",
-        href: "https://docs.x.ai/grok-bot/bots",
+        href: "https://docs.grok.com/grok-bot/bots",
       },
       {
         type: "quote",
@@ -398,20 +470,38 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       { type: "h2", text: "What this means in practice" },
       {
         type: "p",
-        text: "Create the Chief of Staff after you have at least one specialist worth coordinating—or as your first Bot if morning briefs and follow-ups are the whole job. Pin it if it is your main front door. Read How it works and Trust & cost before widening tool access.",
+        text: "Create the Chief of Staff after you have at least one specialist worth coordinating—or as your first Bot if morning briefs and follow-ups are the whole job. Make it your primary Bot if it is your main front door (see the update below). Read How it works and Trust & cost before widening tool access.",
+      },
+      {
+        type: "h2",
+        text: "Update, December 2026: the primary Bot is your Chief of Staff slot",
+        href: "https://docs.grok.com/grok-bot/bots",
+        badge: "OFFICIAL",
+      },
+      {
+        type: "p",
+        text: "Update, December 2026: Grok Bot’s docs now describe a primary Bot, marked with a star in the sidebar. It is your main point of contact: it checks in with you on its own and coordinates work with your other Bots. That is the Chief of Staff role this post describes, so the simplest setup is to make your Chief of Staff your primary Bot. A Team Bot can’t be your primary Bot.",
+      },
+      {
+        type: "p",
+        text: "The primary Bot also takes initiative. It offers to take on work it spots, tells you when an app such as Gmail signs you out, and suggests routines instead of setting them up itself. It offers first and asks before risky actions, which keeps the “bad responsibilities” list above in your hands.",
+      },
+      {
+        type: "p",
+        text: "Meeting prep can now extend into the meeting. A Bot can join Google Meet, Zoom and Microsoft Teams calls, take notes and send a summary and action items afterwards. Meetings are available on Team, Enterprise, Ultra and Super plans.",
       },
     ],
   },
   {
     slug: "grok-bot-seo-aeo",
     title: "Grok Bot for SEO & AEO: What You Can Actually Automate",
-    seoTitle: "Grok Bot for SEO & AEO: Research, Briefs, Audits and AI Search Visibility",
+    seoTitle: "Grok Bot for SEO & AEO: Research, Briefs, Audits and AI Search",
     description:
       "Learn how Grok Bot can support SEO and AEO workflows through keyword research, content briefs, page audits, Search Console analysis, and AI-search visibility checks.",
     ogTitle: "Grok Bot for SEO & AEO",
     ogDescription: "Briefs and audits—not unsupervised publishing.",
     publishedAt: DATE,
-    modifiedAt: DATE,
+    modifiedAt: "2026-12-08",
     category: "SEO & AEO",
     group: "workflow",
     related: [
@@ -422,16 +512,16 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
     blocks: [
       {
         type: "p",
-        text: "The official Marketplace includes SEO & AEO Desk, which turns keywords or Search Console data into content opportunities and writer-ready briefs. It explicitly does not write the finished article or publish it.",
+        text: "The official Marketplace includes SEO & AEO Desk, which turns keywords or Search Console data into content ideas and writer-ready briefs for search and AI answers. Its listing stops at briefs: writing and publishing the finished article are not part of the job it describes.",
       },
       {
         type: "p",
-        text: "There is also AI Search Visibility, which checks whether AI assistants and search results recommend a company for buyer questions—and who gets recommended instead.",
+        text: "There is also AI Search Visibility, which checks whether AI assistants and Google recommend a company for the questions buyers actually ask—and who they name instead.",
       },
       {
         type: "h2",
         text: "1. Keyword → opportunity",
-        href: "https://x.ai/bot/marketplace/bots/seo-aeo-desk",
+        href: "https://grok.com/marketplace/bots/seo-aeo-desk",
       },
       {
         type: "p",
@@ -460,11 +550,11 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       {
         type: "h2",
         text: "6. AI visibility testing",
-        href: "https://x.ai/bot/marketplace/bots/ai-search-visibility",
+        href: "https://grok.com/marketplace/bots/ai-search-visibility",
       },
       {
         type: "p",
-        text: "Run a fixed list of buyer prompts, score recommended / cited / mentioned / absent, and turn movement into a brief with one named action. Claims should carry quoted sentences and source links.",
+        text: "AI Search Visibility starts from a handful of questions your buyers actually ask. This guide’s advice: rerun the same questions on a schedule, keep the quoted answer and source link for each result, and end each check with one named action.",
       },
       { type: "h2", text: "7. Human-written final article" },
       {
@@ -489,6 +579,20 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
         type: "p",
         text: "Use SEO & AEO Desk for ideas and briefs. Use AI Search Visibility for recommendation checks. Link findings back to Sources & methodology on this site so readers can see how claims are grounded.",
       },
+      {
+        type: "h2",
+        text: "Update, December 2026: audits as a routine, and new Google connectors",
+        href: "https://grok.com/guides/bot/grok-bot-for-seo-and-aeo",
+        badge: "OFFICIAL",
+      },
+      {
+        type: "p",
+        text: "Update, December 2026: Both Marketplace Bots above were still listed on December 8, 2026. SpaceXSI’s SEO and AEO guide, by Adam Tanguay (who also created both Bots), adds an SEO/AEO Auditor Bot offered from the guide itself; it is not one of the 94 Marketplace listings. It runs a baseline audit from public results, sorts technical issues into Critical, High, Medium and Low, and returns an optimization plan of quick wins and bigger projects.",
+      },
+      {
+        type: "p",
+        text: "The guide then suggests connecting real search data, such as Google Search Console, and running the audit weekly as a routine so each run is compared with the baseline. On December 2, 2026, SpaceXSI listed Google Search Console, Google Analytics and Google Ads among its recently added connectors. Publishing is still an approval boundary in this guide’s view.",
+      },
     ],
   },
   {
@@ -500,7 +604,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
     ogTitle: "Grok Bot on GitHub",
     ogDescription: "Directories, templates and tools—linked to originals, not ranked as “best.”",
     publishedAt: DATE,
-    modifiedAt: DATE,
+    modifiedAt: "2026-12-08",
     category: "Ecosystem",
     group: "workflow",
     related: [
@@ -558,7 +662,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       { type: "h2", text: "Open-source alternatives (adjacent)" },
       {
         type: "p",
-        text: "Several self-hosted stacks explicitly aim at the Grok Bot shape—persistent bots plus a computer—without using xAI infrastructure. They are useful for comparison and for teams that need on-prem control; they are not Marketplace bots.",
+        text: "Several self-hosted stacks explicitly aim at the Grok Bot shape—persistent bots plus a computer—without using SpaceXSI infrastructure. They are useful for comparison and for teams that need on-prem control; they are not Marketplace bots.",
       },
       {
         type: "h3",
@@ -567,7 +671,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Open-source persistent teammates with shared or private computers, browser/terminal access, schedules, and bring-your-own models. Apache-2.0; not affiliated with xAI.",
+        text: "Open-source persistent teammates with shared or private computers, browser/terminal access, schedules, and bring-your-own models. Apache-2.0; not affiliated with SpaceXSI.",
       },
       {
         type: "h3",
@@ -585,7 +689,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       { type: "h2", text: "Avatar and community tooling" },
       {
         type: "p",
-        text: "Community avatar recreations such as bloub power studios outside xAI. See this site’s Avatar system page for how we treat supplied exports versus approximations.",
+        text: "Community avatar recreations such as bloub power studios outside SpaceXSI. See this site’s Avatar system page for how we treat supplied exports versus approximations.",
       },
       { type: "h2", text: "How to read a repo entry" },
       {
@@ -594,7 +698,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
           "Project and creator",
           "What it does in one sentence",
           "Evidence: public repository",
-          "Status: community unless xAI publishes it",
+          "Status: community unless SpaceXSI publishes it",
           "Link to the original repo—never a republication",
         ],
       },
@@ -603,18 +707,22 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
         type: "p",
         text: "Use In the wild as the curated discovery layer on this site. Use GitHub topics and the repos above when you want to contribute or fork. Treat community stars as interest signals, not product certification.",
       },
+      {
+        type: "p",
+        text: "Update, December 2026: We re-checked every repository linked above on December 8, 2026, and all six were still public. None of them is published by SpaceXSI. Cursor was renamed Grok Build on November 30, 2026, so a README that mentions Cursor is describing what is now Grok Build.",
+      },
     ],
   },
   {
     slug: "grok-bot-security-shared-computer",
     title: "Grok Bot Security: What the Shared Computer Model Actually Means",
-    seoTitle: "Grok Bot Security: Shared Computers, Credentials and Approval Boundaries",
+    seoTitle: "Grok Bot Security: Shared Computers, Credentials and Approvals",
     description:
       "Understand Grok Bot’s security model: the shared cloud computer, credential access, local-computer permissions, approvals, and why separate Bots are not security boundaries.",
     ogTitle: "Grok Bot Security",
     ogDescription: "One user, one shared Bot computer. Separate Bots are not isolation.",
     publishedAt: DATE,
-    modifiedAt: DATE,
+    modifiedAt: "2026-12-08",
     category: "Security",
     group: "workflow",
     related: [
@@ -624,12 +732,12 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
     blocks: [
       {
         type: "p",
-        text: "Grok Bot security is easy to misunderstand. People see a roster of Bots and assume isolation. xAI’s docs say something sharper.",
+        text: "Grok Bot security is easy to misunderstand. People see a roster of Bots and assume isolation. SpaceXSI’s docs say something sharper.",
       },
       {
         type: "h2",
         text: "1. One user, one shared Bot computer",
-        href: "https://docs.x.ai/grok-bot/approvals-security-and-privacy",
+        href: "https://docs.grok.com/grok-bot/approvals-security-and-privacy",
       },
       {
         type: "quote",
@@ -642,21 +750,21 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       { type: "h2", text: "2. Separate Bots are organizational—not security—isolation" },
       {
         type: "p",
-        text: "xAI explicitly says not to treat separate Bots as a security boundary. Between users, each person gets a dedicated Firecracker microVM with its own kernel, memory and virtual devices. Within one account, the computer is shared.",
+        text: "SpaceXSI’s docs explicitly say not to treat separate Bots as a security boundary. Between users, each person gets a dedicated Firecracker microVM with its own kernel, memory and virtual devices. Within one account, the computer is shared.",
       },
       {
         type: "h2",
         text: "3. Local computer execution is separate",
-        href: "https://docs.x.ai/grok-bot/approvals-security-and-privacy",
+        href: "https://docs.grok.com/grok-bot/approvals-security-and-privacy",
       },
       {
         type: "p",
-        text: "Access to the Mac or Windows machine in front of you is a separate capability from the cloud computer. Settings offer Ask every time, Always allow, or Never allow. The documented default is Ask every time. Use Never allow unless a Bot has a specific reason to work on local files.",
+        text: "Access to the Mac or Windows machine in front of you is a separate capability from the cloud computer. Settings offer Ask every time, Always allow, or Never allow. The documented default is Ask every time. Use Never allow unless a Bot has a specific reason to work on local files. A team admin can cap this setting for the whole team, and the stricter policy applies.",
       },
       { type: "h2", text: "4. Secrets and sensitive steps" },
       {
         type: "p",
-        text: "Passwords, passkeys, two-factor codes, CAPTCHAs and payment confirmations should be completed with you taking control of the computer—or via a secure secret request for supported connections. Do not paste passwords into ordinary chat.",
+        text: "To sign in, a Bot uses a login saved in Vault first, then a connected password manager such as 1Password, then asks you with a Secure Form; those values are filled in without the Bot seeing them. API keys go in the masked secure secret card. For single sign-on, passkeys, CAPTCHAs it can’t pass and bank card verification, the Bot hands you the computer. Never paste passwords or one-time codes into ordinary chat.",
       },
       { type: "h2", text: "5. Practical configuration" },
       {
@@ -668,10 +776,28 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
           "Connect only the tools a workflow needs; sign out when access should end",
         ],
       },
+      {
+        type: "h2",
+        text: "Update, December 2026: Team Bots change who shares what",
+        href: "https://docs.grok.com/grok-bot/team-bots",
+        badge: "OFFICIAL",
+      },
+      {
+        type: "p",
+        text: "Update, December 2026: The one-user, one-computer rule still holds for your own Bots. Team Bots, which a team shares, add a second case. In your own chat with a Team Bot, or a Slack DM, it works on your Grok Bot computer and uses your usage. In a shared chat, such as a Slack channel, it uses one shared computer of the Bot’s own and never works on yours.",
+      },
+      {
+        type: "p",
+        text: "A Team Bot uses the apps and secrets its owner added, and those work in every teammate’s chat. It asks before using your own apps. A Manager can also share one account with the whole team, and then anyone who talks to the Bot can act as that account. SpaceXSI’s advice is to share only an account that holds nothing sensitive, and to add only keys and files everyone the Bot is shared with may use.",
+      },
+      {
+        type: "p",
+        text: "Sharing a Bot through a public link is different again: it copies the Bot’s configuration, not your computer or logins. Still keep secrets, customer data and internal URLs out of a Bot you share.",
+      },
       { type: "h2", text: "What this means in practice" },
       {
         type: "p",
-        text: "Use separate Bots for clearer jobs and memory—not for security isolation. Pair this article with Trust & cost. Do not treat this page as a blanket security guarantee; re-check xAI’s current Approvals, security, and privacy docs and Security FAQ when policies matter.",
+        text: "Use separate Bots for clearer jobs and memory—not for security isolation. Pair this article with Trust & cost. Do not treat this page as a blanket security guarantee; re-check SpaceXSI’s current Approvals, security, and privacy docs and Security FAQ when policies matter.",
       },
     ],
   },
@@ -684,7 +810,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
     ogTitle: "Grok Bot + X",
     ogDescription: "Monitor and research public conversation—don’t fully automate an X account.",
     publishedAt: DATE,
-    modifiedAt: DATE,
+    modifiedAt: "2026-12-08",
     category: "X / Social",
     group: "workflow",
     related: [
@@ -716,7 +842,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       {
         type: "h2",
         text: "Marketplace examples that include X",
-        href: "https://x.ai/bot/marketplace/product",
+        href: "https://grok.com/marketplace/bots/stalk-bot",
       },
       {
         type: "p",
@@ -724,16 +850,20 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "last30days researches recent public conversation across Reddit, X, YouTube, TikTok, Hacker News, GitHub and the web, then writes a grounded brief.",
+        text: "last30days researches recent public conversation across Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub and the web, then writes a grounded brief.",
+      },
+      {
+        type: "p",
+        text: "X Brief turns the accounts and topics you pick on X into one short daily brief. Its listing says it reads your X connection or handles you paste, and never posts on your behalf.",
       },
       {
         type: "h2",
         text: "GTM and account context",
-        href: "https://x.ai/bot/guides/grok-bot-for-gtm",
+        href: "https://grok.com/guides/bot/grok-bot-for-gtm",
       },
       {
         type: "p",
-        text: "xAI’s GTM guide includes account media rundowns that search X for posts from or about strategic accounts—again as research input, not unsupervised posting.",
+        text: "SpaceXSI’s GTM guide includes account media rundowns that search X for posts from or about strategic accounts—again as research input, not unsupervised posting.",
       },
       { type: "h2", text: "Approval boundaries" },
       {
@@ -748,6 +878,24 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       {
         type: "p",
         text: "Use X as a research and monitoring feed. Keep publishing and DMs behind approval. Browse In the wild for Stalk Bot and last30days, and re-check official Marketplace and X connector notes when behavior changes.",
+      },
+      {
+        type: "h2",
+        text: "Update, December 2026: tag @bot on X",
+        href: "https://docs.grok.com/grok-bot/tag-on-x",
+        badge: "OFFICIAL",
+      },
+      {
+        type: "p",
+        text: "Update, December 2026: Grok Bot’s docs now describe tagging @bot on X. Tag @bot in a post or reply to hand that post to your Bot as a task. @bot replies on X only to confirm the request; your main Bot does the work on its cloud computer, and the results stay in its Grok Bot conversation. Tagged requests start work automatically and use your Grok Bot usage.",
+      },
+      {
+        type: "p",
+        text: "You need a Grok account with your X account connected, Grok Bot access on that account, and at least one Bot of your own; Bots shared with you can’t take tagged requests. Tagging is not yet available for X accounts based in Australia, the United Kingdom, the European Union, Iceland, Liechtenstein or Norway.",
+      },
+      {
+        type: "p",
+        text: "The X for Grok Bot plugin stays optional. It lets a Bot search posts, read timelines, check mentions, and use trends and bookmarks. None of this changes the advice above: tagging hands work to your Bot, and replies or posts in your name should still wait for your approval.",
       },
     ],
   },

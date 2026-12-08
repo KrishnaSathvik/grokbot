@@ -15,7 +15,7 @@ export const CATEGORY_AVATAR: Record<JobCategory, AvatarAppearance> = {
 };
 
 export function jobMeta(job: Job): string {
-  return `${CADENCE_LABEL[job.cadence]} · ${OVERSIGHT_LABEL[job.oversight]} oversight`;
+  return `${CADENCE_LABEL[job.cadence]} · ${OVERSIGHT_LABEL[job.oversight]}`;
 }
 
 /**

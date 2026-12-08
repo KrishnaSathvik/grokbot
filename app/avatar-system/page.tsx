@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { AvatarStudio } from "@/components/avatar/AvatarStudio";
 import { HeroAvatar } from "@/components/avatar/HeroAvatar";
-import { HowItIsDrawn } from "@/components/avatar/HowItIsDrawn";
 import { Moods } from "@/components/avatar/Moods";
 import { StateExplorer } from "@/components/avatar/StateExplorer";
 import { RelatedPosts } from "@/components/blog/RelatedPosts";
@@ -11,14 +10,14 @@ import { Section } from "@/components/layout/Section";
 import { SectionHead } from "@/components/layout/SectionHead";
 import { SectionNav } from "@/components/layout/SectionNav";
 import { EXPORTED_STATES } from "@/data/avatar-assets";
-import { COLORS, EXPRESSIONS, SHAPES } from "@/lib/avatar";
+import { ALL_SHAPES, COLORS, EXPRESSIONS } from "@/lib/avatar";
 import { pageMetadata } from "@/lib/site";
 
 const HREF = "/avatar-system";
 export const metadata: Metadata = pageMetadata(HREF);
 
 const FACTS = [
-  { n: SHAPES.length, label: "Shapes", href: "#shapes" },
+  { n: ALL_SHAPES.length, label: "Shapes", href: "#shapes" },
   { n: COLORS.length, label: "Colours", href: "#colours" },
   { n: EXPRESSIONS.length, label: "Expressions", href: "#expressions" },
   { n: EXPORTED_STATES.length, label: "Animations", href: "#states" },
@@ -40,7 +39,7 @@ export default function Page() {
       >
         <p>
           Every helper gets a face: one simple shape, two eyes. Pick a body, an expression and a colour, and the product
-          animates it through what the helper is doing. Explore the supplied artwork and try combinations in the studio.
+          animates it through what the helper is doing. Try your own below.
         </p>
         <ul className="mt-8 grid list-none grid-cols-2 gap-2 p-0 sm:grid-cols-4">
           {FACTS.map((f) => (
@@ -66,7 +65,7 @@ export default function Page() {
           { id: "studio", label: "Studio" },
           { id: "states", label: "Animations" },
           { id: "moods", label: "Status" },
-          { id: "engine", label: "Under the hood" },
+          { id: "engine", label: "Keep one" },
         ]}
       />
       <main id="main">
@@ -88,8 +87,7 @@ export default function Page() {
         <Section id="states" tone="wash">
           <SectionHead id="states" label="Motion" title={`${EXPORTED_STATES.length} animation states`}>
             <p className="container-read mt-5">
-              Fifteen state previews, including Swirl. Pick one to see its exported artwork in red or cream. These are
-              still images of animation states.
+              Pick one to see it in red or cream.
             </p>
             <div className="mt-10">
               <StateExplorer />
@@ -104,27 +102,13 @@ export default function Page() {
         </Section>
 
         <Section id="engine" tone="wash">
-          <SectionHead id="engine" label="Under the hood" title="Curious how it's drawn?">
-            <p className="container-read mt-5">
-              The artwork comes from the supplied avatar exports. For combinations without an export, the studio uses
-              an approximate generated preview. The details are for developers and the curious.
-            </p>
-            <HowItIsDrawn />
-            <p className="mt-10 max-w-[64ch] text-[16.5px] leading-[1.6] text-muted">
-              Want to keep one?{" "}
+          <SectionHead id="engine" label="Keep one" title="Download your avatar">
+            <p className="mt-5 max-w-[64ch] text-[16.5px] leading-[1.6] text-muted">
+              Use the PNG or SVG buttons in the studio above. To play every animation, try the community-made{" "}
               <a href="https://grokbots.ai/studio" target="_blank" rel="noopener">
                 grokbots.ai/studio
-              </a>{" "}
-              lets you pick a shape, expression and colour, play every animation, and download it as a picture. It&rsquo;s a
-              community project, not xAI&rsquo;s, built on Jérémy Perret&rsquo;s{" "}
-              <a href="https://github.com/jeremy-prt/bloub" target="_blank" rel="noopener">
-                open-source recreation
-              </a>{" "}
-              of the avatar. xAI&rsquo;s own{" "}
-              <a href="https://x.ai/news/designing-grok-bot" target="_blank" rel="noopener">
-                design write-up
-              </a>{" "}
-              is the source for the six working moods.
+              </a>
+              .
             </p>
           </SectionHead>
         </Section>

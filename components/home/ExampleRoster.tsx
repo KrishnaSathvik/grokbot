@@ -14,11 +14,11 @@ const dot: Record<RosterStatus, string> = {
 const TICK_MS = 6500;
 
 /**
- * The hero roster. Every few seconds one helper quietly changes status, so
- * the panel reads as things happening in the background rather than a table.
- * Static under reduced motion.
+ * The hero roster: an illustrative demo, not connected to any real helpers.
+ * Every few seconds one row changes status, so the panel reads as work
+ * happening in the background rather than a table. Static under reduced motion.
  */
-export function LiveRoster({ entries, label }: { entries: RosterEntry[]; label: string }) {
+export function ExampleRoster({ entries, label }: { entries: RosterEntry[]; label: string }) {
   const [status, setStatus] = useState<RosterStatus[]>(() => entries.map((e) => e.status));
   const [changed, setChanged] = useState<number | null>(null);
 
@@ -35,13 +35,9 @@ export function LiveRoster({ entries, label }: { entries: RosterEntry[]; label: 
   }, [entries.length]);
 
   return (
-    <div className="border border-ink px-4 pb-2 pt-1.5 sm:px-5" aria-label="Example roster of helpers">
+    <div className="border border-ink px-4 pb-2 pt-1.5 sm:px-5" aria-label="Example roster of helpers (illustration, not live data)">
       <p className="eyebrow flex items-center justify-between border-b border-rule py-3 text-muted">
         {label}
-        <span className="flex items-center gap-1.5 normal-case tracking-normal">
-          <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-ink animate-pulse" />
-          live
-        </span>
       </p>
       <ul className="m-0 list-none p-0">
         {entries.map((r, k) => {

@@ -14,9 +14,8 @@ export function StateExplorer() {
       <div className="flex flex-col items-center gap-4 border border-rule bg-paper px-6 py-10 sm:flex-row sm:justify-center sm:gap-12 sm:py-12">
         <ExportedAvatar src={stateAsset(state, color)} size="min(60vw, 260px)" title={`${active.name} state preview`} />
         <div className="text-center font-display sm:text-left">
-          <p className="eyebrow text-muted">State preview</p>
+          <p className="eyebrow text-muted">Animation</p>
           <p className="mt-1 text-[clamp(1.5rem,3vw,2rem)] font-extrabold tracking-tight" aria-live="polite">{active.name}</p>
-          <p className="mt-2 max-w-[30ch] text-[14px] text-muted">An exported still of this animation state.</p>
           <div role="group" aria-label="State preview colour" className="mt-5 flex justify-center gap-2 sm:justify-start">
             {(["red", "cream"] as const).map((c) => (
               <button type="button" key={c} className="pill capitalize" aria-pressed={color === c} onClick={() => setColor(c)}>{c}</button>

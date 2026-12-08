@@ -1,6 +1,7 @@
 export * from "./types";
 export { COLORS, COLOR_IDS, colorHex, NOTIFICATION_BLUE } from "./colors";
-export { SHAPES, SHAPE_IDS, shapeProfile } from "./shapes";
+export { ALL_SHAPES, EXTENDED_SHAPES, SHAPES, SHAPE_IDS, shapeProfile } from "./shapes";
+export { officialAppearance, OFFICIAL_COLOR_MAP, OFFICIAL_SHAPE_MAP } from "./official";
 export { EXPRESSIONS, EXPRESSION_IDS, expressionFace } from "./expressions";
 export { STATES, STATE_IDS, stateDefinition } from "./states";
 export { lerpProfile, profileToPath, radiusAt } from "./morph";

@@ -24,8 +24,8 @@ const jsonLd = {
         name: "Grok Bot",
         applicationCategory: "BusinessApplication",
         operatingSystem: "macOS, Windows, Linux, iOS, Android",
-        author: { "@type": "Organization", name: "xAI", url: "https://x.ai" },
-        url: "https://x.ai/bot",
+        author: { "@type": "Organization", name: "SpaceXSI", url: "https://grok.com" },
+        url: "https://grok.com/product/bot",
       },
     },
     {
@@ -36,7 +36,7 @@ const jsonLd = {
           name: "What is Grok Bot?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Grok Bot is xAI's team of always-on AI helpers. They work on a cloud computer, sign into the tools you use, and finish jobs while you're away, coming back only when they need a decision from you. Helpers on one account share that computer.",
+            text: "Grok Bot is SpaceXSI's team of always-on AI helpers. They work on a cloud computer, sign into the tools you use, and finish jobs while you're away, coming back only when they need a decision from you. Helpers on one account share that computer.",
           },
         },
         {
@@ -44,7 +44,7 @@ const jsonLd = {
           name: "How is Grok Bot different from Grok or @grok on X?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Grok is the chat assistant at grok.com. @grok is the reply account you tag on X. Grok Bot is a separate product: helpers that do jobs inside your own accounts, around the clock.",
+            text: "Grok is the chat assistant at grok.com. @grok is the reply account you tag on X. Grok Bot is a separate product: helpers that do jobs inside your own accounts, on a schedule or when something happens, without you watching.",
           },
         },
         {
@@ -52,7 +52,7 @@ const jsonLd = {
           name: "How much does Grok Bot cost?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "It can't be bought on its own. It comes with SuperGrok (from $30 a month, not Lite), Cursor Pro (from $20 a month), Cursor Teams (from $40 per person), or by linking X Premium+. Helper usage is a weekly allowance of its own, then extra on demand if you turn that on. Larger companies get it on request.",
+            text: "It can't be bought on its own. Since October 2026 it comes with The X Subscription on Premium ($30 a month), Super ($100) or Ultra ($200); Free and Plus don't include it. Helper usage draws from a weekly pool shared with Grok chat and Grok Build, then prepaid extra usage if you top up. Older SuperGrok, Grok Build (formerly Cursor) and X Premium+ plans keep their own access rules. Companies get it per seat or on request.",
           },
         },
         {
@@ -60,7 +60,7 @@ const jsonLd = {
           name: "What can Grok Bot do?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "xAI offers 56 ready-made helpers across everyday admin, sales, marketing, support, hiring, finance, product, technical and personal tasks — from sorting your inbox and prepping meetings to chasing receipts, screening candidates and booking travel.",
+            text: "Helpers take on recurring work across everyday admin, sales, marketing, support, hiring, finance, product, technical and personal tasks — from sorting your inbox and prepping meetings to chasing receipts, screening candidates and booking travel. This guide lists 56 such jobs, and the official Bot Marketplace has ready-made Bots you can add.",
           },
         },
         {
@@ -68,7 +68,7 @@ const jsonLd = {
           name: "What should I not let Grok Bot do on its own?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Anything that spends money, messages customers or the public, deletes things, grants access, or involves legal or official decisions. Keep those behind your approval, especially while the product is in beta.",
+            text: "Anything that spends money, messages customers or the public, deletes things, grants access, or involves legal or official decisions. Keep those behind your approval, especially while you're still learning how your helpers behave.",
           },
         },
       ],

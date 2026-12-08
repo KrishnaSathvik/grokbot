@@ -22,18 +22,18 @@ export function WhatItIs() {
               </p>
               <p>Then you message it like you&rsquo;d text a coworker, and it goes and does the work.</p>
               <p>
-                The work happens on a computer in the cloud, always on, not on your laptop. It opens websites and clicks
-                through them exactly like a person would, including the clunky old systems that never work with anything
-                else.
+                The work happens on a persistent computer in the cloud, not on your laptop. It sleeps when idle but keeps
+                its files and sign-ins. It opens websites and clicks through them much as a person would, including the
+                clunky old systems that have no connector.
               </p>
               <p>
-                All the helpers on your account share that one computer, so they can hand jobs off — they aren&rsquo;t
-                separate locked rooms. It comes back when the job is finished, or when it needs you to decide something.
+                All your own helpers share that one computer, so they can hand jobs off — they aren&rsquo;t separate
+                locked rooms. It comes back when the job is finished, or when it needs you to decide something.
                 You can have several running at once, each on a different job.
               </p>
             </div>
             <p className="mt-7 max-w-[46ch] border-l-2 border-ink py-3.5 pl-6 text-[clamp(1.125rem,1.6vw,1.375rem)] italic leading-[1.4]">
-              These aren&rsquo;t chatbots you keep prompting. They keep going when your laptop is shut.
+              These aren&rsquo;t chatbots you keep prompting. Work they&rsquo;ve started keeps going when your laptop is shut.
             </p>
           </div>
 

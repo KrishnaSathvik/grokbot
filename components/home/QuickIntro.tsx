@@ -15,11 +15,11 @@ export function QuickIntro() {
           <div className="container-read prose-flow">
             <p>
               You create a helper for one job, log it into the accounts it needs, and message it like you&rsquo;d text a
-              coworker. The work happens on a computer in the cloud that stays on, and it comes back when the job is
+              coworker. The work happens on a persistent computer in the cloud, and it comes back when the job is
               finished or when it needs you to decide something.
             </p>
             <p className="max-w-[46ch] border-l-2 border-ink py-2 pl-6 text-[clamp(1.125rem,1.6vw,1.375rem)] italic leading-[1.4]">
-              These aren&rsquo;t chatbots you keep prompting. They keep going when your laptop is shut.
+              These aren&rsquo;t chatbots you keep prompting. Work they&rsquo;ve started keeps going when your laptop is shut.
             </p>
             <Link href="/how-it-works" className="arrow-link inline-block font-display text-[15px] font-semibold no-underline hover:text-muted">
               Learn how it works{" "}

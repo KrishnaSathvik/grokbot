@@ -37,7 +37,7 @@ export const WEEK: WeekStage[] = [
     day: "Days 6–7",
     title: "Loosen",
     summary: "When you stop finding problems, loosen the reins.",
-    steps: ["Keep the real decisions — money, sending, deleting — behind your approval."],
-    learning: "What it can safely own, and what should always come back to you.",
+    steps: ["Keep the real decisions — money, sending, deleting — behind your approval, with an Ask first rule for each."],
+    learning: "What it can safely own, and what should keep coming back to you.",
   },
 ];
