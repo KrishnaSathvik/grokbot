@@ -61,7 +61,7 @@ Product facts carry official source links. Editorial judgements, such as a Botâ€
 
 ## Pages
 
-Navigation is grouped in `data/navigation.ts` (`NAV_GROUPS`). The header dropdowns, the mobile menu, the footer, the sitemap and `llms.txt` all read from it.
+Navigation is grouped in `data/navigation.ts` (`NAV_GROUPS`). The header dropdowns, the mobile menu, the sitemap and `llms.txt` all read from it.
 
 | Group | Routes |
 | --- | --- |
