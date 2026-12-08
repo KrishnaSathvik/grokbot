@@ -21,8 +21,8 @@ export function CostExplainer() {
           </div>
         </div>
 
-        <h3 className="eyebrow mt-12 text-muted">Plans that include it</h3>
-        <p className="mt-2 font-display text-[13px] text-muted">Prices last checked September 2026</p>
+        <h3 className="eyebrow mt-12 text-muted">X Subscription plans that include it</h3>
+        <p className="mt-2 font-display text-[13px] text-muted">Prices last checked December 8, 2026</p>
         <div className="mt-4 grid grid-cols-1 gap-3.5 font-display sm:grid-cols-2 lg:grid-cols-4">
           {COST.plans.map((p) => (
             <article key={p.name} className={`bg-paper px-5 pb-6 pt-5 ${p.primary ? "border-2 border-ink" : "border border-rule"}`}>
@@ -47,6 +47,9 @@ export function CostExplainer() {
             </li>
           ))}
         </ol>
+
+        <h3 className="eyebrow mt-12 text-muted">On an older plan?</h3>
+        <p className="mt-3 max-w-[64ch] text-[16.5px] leading-[1.6]">{COST.legacy}</p>
 
         <p className="mt-8 max-w-[64ch] text-[16.5px] leading-[1.6] text-muted">{COST.note}</p>
       </SectionHead>

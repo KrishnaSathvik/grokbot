@@ -121,7 +121,7 @@ export default function Page() {
                 open-source recreation
               </a>{" "}
               of the avatar. xAI&rsquo;s own{" "}
-              <a href="https://x.ai/news/designing-grok-bot" target="_blank" rel="noopener">
+              <a href="https://grok.com/news/designing-grok-bot" target="_blank" rel="noopener">
                 design write-up
               </a>{" "}
               is the source for the six working moods.

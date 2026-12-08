@@ -69,9 +69,9 @@ export const PROMPTS: Prompt[] = [
 ];
 
 export const PROMPT_CTAS = [
-  { label: "Get Grok Bot", href: "https://x.ai/bot", solid: true },
-  { label: "Browse all ready-made helpers", href: "https://x.ai/bot/marketplace", solid: false },
-  { label: "Read xAI's guides", href: "https://x.ai/bot/guides", solid: false },
+  { label: "Get Grok Bot", href: "https://grok.com/product/bot", solid: true },
+  { label: "Browse all ready-made helpers", href: "https://grok.com/marketplace", solid: false },
+  { label: "Read xAI's guides", href: "https://grok.com/guides/bot", solid: false },
 ];
 
 export function promptForJob(slug: string): Prompt | undefined {

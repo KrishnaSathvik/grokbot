@@ -97,7 +97,7 @@ export const WILD_PROJECTS: WildProject[] = [
     status: "Official",
     lastChecked: CHECKED,
     lastCheckedLabel: CHECKED_LABEL,
-    href: "https://x.ai/bot/guides/grok-bot-for-mobile-app-development",
+    href: "https://grok.com/guides/bot/grok-bot-for-mobile-app-development",
     domains: ["Engineering", "Marketing"],
     summary:
       "xAI’s mobile-app guide walks through a six-seat studio for Rank’em: orchestrator, analytics/UA, creatives, engineering, infra/deploy, and QA. Handoffs between bots replace pasting context between chat windows. Download and retention claims are author-reported in the official guide.",
@@ -121,7 +121,7 @@ export const WILD_PROJECTS: WildProject[] = [
     status: "Official",
     lastChecked: CHECKED,
     lastCheckedLabel: CHECKED_LABEL,
-    href: "https://x.ai/bot/guides/grok-bot-for-engineering",
+    href: "https://grok.com/guides/bot/grok-bot-for-engineering",
     domains: ["Engineering"],
     summary:
       "An official engineering guide describes specialist engineer bots that launch and monitor cloud coding agents, review PRs on a cadence, and hand merge decisions back to a human when blast radius is high. Productivity figures (including iOS v0 in three weeks) are xAI-reported.",
@@ -145,7 +145,7 @@ export const WILD_PROJECTS: WildProject[] = [
     status: "Official",
     lastChecked: CHECKED,
     lastCheckedLabel: CHECKED_LABEL,
-    href: "https://x.ai/bot/guides/grok-bot-for-marketing",
+    href: "https://grok.com/guides/bot/grok-bot-for-marketing",
     domains: ["Marketing"],
     summary:
       "Six marketing seats (researcher, product marketer, performance marketer, website ops, analyst, project manager) hand work through Docs, Ads, and GitHub PRs while the human owns judgment and live-account approvals.",
@@ -169,7 +169,7 @@ export const WILD_PROJECTS: WildProject[] = [
     status: "Official",
     lastChecked: CHECKED,
     lastCheckedLabel: CHECKED_LABEL,
-    href: "https://x.ai/bot/guides/grok-bot-for-gtm",
+    href: "https://grok.com/guides/bot/grok-bot-for-gtm",
     domains: ["Marketing"],
     summary:
       "xAI’s GTM guide shows overnight prospecting, account experts, forecasting updates, Figma slides, and sales coaching—with the Chief of Staff as the main front door and humans still approving consequential sends.",
@@ -193,7 +193,7 @@ export const WILD_PROJECTS: WildProject[] = [
     status: "Official",
     lastChecked: CHECKED,
     lastCheckedLabel: CHECKED_LABEL,
-    href: "https://x.ai/bot/guides/grok-bot-for-pms",
+    href: "https://grok.com/guides/bot/grok-bot-for-pms",
     domains: ["Engineering"],
     summary:
       "Product manager Kevin Niparko describes specialized bots plus an attention list generated from Slack, email, meetings and calendar—emergent priorities rather than a stale weekly goals doc.",
@@ -216,7 +216,7 @@ export const WILD_PROJECTS: WildProject[] = [
     status: "Official",
     lastChecked: CHECKED,
     lastCheckedLabel: CHECKED_LABEL,
-    href: "https://x.ai/bot/marketplace/bots/projects-manager",
+    href: "https://grok.com/marketplace/bots/projects-manager",
     domains: [],
     summary:
       "Marketplace Bot that coordinates projects from Notion: one row per project, a channel per project, specialists claim tasks. It manages rather than doing every specialist job itself.",
@@ -238,7 +238,7 @@ export const WILD_PROJECTS: WildProject[] = [
     status: "Official",
     lastChecked: CHECKED,
     lastCheckedLabel: CHECKED_LABEL,
-    href: "https://x.ai/bot/marketplace/bots/seo-aeo-desk",
+    href: "https://grok.com/marketplace/bots/seo-aeo-desk",
     domains: ["Marketing"],
     summary:
       "From Grok Bot Team on the Marketplace: paste keywords or connect Search Console to get content ideas and writer-ready briefs aimed at search and AI answers.",
@@ -261,7 +261,7 @@ export const WILD_PROJECTS: WildProject[] = [
     status: "Official",
     lastChecked: CHECKED,
     lastCheckedLabel: CHECKED_LABEL,
-    href: "https://x.ai/bot/marketplace/bots/stalk-bot",
+    href: "https://grok.com/marketplace/bots/stalk-bot",
     domains: ["Marketing"],
     summary:
       "Marketplace product Bot that uses its own research email to walk competitor onboarding on video and pulse pricing, changelogs, jobs and X—never posting or contacting anyone.",
@@ -283,7 +283,7 @@ export const WILD_PROJECTS: WildProject[] = [
     status: "Official",
     lastChecked: CHECKED,
     lastCheckedLabel: CHECKED_LABEL,
-    href: "https://x.ai/bot/marketplace/bots/last30days",
+    href: "https://grok.com/marketplace/bots/last30days",
     domains: ["Marketing"],
     summary:
       "Marketplace research Bot that installs the last30days skill and writes a grounded brief from recent public conversation across major platforms.",
@@ -305,7 +305,7 @@ export const WILD_PROJECTS: WildProject[] = [
     status: "Official",
     lastChecked: CHECKED,
     lastCheckedLabel: CHECKED_LABEL,
-    href: "https://x.ai/bot/marketplace/bots/researchy",
+    href: "https://grok.com/marketplace/bots/researchy",
     domains: ["Engineering"],
     summary:
       "Engineering Marketplace entry positioned as a research and fact-check desk that runs every pass with live web search for sourced, dated claims.",
@@ -327,7 +327,7 @@ export const WILD_PROJECTS: WildProject[] = [
     status: "Official",
     lastChecked: CHECKED,
     lastCheckedLabel: CHECKED_LABEL,
-    href: "https://x.ai/bot/marketplace/bots/engineer-bot",
+    href: "https://grok.com/marketplace/bots/engineer-bot",
     domains: ["Engineering"],
     summary:
       "Hands-off engineering supervisor on the Marketplace: boards work, launches cloud agents on a named repo, watches PRs on a cadence, and asks you to merge.",
@@ -350,7 +350,7 @@ export const WILD_PROJECTS: WildProject[] = [
     status: "Official",
     lastChecked: CHECKED,
     lastCheckedLabel: CHECKED_LABEL,
-    href: "https://x.ai/bot/marketplace/bots/flora",
+    href: "https://grok.com/marketplace/bots/flora",
     domains: ["Personal"],
     summary:
       "Personal Marketplace Bot that keeps a private houseplant care log and weekly reminders—an example of persistent memory plus a routine outside corporate workflows.",
@@ -371,7 +371,7 @@ export const WILD_PROJECTS: WildProject[] = [
     status: "Official",
     lastChecked: CHECKED,
     lastCheckedLabel: CHECKED_LABEL,
-    href: "https://x.ai/bot/marketplace/bots/home-robots",
+    href: "https://grok.com/marketplace/bots/home-robots",
     domains: ["Personal"],
     summary:
       "Personal Marketplace Bot for controlling supported home robots from chat—showing how persistent agents gain narrow physical-world tools.",
@@ -504,7 +504,7 @@ export const WILD_PROJECTS: WildProject[] = [
     status: "Official",
     lastChecked: CHECKED,
     lastCheckedLabel: CHECKED_LABEL,
-    href: "https://x.ai/bot/marketplace/bots/haggle-bot",
+    href: "https://grok.com/marketplace/bots/haggle-bot",
     domains: [],
     summary:
       "Featured on the Marketplace and covered in xAI’s procurement write-up: Haggle Bot maps vendors, unused seats, and renewals, then drafts negotiation moves while a human keeps final say. xAI reports six-figure savings identified in its own run—treat those figures as author-reported.",
@@ -527,7 +527,7 @@ export const WILD_PROJECTS: WildProject[] = [
     status: "Official",
     lastChecked: CHECKED,
     lastCheckedLabel: CHECKED_LABEL,
-    href: "https://x.ai/bot/marketplace/bots/overheard",
+    href: "https://grok.com/marketplace/bots/overheard",
     domains: ["Marketing", "Personal"],
     summary:
       "A featured Marketplace template from Lenny Rachitsky. Import it as a listening/research seat, then tune sources and approval rules for your team before trusting any published summary.",
@@ -550,7 +550,7 @@ export const WILD_PROJECTS: WildProject[] = [
     status: "Official",
     lastChecked: CHECKED,
     lastCheckedLabel: CHECKED_LABEL,
-    href: "https://x.ai/bot/marketplace/bots/tech-demos",
+    href: "https://grok.com/marketplace/bots/tech-demos",
     domains: ["Engineering"],
     summary:
       "An engineering playground Bot: scouts X bookmarks, proposes one demo, waits for approval, then launches a cloud agent into a single monorepo with screenshot/video validation. Write actions on X stay blocked by default.",
@@ -574,7 +574,7 @@ export const WILD_PROJECTS: WildProject[] = [
     status: "Official",
     lastChecked: CHECKED,
     lastCheckedLabel: CHECKED_LABEL,
-    href: "https://x.ai/bot/marketplace/bots/alfred",
+    href: "https://grok.com/marketplace/bots/alfred",
     domains: [],
     summary:
       "An operations Bot for org design: map existing bots to outcomes, spot duplicate jobs, and propose the smallest useful roster. Defaults new bots to zero and waits for an explicit yes before creating or changing anything.",
@@ -597,7 +597,7 @@ export const WILD_PROJECTS: WildProject[] = [
     status: "Official",
     lastChecked: CHECKED,
     lastCheckedLabel: CHECKED_LABEL,
-    href: "https://x.ai/bot/marketplace/bots/ai-search-visibility",
+    href: "https://grok.com/marketplace/bots/ai-search-visibility",
     domains: ["Marketing"],
     summary:
       "Pairs with SEO & AEO Desk: run a fixed set of buyer prompts across answer surfaces, score recommended/cited/mentioned/absent, and turn movement into a weekly brief with one named action. Drafts only—never posts without your yes.",
@@ -620,7 +620,7 @@ export const WILD_PROJECTS: WildProject[] = [
     status: "Official",
     lastChecked: CHECKED,
     lastCheckedLabel: CHECKED_LABEL,
-    href: "https://x.ai/bot/marketplace/bots/nightly-audit-engineer",
+    href: "https://grok.com/marketplace/bots/nightly-audit-engineer",
     domains: ["Engineering"],
     summary:
       "Complements Lingxi’s Engineer Bot with a scheduled audit loop: pick an area, research the repo, open one cleanup PR, and leave merge decisions to you. Confirm timezone and scope before enabling the routine.",

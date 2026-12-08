@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Container } from "@/components/layout/Container";
 import { HERO, ROSTER } from "@/data/hero";
-import { LiveRoster } from "./LiveRoster";
+import { ExampleRoster } from "./ExampleRoster";
 
 export function Hero() {
   return (
@@ -36,7 +36,7 @@ export function Hero() {
               </Link>
             </div>
           </div>
-          <LiveRoster entries={ROSTER} label={HERO.rosterLabel} />
+          <ExampleRoster entries={ROSTER} label={HERO.rosterLabel} />
         </div>
       </Container>
     </header>

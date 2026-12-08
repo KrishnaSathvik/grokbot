@@ -71,7 +71,7 @@ const STARTER_POSTS: BlogPost[] = [
         type: "p",
         text: "Some examples below come directly from xAI. Others are open-source projects or community builds. Those distinctions matter: an official case tells us what the product is designed to support; a community post tells us what someone says they built, not necessarily what has been independently verified.",
       },
-      { type: "h2", text: "1. A six-Bot mobile game studio", href: "https://x.ai/bot/guides/grok-bot-for-mobile-app-development", badge: "OFFICIAL" },
+      { type: "h2", text: "1. A six-Bot mobile game studio", href: "https://grok.com/guides/bot/grok-bot-for-mobile-app-development", badge: "OFFICIAL" },
       {
         type: "p",
         text: "One of xAI’s most concrete examples is Rank’em, a mobile game operated with a team of six Grok Bots. Different Bots handle different parts of the work around the app, including analytics and user acquisition. The author reported that the game had crossed 1,000 iOS and Android downloads during the week described in the guide.",
@@ -80,7 +80,7 @@ const STARTER_POSTS: BlogPost[] = [
         type: "p",
         text: "The useful lesson is not “AI built a game.” It is the division of labor. One persistent agent is not being asked to remember every job in the company.",
       },
-      { type: "h2", text: "2. An engineering team managing other coding agents", href: "https://x.ai/bot/guides/grok-bot-for-engineering", badge: "OFFICIAL" },
+      { type: "h2", text: "2. An engineering team managing other coding agents", href: "https://grok.com/guides/bot/grok-bot-for-engineering", badge: "OFFICIAL" },
       {
         type: "p",
         text: "An xAI engineering guide describes Grok Bots supervising cloud coding agents, checking work and keeping engineering jobs moving while the human is away. The post also reports significant internal development output, including an early Grok Bot iOS build completed using Grok Bot.",
@@ -89,7 +89,7 @@ const STARTER_POSTS: BlogPost[] = [
         type: "p",
         text: "This suggests a different use for persistent agents: managing agent work, not necessarily writing every line themselves.",
       },
-      { type: "h2", text: "3. A six-seat marketing department", href: "https://x.ai/bot/guides/grok-bot-for-marketing", badge: "OFFICIAL" },
+      { type: "h2", text: "3. A six-seat marketing department", href: "https://grok.com/guides/bot/grok-bot-for-marketing", badge: "OFFICIAL" },
       {
         type: "p",
         text: "Another official guide describes six marketing roles: Market Researcher, Product Marketer, Performance Marketer, Website Ops, Marketing Analyst and Project Manager.",
@@ -98,27 +98,27 @@ const STARTER_POSTS: BlogPost[] = [
         type: "p",
         text: "Research can flow into positioning in Google Docs, approved copy into Google Ads structures, page briefs into code and GitHub PRs, and campaign data back into analysis. The human still owns the judgment layer and live-account approvals.",
       },
-      { type: "h2", text: "4. A GTM team that works overnight", href: "https://x.ai/bot/guides/grok-bot-for-gtm", badge: "OFFICIAL" },
+      { type: "h2", text: "4. A GTM team that works overnight", href: "https://grok.com/guides/bot/grok-bot-for-gtm", badge: "OFFICIAL" },
       {
         type: "p",
         text: "xAI’s GTM guide includes a Chief of Staff, prospecting Bot, customer experts, forecasting, slides and sales coaching. The prospecting setup can research accounts overnight and leave material ready for review the next morning.",
       },
-      { type: "h2", text: "5. A PM with an agent team", href: "https://x.ai/bot/guides/grok-bot-for-pms", badge: "OFFICIAL" },
+      { type: "h2", text: "5. A PM with an agent team", href: "https://grok.com/guides/bot/grok-bot-for-pms", badge: "OFFICIAL" },
       {
         type: "p",
         text: "xAI product manager Kevin Niparko describes using specialized Bots for engineering management, engineering, analytics, product work and recruiting. One particularly interesting idea is an attention list generated from the work actually happening across Slack, email, meetings and calendar activity.",
       },
-      { type: "h2", text: "6. Projects Manager", href: "https://x.ai/bot/marketplace/bots/projects-manager", badge: "MARKETPLACE" },
+      { type: "h2", text: "6. Projects Manager", href: "https://grok.com/marketplace/bots/projects-manager", badge: "MARKETPLACE" },
       {
         type: "p",
         text: "The official Marketplace includes Projects Manager, which uses Notion projects and tasks as an operating layer for specialist Bots. The manager coordinates; the specialists execute.",
       },
-      { type: "h2", text: "7. SEO & AEO Desk", href: "https://x.ai/bot/marketplace", badge: "MARKETPLACE" },
+      { type: "h2", text: "7. SEO & AEO Desk", href: "https://grok.com/marketplace", badge: "MARKETPLACE" },
       {
         type: "p",
         text: "The Marketplace’s SEO & AEO Desk converts keyword or Search Console input into content ideas and writer-ready briefs.",
       },
-      { type: "h2", text: "8. Stalk Bot", href: "https://x.ai/bot/marketplace/product", badge: "MARKETPLACE" },
+      { type: "h2", text: "8. Stalk Bot", href: "https://grok.com/marketplace/product", badge: "MARKETPLACE" },
       {
         type: "p",
         text: "Stalk Bot takes competitive research unusually far: its Marketplace description says it can sign up for competitor newsletters and products, walk onboarding, and monitor pricing, changelogs, hiring and X.",
@@ -143,7 +143,7 @@ const STARTER_POSTS: BlogPost[] = [
         type: "p",
         text: "The grokbot-for-gtm repository packages a complete outbound workflow: account research, cold email, LinkedIn activity, reply handling and meeting logging.",
       },
-      { type: "h2", text: "13. Physical-world and home experiments", href: "https://x.ai/bot/marketplace/personal", badge: "MARKETPLACE" },
+      { type: "h2", text: "13. Physical-world and home experiments", href: "https://grok.com/marketplace/personal", badge: "MARKETPLACE" },
       {
         type: "p",
         text: "The ecosystem is already moving outside browser-only knowledge work. The official Marketplace includes Home robots and Flora for plant care—exactly the kinds of projects worth watching because they reveal what happens when persistent agents gain narrow tools rather than being asked to “do everything.”",
@@ -153,12 +153,12 @@ const STARTER_POSTS: BlogPost[] = [
         type: "p",
         text: "Community indexes have documented a public Marketing OS built around Grok Bot with modules for audits, copy, ads, GEO, email, social, launches and positioning. This belongs in the community example bucket rather than the official-capability bucket.",
       },
-      { type: "h2", text: "15. last30days research Bot", href: "https://x.ai/bot/marketplace/product", badge: "MARKETPLACE" },
+      { type: "h2", text: "15. last30days research Bot", href: "https://grok.com/marketplace/product", badge: "MARKETPLACE" },
       {
         type: "p",
         text: "last30days researches what people actually say about a topic across Reddit, X, YouTube, TikTok, Hacker News, GitHub and the web—then writes a grounded brief. It is a strong Marketplace example of multi-source research with receipts.",
       },
-      { type: "h2", text: "The pattern behind the interesting builds", href: "https://docs.x.ai/grok-bot/bots" },
+      { type: "h2", text: "The pattern behind the interesting builds", href: "https://docs.grok.com/grok-bot/bots" },
       {
         type: "p",
         text: "The best examples do not start with “make me an AI employee.” They start with a job.",
@@ -312,12 +312,12 @@ const STARTER_POSTS: BlogPost[] = [
         type: "p",
         text: "The official Marketplace currently lists on the order of eighty public templates across engineering, sales, marketing, design, personal work, recruiting, product and operations—with a Featured row that rotates notable bots.",
       },
-      { type: "h2", text: "Haggle Bot", badge: "MARKETPLACE", href: "https://x.ai/bot/marketplace/bots/haggle-bot" },
+      { type: "h2", text: "Haggle Bot", badge: "MARKETPLACE", href: "https://grok.com/marketplace/bots/haggle-bot" },
       {
         type: "p",
         text: "From Grok Bot Team: maps vendor spend, unused seats and renewals, then drafts negotiation moves. xAI’s procurement write-up is the best public case study—savings figures are author-reported, and every vendor-facing send still needs a human yes.",
       },
-      { type: "h2", text: "Projects Manager", badge: "MARKETPLACE", href: "https://x.ai/bot/marketplace/bots/projects-manager" },
+      { type: "h2", text: "Projects Manager", badge: "MARKETPLACE", href: "https://grok.com/marketplace/bots/projects-manager" },
       {
         type: "p",
         text: "Projects Manager turns Notion projects and tasks into a coordination layer for specialist Bots.",
@@ -326,7 +326,7 @@ const STARTER_POSTS: BlogPost[] = [
         type: "p",
         text: "What makes it interesting is what it doesn’t do: it manages the project rather than pretending to be every specialist itself.",
       },
-      { type: "h2", text: "SEO & AEO Desk", badge: "MARKETPLACE", href: "https://x.ai/bot/marketplace/bots/seo-aeo-desk" },
+      { type: "h2", text: "SEO & AEO Desk", badge: "MARKETPLACE", href: "https://grok.com/marketplace/bots/seo-aeo-desk" },
       {
         type: "p",
         text: "This Bot takes keyword input or Search Console data and turns it into content ideas and writer-ready briefs.",
@@ -335,22 +335,22 @@ const STARTER_POSTS: BlogPost[] = [
         type: "p",
         text: "For teams experimenting with agent-assisted content operations, this is a more grounded starting point than “write 100 SEO posts.”",
       },
-      { type: "h2", text: "Researchy", badge: "MARKETPLACE", href: "https://x.ai/bot/marketplace/bots/researchy" },
+      { type: "h2", text: "Researchy", badge: "MARKETPLACE", href: "https://grok.com/marketplace/bots/researchy" },
       {
         type: "p",
         text: "Researchy is positioned as a sourced research and fact-check desk using live search. That makes it useful to study if your Bot’s output needs dated evidence rather than pure model memory.",
       },
-      { type: "h2", text: "Lingxi’s Engineer Bot", badge: "MARKETPLACE", href: "https://x.ai/bot/marketplace/bots/engineer-bot" },
+      { type: "h2", text: "Lingxi’s Engineer Bot", badge: "MARKETPLACE", href: "https://grok.com/marketplace/bots/engineer-bot" },
       {
         type: "p",
         text: "This one acts more like an engineering supervisor: it boards work, launches cloud coding agents, watches pull requests and escalates merge decisions.",
       },
-      { type: "h2", text: "Stalk Bot", badge: "MARKETPLACE", href: "https://x.ai/bot/marketplace/bots/stalk-bot" },
+      { type: "h2", text: "Stalk Bot", badge: "MARKETPLACE", href: "https://grok.com/marketplace/bots/stalk-bot" },
       {
         type: "p",
         text: "Stalk Bot is a competitor-intelligence setup that monitors products, newsletters, pricing, jobs, changelogs and public X activity.",
       },
-      { type: "h2", text: "Flora", badge: "MARKETPLACE", href: "https://x.ai/bot/marketplace/bots/flora" },
+      { type: "h2", text: "Flora", badge: "MARKETPLACE", href: "https://grok.com/marketplace/bots/flora" },
       {
         type: "p",
         text: "Not every Bot is corporate. Flora keeps a private plant-care log and weekly reminders, showing how persistent memory plus a routine can produce a useful personal workflow.",

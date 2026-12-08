@@ -34,7 +34,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       {
         type: "h2",
         text: "1. Market Researcher",
-        href: "https://x.ai/bot/guides/grok-bot-for-marketing",
+        href: "https://grok.com/guides/bot/grok-bot-for-marketing",
       },
       {
         type: "p",
@@ -43,7 +43,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       {
         type: "h2",
         text: "2. Product Marketer",
-        href: "https://x.ai/bot/guides/grok-bot-for-marketing",
+        href: "https://grok.com/guides/bot/grok-bot-for-marketing",
       },
       {
         type: "p",
@@ -52,7 +52,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       {
         type: "h2",
         text: "3. Performance Marketer",
-        href: "https://x.ai/bot/guides/grok-bot-for-marketing",
+        href: "https://grok.com/guides/bot/grok-bot-for-marketing",
       },
       {
         type: "p",
@@ -61,7 +61,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       {
         type: "h2",
         text: "4. Website Ops",
-        href: "https://x.ai/bot/marketplace/bots/website-ops",
+        href: "https://grok.com/marketplace/bots/website-ops",
       },
       {
         type: "p",
@@ -74,7 +74,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       {
         type: "h2",
         text: "5. Marketing Analyst",
-        href: "https://x.ai/bot/guides/grok-bot-for-marketing",
+        href: "https://grok.com/guides/bot/grok-bot-for-marketing",
       },
       {
         type: "p",
@@ -83,7 +83,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       {
         type: "h2",
         text: "6. Project Manager",
-        href: "https://x.ai/bot/guides/grok-bot-for-marketing",
+        href: "https://grok.com/guides/bot/grok-bot-for-marketing",
       },
       {
         type: "p",
@@ -134,7 +134,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       {
         type: "h2",
         text: "1. Bug reproduction",
-        href: "https://x.ai/bot/guides/grok-bot-for-engineering",
+        href: "https://grok.com/guides/bot/grok-bot-for-engineering",
       },
       {
         type: "p",
@@ -143,7 +143,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       {
         type: "h2",
         text: "2. Managing coding agents",
-        href: "https://x.ai/bot/guides/grok-bot-for-engineering",
+        href: "https://grok.com/guides/bot/grok-bot-for-engineering",
       },
       {
         type: "p",
@@ -152,7 +152,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       {
         type: "h2",
         text: "3. PR preparation and review loops",
-        href: "https://x.ai/bot/guides/grok-bot-for-engineering",
+        href: "https://grok.com/guides/bot/grok-bot-for-engineering",
       },
       {
         type: "p",
@@ -293,7 +293,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       {
         type: "h2",
         text: "1. The attention list",
-        href: "https://x.ai/bot/guides/grok-bot-for-pms",
+        href: "https://grok.com/guides/bot/grok-bot-for-pms",
       },
       {
         type: "p",
@@ -360,7 +360,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       {
         type: "h2",
         text: "Recommended architecture",
-        href: "https://docs.x.ai/grok-bot/bots",
+        href: "https://docs.grok.com/grok-bot/bots",
       },
       {
         type: "quote",
@@ -431,7 +431,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       {
         type: "h2",
         text: "1. Keyword → opportunity",
-        href: "https://x.ai/bot/marketplace/bots/seo-aeo-desk",
+        href: "https://grok.com/marketplace/bots/seo-aeo-desk",
       },
       {
         type: "p",
@@ -460,7 +460,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       {
         type: "h2",
         text: "6. AI visibility testing",
-        href: "https://x.ai/bot/marketplace/bots/ai-search-visibility",
+        href: "https://grok.com/marketplace/bots/ai-search-visibility",
       },
       {
         type: "p",
@@ -629,7 +629,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       {
         type: "h2",
         text: "1. One user, one shared Bot computer",
-        href: "https://docs.x.ai/grok-bot/approvals-security-and-privacy",
+        href: "https://docs.grok.com/grok-bot/approvals-security-and-privacy",
       },
       {
         type: "quote",
@@ -647,7 +647,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       {
         type: "h2",
         text: "3. Local computer execution is separate",
-        href: "https://docs.x.ai/grok-bot/approvals-security-and-privacy",
+        href: "https://docs.grok.com/grok-bot/approvals-security-and-privacy",
       },
       {
         type: "p",
@@ -716,7 +716,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       {
         type: "h2",
         text: "Marketplace examples that include X",
-        href: "https://x.ai/bot/marketplace/product",
+        href: "https://grok.com/marketplace/product",
       },
       {
         type: "p",
@@ -729,7 +729,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
       {
         type: "h2",
         text: "GTM and account context",
-        href: "https://x.ai/bot/guides/grok-bot-for-gtm",
+        href: "https://grok.com/guides/bot/grok-bot-for-gtm",
       },
       {
         type: "p",

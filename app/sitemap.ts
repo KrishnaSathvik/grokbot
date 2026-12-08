@@ -2,14 +2,14 @@ import type { MetadataRoute } from "next";
 import { BLOG_POSTS } from "@/data/blog";
 import { GUIDE_PAGES } from "@/data/navigation";
 import { WILD_PROJECTS } from "@/data/wild";
-import { LAST_UPDATED_ISO, SITE_URL, SITE_INDEXABLE } from "@/lib/site";
+import { LAST_UPDATED_ISO, pageUpdatedIso, SITE_URL, SITE_INDEXABLE } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   if (!SITE_INDEXABLE) return [];
 
   const guides = GUIDE_PAGES.map((p) => ({
     url: `${SITE_URL}${p.href === "/" ? "/" : p.href}`,
-    lastModified: LAST_UPDATED_ISO,
+    lastModified: pageUpdatedIso(p.href),
     changeFrequency: "weekly" as const,
     priority: p.href === "/" ? 1 : 0.8,
   }));

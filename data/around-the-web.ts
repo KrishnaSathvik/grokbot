@@ -20,7 +20,7 @@ export const AROUND_THE_WEB: AroundTheWebItem[] = [
     venue: "x.ai/news",
     description:
       "Official case study for Haggle Bot: unused SaaS seats, renewals, and office-supply shopping with human approval on every vendor-facing send—author-reported savings figures.",
-    href: "https://x.ai/news/grok-bot-procurement",
+    href: "https://grok.com/news/grok-bot-procurement",
     lastChecked: "2026-09-25",
   },
   {

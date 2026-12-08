@@ -36,7 +36,7 @@ export function JobDialog({ job, onClose }: { job: Job | null; onClose: () => vo
   const matchedPrompt = job ? promptForJob(job.slug) : undefined;
   const prompt = job ? {
     text: matchedPrompt?.text ?? `Help me with ${job.title.toLowerCase()}. Here is the task: ${job.description} Ask me for the scope and any information you need before starting. Show me the first result for review, and ask for approval before sending, paying, deleting or making changes.`,
-    href: matchedPrompt?.href ?? "https://x.ai/bot",
+    href: matchedPrompt?.href ?? "https://grok.com/product/bot",
   } : undefined;
 
   return (
@@ -98,7 +98,7 @@ export function JobDialog({ job, onClose }: { job: Job | null; onClose: () => vo
                 </a>
               </>
             ) : (
-              <a href="https://x.ai/bot/use-cases" target="_blank" rel="noopener" className="pill pill-solid">
+              <a href="https://grok.com/guides/bot/templates" target="_blank" rel="noopener" className="pill pill-solid">
                 See xAI&rsquo;s version ↗
               </a>
             )}

@@ -45,7 +45,7 @@ const ITEMS = [
       <>
         Put a few helpers in one chat and they hand jobs between themselves, with one of them keeping the others on
         track. You step in for the real decisions. You can also{" "}
-        <a href="https://x.ai/news/grok-bot-and-x" target="_blank" rel="noopener">
+        <a href="https://grok.com/news/grok-bot-and-x" target="_blank" rel="noopener">
           connect X
         </a>
         , so a helper can search posts, read your timeline and check mentions. Paid users get some free X API credits

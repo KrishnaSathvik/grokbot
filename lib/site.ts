@@ -12,7 +12,23 @@ export const SITE_NAME = "Grok Bot Explained";
 export const SITE_TITLE = seoPage("/").title;
 export const SITE_SHORT_TITLE = SITE_NAME;
 export const SITE_DESCRIPTION = "Learn what Grok Bot is, how it works, what jobs you can hand over, how the avatar system works, how to get started, and what to trust it with.";
-export const LAST_UPDATED_ISO = "2026-09-24";
+export const LAST_UPDATED_ISO = "2026-12-08";
+
+/**
+ * When each guide page's own content last changed. Pages not listed here were
+ * last revised in the September 2026 pass. Bump an entry when you change that
+ * page's content, so the sitemap doesn't claim the whole site moved at once.
+ */
+const PAGE_UPDATED_ISO: Record<string, string> = {
+  "/": "2026-12-08",
+  "/trust-and-cost": "2026-12-08",
+  "/sources": "2026-12-08",
+};
+const PREVIOUS_PASS_ISO = "2026-09-24";
+
+export function pageUpdatedIso(href: string): string {
+  return PAGE_UPDATED_ISO[href] ?? PREVIOUS_PASS_ISO;
+}
 
 export function pageMetadata(href: string): Metadata {
   const page = seoPage(href);
