@@ -1,6 +1,6 @@
 /**
  * Shared shapes for hand-written reference content (features, recipes,
- * glossary, reference guides, collections). Generated marketplace and
+ * glossary, reference guides). Generated marketplace and
  * release data has its own types in `lib/content/generated.ts`.
  *
  * Every record that states a product fact carries at least one official
@@ -120,24 +120,4 @@ export interface ReferenceDoc {
   sections: ReferenceSection[];
   sources: SourceLink[];
   related?: SourceLink[];
-}
-
-/* ------------------------------------------------------------- Collections */
-
-export type CollectionItemKind = "bot" | "recipe" | "plugin" | "job" | "page";
-
-export interface CollectionItem {
-  kind: CollectionItemKind;
-  /** Bot slug, recipe slug, plugin/connector slug, job slug, or internal href for "page". */
-  ref: string;
-  /** Why it is in the set. */
-  note: string;
-}
-
-export interface Collection {
-  slug: string;
-  title: string;
-  summary: string;
-  audience: string;
-  items: CollectionItem[];
 }

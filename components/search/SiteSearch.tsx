@@ -5,7 +5,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import type { SearchEntry, SearchKind } from "@/lib/search/index";
 
-const KIND_ORDER: SearchKind[] = ["Page", "Feature", "Section", "Bot", "Connector", "Recipe", "Term", "Post", "Job", "Project", "Release", "Plugin"];
+const KIND_ORDER: SearchKind[] = ["Page", "Feature", "Section", "Bot", "Connector", "Recipe", "Term", "Post", "Job", "Project", "Plugin"];
 const KIND_WEIGHT = Object.fromEntries(KIND_ORDER.map((k, i) => [k, KIND_ORDER.length - i])) as Record<SearchKind, number>;
 
 function score(e: SearchEntry, words: string[]): number {

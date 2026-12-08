@@ -18,8 +18,6 @@ function lastModified(href: string): string {
       return day(BOTS_DATASET.updatedAt);
     case "/plugins":
       return day(PLUGINS_DATASET.updatedAt);
-    case "/changelog":
-      return day(RELEASES_DATASET.updatedAt);
     case "/whats-new":
       return latest(NEWS_DATASET.updatedAt, RELEASES_DATASET.updatedAt);
     case "/blog":

@@ -247,9 +247,8 @@ export const COMPARE_DOC: ReferenceDoc = {
     { label: "Grok Bot release notes", href: "https://grok.com/product/bot/changelog" },
   ],
   related: [
-    { label: "Pricing", href: "/pricing" },
+    { label: "Trust & cost", href: "/trust-and-cost" },
     { label: "How it works", href: "/how-it-works" },
-    { label: "Trust and cost", href: "/trust-and-cost" },
     { label: "Developers", href: "/developers" },
   ],
 };

@@ -2,8 +2,8 @@
 
 - `data/seo.ts`: page titles, descriptions and social copy. Reference pages derive theirs from `data/reference/`. `ogPath()` maps each route to its card in `public/og/`.
 - `lib/site.ts`: site identity, canonical origin, indexing switch, and the `pageMetadata` / `articleMetadata` helpers.
-- `public/og/*.png`: one 1200 × 630 card per page (27 in all), rendered by `scripts/render-og.ts` in a single shared design. Blog posts share `blog.png`; Bot, plugin and project detail pages share their hub's card.
-- `app/sitemap.ts`, `app/robots.ts`, `app/rss.xml`, `app/llms.txt`, `app/llms-full.txt`: all generated at build time from the same data.
+- `public/og/*.png`: one 1200 × 630 card per page (24 in all), rendered by `scripts/render-og.ts` in a single shared design. Blog posts share `blog.png`; Bot, plugin and project detail pages share their hub's card.
+- `app/sitemap.ts`, `app/robots.ts`, `app/llms.txt`, `app/llms-full.txt`: all generated at build time from the same data.
 
 ## Content layers
 
@@ -37,4 +37,4 @@ SITE_URL=https://www.grokbotexplained.app SITE_INDEXING=true npm run build
 npm start
 ```
 
-Then check `/robots.txt`, `/sitemap.xml`, `/rss.xml`, `/llms.txt`, and the canonical, `og:image` and JSON-LD tags of a few pages. Rebuild without the variables before running `npm run test:e2e`.
+Then check `/robots.txt`, `/sitemap.xml`, `/llms.txt`, and the canonical, `og:image` and JSON-LD tags of a few pages. Rebuild without the variables before running `npm run test:e2e`.

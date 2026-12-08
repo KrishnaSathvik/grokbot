@@ -492,7 +492,6 @@ export const BLOG_DEC_B: BlogPost[] = [
           "/skills: write the skill a routine will run.",
           "/trust-and-cost: how usage and approvals work for unattended runs.",
           "/troubleshooting: when a routine doesn’t run or fails.",
-          "/pricing: weekly usage on the plans that include Grok Bot.",
         ],
       },
     ],
@@ -950,7 +949,7 @@ export const BLOG_DEC_B: BlogPost[] = [
     group: "start",
     related: [
       { href: "/team-bots", label: "Team Bots" },
-      { href: "/pricing", label: "Pricing" },
+      { href: "/trust-and-cost", label: "Trust & cost" },
       { href: "/security", label: "Security" },
       { href: "/skills", label: "Skills" },
     ],
@@ -1160,7 +1159,6 @@ export const BLOG_DEC_B: BlogPost[] = [
         type: "ul",
         items: [
           "/team-bots: our full Team Bots guide.",
-          "/pricing: which plans include Grok Bot and Team Bots.",
           "/security: admin controls for sharing, logins and Slack access.",
           "/skills: build the skills a Team Bot will share.",
           "/getting-started: set up your first personal Bot before sharing one.",

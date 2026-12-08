@@ -237,7 +237,7 @@ export const FEATURES: Feature[] = [
     sources: [{ label: "Grok Bot for mobile", href: `${DOCS}/mobile` }],
     related: [
       { label: "Getting started", href: "/getting-started" },
-      { label: "Pricing", href: "/pricing" },
+      { label: "Trust & cost", href: "/trust-and-cost" },
     ],
   },
 
@@ -302,7 +302,7 @@ export const FEATURES: Feature[] = [
     related: [
       { label: "Routine recipes", href: "/routines" },
       { label: "Skills", href: "/skills" },
-      { label: "Pricing", href: "/pricing" },
+      { label: "Trust & cost", href: "/trust-and-cost" },
     ],
   },
   {
@@ -435,7 +435,7 @@ export const FEATURES: Feature[] = [
     ],
     related: [
       { label: "Team Bots", href: "/team-bots" },
-      { label: "Pricing", href: "/pricing" },
+      { label: "Trust & cost", href: "/trust-and-cost" },
     ],
   },
   {
@@ -533,7 +533,7 @@ export const FEATURES: Feature[] = [
     ],
     related: [
       { label: "Getting started", href: "/getting-started" },
-      { label: "Pricing", href: "/pricing" },
+      { label: "Trust & cost", href: "/trust-and-cost" },
     ],
   },
 
@@ -762,7 +762,7 @@ export const FEATURES: Feature[] = [
     related: [
       { label: "Security", href: "/security" },
       { label: "Team Bots", href: "/team-bots" },
-      { label: "Pricing", href: "/pricing" },
+      { label: "Trust & cost", href: "/trust-and-cost" },
     ],
   },
 ];

@@ -13,14 +13,11 @@ const ROUTES = [
   { href: "/in-the-wild", h1: /in the wild/i, title: /in the Wild/i },
   { href: "/bots", h1: /Marketplace Bots/, title: /Marketplace Directory/ },
   { href: "/plugins", h1: /plugins and connectors/, title: /Plugins/ },
-  { href: "/changelog", h1: /Every Grok Bot release/, title: /Changelog/ },
   { href: "/whats-new", h1: /What’s new/, title: /What’s New/ },
   { href: "/features", h1: /Everything a Grok Bot can do/, title: /Features/ },
   { href: "/glossary", h1: /terms, defined/, title: /Glossary/ },
-  { href: "/pricing", h1: /costs/, title: /Pricing/ },
   { href: "/skills", h1: /skills you can copy/, title: /Skill Recipes/ },
   { href: "/routines", h1: /routines you can copy/, title: /Routine Recipes/ },
-  { href: "/collections", h1: /Starter collections/, title: /Collections/ },
   { href: "/team-bots", h1: /Team Bots/, title: /Team Bots/ },
   { href: "/pages", h1: /Pages/, title: /Pages/ },
   { href: "/templates", h1: /templates/i, title: /Templates/ },
@@ -149,16 +146,6 @@ test.describe("directories", () => {
     await expect(page.getByRole("heading", { name: /Marketplace Bots that use GitHub/ })).toBeVisible();
   });
 
-  test("changelog filters by platform", async ({ page, isMobile }) => {
-    await page.goto("/changelog");
-    const visible = page.locator("article[data-filter-item]:visible");
-    const all = await visible.count();
-    if (isMobile) await page.getByRole("combobox", { name: "Platform" }).selectOption("desktop");
-    else await page.getByRole("button", { name: /^Desktop/ }).click();
-    await expect.poll(() => visible.count()).toBeLessThan(all);
-    await expect(visible.first()).toContainText("Desktop");
-  });
-
   test("search finds a Bot from the JSON index", async ({ page }) => {
     await page.goto("/search?q=morning%20newspaper");
     await expect(page.locator(`a[href="/bots/the-morning-newspaper"]`)).toBeVisible();
@@ -175,10 +162,7 @@ test.describe("directories", () => {
 });
 
 test.describe("feeds and data", () => {
-  test("rss, llms.txt and the JSON API respond", async ({ request }) => {
-    const rss = await request.get("/rss.xml");
-    expect(rss.headers()["content-type"]).toContain("xml");
-    expect(await rss.text()).toContain("<rss");
+  test("llms.txt and the JSON API respond", async ({ request }) => {
     const llms = await request.get("/llms.txt");
     expect(await llms.text()).toContain("# Grok Bot Explained");
     const index = await (await request.get("/api/v1/index.json")).json();
