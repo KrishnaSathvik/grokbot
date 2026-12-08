@@ -21,6 +21,9 @@ export const LAST_UPDATED_ISO = "2026-12-08";
  */
 const PAGE_UPDATED_ISO: Record<string, string> = {
   "/": "2026-12-08",
+  "/how-it-works": "2026-12-08",
+  "/jobs": "2026-12-08",
+  "/avatar-system": "2026-12-08",
   "/trust-and-cost": "2026-12-08",
   "/sources": "2026-12-08",
 };
@@ -30,12 +33,30 @@ export function pageUpdatedIso(href: string): string {
   return PAGE_UPDATED_ISO[href] ?? PREVIOUS_PASS_ISO;
 }
 
+/**
+ * Keep a meta description within what search results show (about 160
+ * characters): whole sentences where possible, otherwise cut at a word.
+ */
+export function metaDescription(text: string, max = 160): string {
+  const t = text.trim();
+  if (t.length <= max) return t;
+  const sentences = t.match(/[^.!?]+[.!?]+(\s|$)/g) ?? [];
+  let out = "";
+  for (const s of sentences) {
+    if ((out + s).trim().length > max) break;
+    out += s;
+  }
+  if (out.trim().length >= 70) return out.trim();
+  const cut = t.slice(0, max - 1);
+  return `${cut.slice(0, cut.lastIndexOf(" ")).replace(/[\s,;:—–-]+$/, "")}…`;
+}
+
 export function pageMetadata(href: string): Metadata {
   const page = seoPage(href);
   const image = { url: ogPath(href), width: 1200, height: 630, alt: `${page.headline} — ${page.support}`, type: "image/png" };
   return {
     title: { absolute: page.title },
-    description: page.description,
+    description: metaDescription(page.description),
     alternates: origin ? { canonical: href } : undefined,
     openGraph: { type: "website", title: page.ogTitle, description: page.ogDescription, url: href, siteName: SITE_NAME, locale: "en_US", images: [image] },
     twitter: { card: "summary_large_image", title: page.ogTitle, description: page.ogDescription, images: [image] },
@@ -66,17 +87,17 @@ export function articleMetadata({
     url: ogPath(ogImageHref),
     width: 1200,
     height: 630,
-    alt: `${ogTitle} — ${ogDescription}`,
+    alt: ogTitle,
     type: "image/png" as const,
   };
   return {
     title: { absolute: title },
-    description,
+    description: metaDescription(description),
     alternates: origin ? { canonical: href } : undefined,
     openGraph: {
       type: "article",
       title: ogTitle,
-      description: ogDescription,
+      description: metaDescription(ogDescription, 200),
       url: href,
       siteName: SITE_NAME,
       locale: "en_US",
@@ -84,7 +105,7 @@ export function articleMetadata({
       ...(publishedAt ? { publishedTime: publishedAt } : {}),
       ...(modifiedAt ? { modifiedTime: modifiedAt } : {}),
     },
-    twitter: { card: "summary_large_image", title: ogTitle, description: ogDescription, images: [image] },
+    twitter: { card: "summary_large_image", title: ogTitle, description: metaDescription(ogDescription, 200), images: [image] },
   };
 }
 

@@ -495,7 +495,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
   {
     slug: "grok-bot-seo-aeo",
     title: "Grok Bot for SEO & AEO: What You Can Actually Automate",
-    seoTitle: "Grok Bot for SEO & AEO: Research, Briefs, Audits and AI Search Visibility",
+    seoTitle: "Grok Bot for SEO & AEO: Research, Briefs, Audits and AI Search",
     description:
       "Learn how Grok Bot can support SEO and AEO workflows through keyword research, content briefs, page audits, Search Console analysis, and AI-search visibility checks.",
     ogTitle: "Grok Bot for SEO & AEO",
@@ -716,7 +716,7 @@ export const BLOG_CLUSTER_POSTS: BlogPost[] = [
   {
     slug: "grok-bot-security-shared-computer",
     title: "Grok Bot Security: What the Shared Computer Model Actually Means",
-    seoTitle: "Grok Bot Security: Shared Computers, Credentials and Approval Boundaries",
+    seoTitle: "Grok Bot Security: Shared Computers, Credentials and Approvals",
     description:
       "Understand Grok Bot’s security model: the shared cloud computer, credential access, local-computer permissions, approvals, and why separate Bots are not security boundaries.",
     ogTitle: "Grok Bot Security",

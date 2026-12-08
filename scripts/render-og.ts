@@ -50,7 +50,7 @@ const OGS: Og[] = [
     { eyebrow: "GitHub", title: "Open source", body: "Public repositories." },
     { eyebrow: "Community", title: "Use cases", body: "Labelled as the poster’s own." },
   ] },
-  { file: "bots", headline: "Every Marketplace Bot, explained", support: "Apps, routines, playbooks and how much oversight each one needs.", cards: [
+  { file: "bots", headline: "Every Marketplace Bot, explained", support: "The apps, routines and skills of each one, and what to check before you add it.", cards: [
     { eyebrow: "Sales", title: "Account Research Desk", body: "Pre-call briefs and account plans." },
     { eyebrow: "Marketing", title: "SEO & AEO Desk", body: "Briefs for search and AI answers." },
     { eyebrow: "Engineering", title: "Engineer Bot", body: "Boards work and launches agents." },
@@ -66,7 +66,7 @@ const OGS: Og[] = [
     { eyebrow: "Desktop", title: "New", body: "What each release adds." },
     { eyebrow: "iPhone", title: "Improved", body: "What got better." },
     { eyebrow: "Android", title: "Fixed", body: "What stopped breaking." },
-    { eyebrow: "Daily", title: "Imported", body: "From the official changelog." },
+    { eyebrow: "Search", title: "Every release", body: "In one searchable list." },
   ] },
   { file: "whats-new", headline: "What’s new in Grok Bot", support: "The latest announcements and releases, in plain English.", cards: [
     { eyebrow: "Nov 11, 2026", title: "Grok Bot 1.0", body: "Team Bots, meetings, initiative." },
@@ -132,7 +132,7 @@ const OGS: Og[] = [
     { eyebrow: "Approvals", title: "Your yes first", body: "For risky actions." },
     { eyebrow: "Secrets", title: "Vault", body: "Credentials kept apart." },
     { eyebrow: "Teams", title: "Admin controls", body: "SSO, roles, audit." },
-    { eyebrow: "Checklist", title: "Before you connect", body: "This guide’s advice." },
+    { eyebrow: "Checklist", title: "Before you connect", body: "A short checklist." },
   ] },
   { file: "troubleshooting", headline: "Troubleshooting", support: "Fixes by symptom: sign-in, limits, apps, routines and Team Bots.", cards: [
     { eyebrow: "Symptom", title: "Can’t sign in", body: "Accounts and plans." },
@@ -140,11 +140,11 @@ const OGS: Og[] = [
     { eyebrow: "Symptom", title: "App won’t connect", body: "Connectors and plugins." },
     { eyebrow: "Symptom", title: "Routine didn’t run", body: "Triggers and limits." },
   ] },
-  { file: "developers", headline: "Building for Grok Bot", support: "MCP servers, skills, plugins, deep links and this guide’s data.", cards: [
+  { file: "developers", headline: "Building for Grok Bot", support: "MCP servers, skills, plugins, deep links and inference hooks.", cards: [
     { eyebrow: "Protocol", title: "MCP", body: "Custom and private servers." },
     { eyebrow: "Format", title: "SKILL.md", body: "Reusable instructions." },
     { eyebrow: "Package", title: "Plugins", body: "Skills, servers and hooks." },
-    { eyebrow: "Data", title: "JSON API", body: "Bots, plugins, releases." },
+    { eyebrow: "Links", title: "Deep links", body: "Open a Bot from another app." },
   ] },
   { file: "compare", headline: "Grok Bot, Grok, Grok Build or the API?", support: "Which one to use for what, from the official docs.", cards: [
     { eyebrow: "Always on", title: "Grok Bot", body: "Helpers that keep working." },

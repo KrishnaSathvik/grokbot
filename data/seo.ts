@@ -19,7 +19,7 @@ export const PAGE_SEO = {
   },
   "/jobs": {
     "title": "56 Jobs You Could Hand Over to Grok Bot",
-    "description": "Browse 56 practical Grok Bot jobs across research, operations, writing, marketing, recruiting, travel, and personal admin — organized by category and oversight level.",
+    "description": "56 practical Grok Bot jobs across sales, marketing, support, hiring, money and personal admin, with how often each runs and how closely to watch it.",
     "ogTitle": "56 Jobs You Could Hand Over",
     "ogDescription": "Practical Grok Bot jobs you can hand over, from inbox sorting and research to travel, reporting, and recurring admin work.",
     "headline": "56 jobs you could hand over",
@@ -67,7 +67,7 @@ export const PAGE_SEO = {
   },
   "/in-the-wild": {
     "title": "Grok Bot in the Wild — Real Projects, Workflows & Templates",
-    "description": "Browse curated Grok Bot projects: official team guides, Marketplace templates you can import, and open-source directories—with clear notes on what each one does.",
+    "description": "Real Grok Bot projects: official team guides, Marketplace Bots you can add, and community projects, with what each one does.",
     "ogTitle": "Grok Bot in the Wild",
     "ogDescription": "Official guides, Marketplace bots and open-source experiments people are publishing with Grok Bot.",
     "headline": "Grok Bot in the wild",
@@ -75,15 +75,15 @@ export const PAGE_SEO = {
   },
   "/bots": {
     "title": "Grok Bot Marketplace Directory — Every Official Bot, Explained",
-    "description": "Search every Bot listed on the official Grok Bot Marketplace: what each one does, the apps it connects to, the routines it can run and how much oversight it needs.",
+    "description": "Every Bot on the official Grok Bot Marketplace: what it does, the apps it connects to, the routines it runs and what to check before you add it.",
     "ogTitle": "Grok Bot Marketplace Directory",
-    "ogDescription": "Every official Marketplace Bot with its apps, routines, playbooks and suggested oversight.",
+    "ogDescription": "Every official Marketplace Bot with its apps, routines and skills, and what to check before you add it.",
     "headline": "Bot directory",
     "support": "Every official Marketplace Bot, searchable and explained."
   },
   "/plugins": {
     "title": "Grok Bot Plugins & Connectors — Searchable Directory",
-    "description": "Browse every plugin and connector on the official Grok Bot plugin marketplace by category, with links to the official listings and the Bots that use each connector.",
+    "description": "Every plugin and connector on the official Grok Bot marketplace, by category, with links to each listing and the Bots that use each connector.",
     "ogTitle": "Grok Bot Plugins & Connectors",
     "ogDescription": "Every official Grok Bot plugin and connector, searchable by category.",
     "headline": "Plugins & connectors",
@@ -91,7 +91,7 @@ export const PAGE_SEO = {
   },
   "/changelog": {
     "title": "Grok Bot Changelog — Desktop, iPhone and Android Releases",
-    "description": "Every Grok Bot release note for desktop, iPhone and Android in one searchable list, imported from the official changelog with links to each release.",
+    "description": "Every Grok Bot release note for desktop, iPhone and Android in one searchable list, with links to each official release note.",
     "ogTitle": "Grok Bot Changelog",
     "ogDescription": "Every Grok Bot release for desktop, iPhone and Android, searchable.",
     "headline": "Changelog",
@@ -131,7 +131,7 @@ export const PAGE_SEO = {
   },
   "/skills": {
     "title": "Grok Bot Skill Recipes — Copyable Instructions by Area",
-    "description": "Copyable Grok Bot skills for engineering, marketing, sales, support, finance and more, each with the apps it needs, what it produces and what needs your approval.",
+    "description": "Copyable Grok Bot skills for engineering, marketing, sales, support and more, with the apps each needs, what it produces and what needs your yes.",
     "ogTitle": "Grok Bot Skill Recipes",
     "ogDescription": "Copyable skills with prerequisites, outputs and approval rules.",
     "headline": "Skill recipes",
