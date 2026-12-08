@@ -206,7 +206,6 @@ export const TEMPLATES_DOC: ReferenceDoc = {
   ],
   related: [
     { label: "Browse Bots", href: "/bots" },
-    { label: "Collections", href: "/collections" },
     { label: "Team Bots", href: "/team-bots" },
     { label: "Security", href: "/security" },
   ],

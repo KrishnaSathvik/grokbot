@@ -368,7 +368,7 @@ export const BLOG_DEC_C: BlogPost[] = [
       { href: "/bots", label: "Bot Marketplace" },
       { href: "/getting-started", label: "Getting started" },
       { href: "/team-bots", label: "Team Bots" },
-      { href: "/pricing", label: "Pricing" },
+      { href: "/trust-and-cost", label: "Trust & cost" },
     ],
     blocks: [
       {
@@ -484,7 +484,6 @@ export const BLOG_DEC_C: BlogPost[] = [
           "/bots: browse the Marketplace listings named above.",
           "/getting-started: set up your first Bot.",
           "/routines: schedules, triggers and routine math.",
-          "/pricing: plans and the weekly usage pool.",
           "/team-bots: when the team grows.",
         ],
       },
@@ -508,7 +507,6 @@ export const BLOG_DEC_C: BlogPost[] = [
     group: "role",
     related: [
       { href: "/plugins", label: "Plugins & connectors" },
-      { href: "/pricing", label: "Pricing" },
       { href: "/trust-and-cost", label: "Trust & cost" },
       { href: "/getting-started", label: "Getting started" },
     ],
@@ -641,7 +639,6 @@ export const BLOG_DEC_C: BlogPost[] = [
         type: "ul",
         items: [
           "/plugins: the connector and plugin directory.",
-          "/pricing: plans and usage in detail.",
           "/trust-and-cost: approvals and spending controls.",
           "/getting-started: your first Bot, step by step.",
         ],

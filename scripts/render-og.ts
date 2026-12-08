@@ -62,12 +62,6 @@ const OGS: Og[] = [
     { eyebrow: "Connector", title: "Linear", body: "Issues, statuses and due dates." },
     { eyebrow: "Connector", title: "Slack", body: "Channels, threads and DMs." },
   ] },
-  { file: "changelog", headline: "Every Grok Bot release", support: "Desktop, iPhone and Android release notes, searchable.", cards: [
-    { eyebrow: "Desktop", title: "New", body: "What each release adds." },
-    { eyebrow: "iPhone", title: "Improved", body: "What got better." },
-    { eyebrow: "Android", title: "Fixed", body: "What stopped breaking." },
-    { eyebrow: "Search", title: "Every release", body: "In one searchable list." },
-  ] },
   { file: "whats-new", headline: "What’s new in Grok Bot", support: "The latest announcements and releases, in plain English.", cards: [
     { eyebrow: "Nov 11, 2026", title: "Grok Bot 1.0", body: "Team Bots, meetings, initiative." },
     { eyebrow: "Nov 30, 2026", title: "Cursor → Grok Build", body: "The same product, renamed." },
@@ -86,12 +80,6 @@ const OGS: Og[] = [
     { eyebrow: "Term", title: "Skill", body: "Instructions for a kind of work." },
     { eyebrow: "Term", title: "Vault", body: "Where secrets are kept." },
   ] },
-  { file: "pricing", headline: "What Grok Bot costs", support: "The X Subscription plans that include it, and how usage works.", cards: [
-    { eyebrow: "Premium", title: "$30 a month", body: "The cheapest plan with Grok Bot." },
-    { eyebrow: "Super", title: "$100 a month", body: "15× the usage of Plus." },
-    { eyebrow: "Ultra", title: "$200 a month", body: "50× the usage of Plus." },
-    { eyebrow: "Weekly pool", title: "Shared usage", body: "With Grok and Grok Build." },
-  ] },
   { file: "skills", headline: "Skills you can copy", support: "Instructions with the apps they need and what they return.", cards: [
     { eyebrow: "Engineering", title: "PR review checklist", body: "A consistent first review." },
     { eyebrow: "Sales", title: "Discovery call prep", body: "A short sheet before each call." },
@@ -103,12 +91,6 @@ const OGS: Og[] = [
     { eyebrow: "Event", title: "Failed build first look", body: "When main goes red." },
     { eyebrow: "Watch", title: "Competitor pricing", body: "When a page changes." },
     { eyebrow: "Schedule", title: "Weekly cash snapshot", body: "Every Monday morning." },
-  ] },
-  { file: "collections", headline: "Starter collections", support: "Hand-picked Bots, recipes and connectors for common goals.", cards: [
-    { eyebrow: "Collection", title: "Your first week", body: "Read-and-report jobs first." },
-    { eyebrow: "Collection", title: "Founder’s desk", body: "Research, pipeline, cash." },
-    { eyebrow: "Collection", title: "Engineering team", body: "Briefings and CI triage." },
-    { eyebrow: "Collection", title: "Support desk", body: "Triage and drafted replies." },
   ] },
   { file: "team-bots", headline: "Team Bots", support: "One shared Bot for the whole team: sharing, roles and privacy.", cards: [
     { eyebrow: "Sharing", title: "People or groups", body: "Share with who needs it." },

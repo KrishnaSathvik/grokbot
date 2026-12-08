@@ -7,9 +7,9 @@ import { RECIPES } from "@/data/recipes";
 import { REFERENCE_DOCS } from "@/data/reference";
 import { seoPage } from "@/data/seo";
 import { WILD_PROJECTS } from "@/data/wild";
-import { BOTS, CONNECTORS, PLATFORM_LABELS, PLUGINS, RELEASES } from "@/lib/content/generated";
+import { BOTS, CONNECTORS, PLUGINS } from "@/lib/content/generated";
 
-export type SearchKind = "Page" | "Bot" | "Connector" | "Plugin" | "Recipe" | "Job" | "Term" | "Post" | "Release" | "Feature" | "Project" | "Section";
+export type SearchKind = "Page" | "Bot" | "Connector" | "Plugin" | "Recipe" | "Job" | "Term" | "Post" | "Feature" | "Project" | "Section";
 
 export interface SearchEntry {
   /** Kind of result, shown as a label. */
@@ -48,6 +48,5 @@ export function buildSearchIndex(): SearchEntry[] {
   for (const g of GLOSSARY) out.push({ k: "Term", t: g.term, d: clip(g.definition), h: `/glossary#${g.slug}`, x: (g.aliases ?? []).join(" ") });
   for (const p of BLOG_POSTS) out.push({ k: "Post", t: p.title, d: p.description, h: `/blog/${p.slug}`, x: p.category });
   for (const w of WILD_PROJECTS) out.push({ k: "Project", t: w.project, d: clip(w.whatItDoes), h: `/in-the-wild/${w.slug}`, x: w.creator });
-  for (const r of RELEASES) out.push({ k: "Release", t: `${PLATFORM_LABELS[r.platform]} ${r.version}: ${r.title}`, d: r.date, h: `/changelog#${r.id}`, x: clip(r.sections.flatMap((s) => s.items).join(" "), 800) });
   return out;
 }

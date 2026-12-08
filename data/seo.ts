@@ -89,14 +89,6 @@ export const PAGE_SEO = {
     "headline": "Plugins & connectors",
     "support": "Every official plugin and connector, searchable by category."
   },
-  "/changelog": {
-    "title": "Grok Bot Changelog — Desktop, iPhone and Android Releases",
-    "description": "Every Grok Bot release note for desktop, iPhone and Android in one searchable list, with links to each official release note.",
-    "ogTitle": "Grok Bot Changelog",
-    "ogDescription": "Every Grok Bot release for desktop, iPhone and Android, searchable.",
-    "headline": "Changelog",
-    "support": "Every desktop, iPhone and Android release, searchable."
-  },
   "/whats-new": {
     "title": "What’s New in Grok Bot — Latest Announcements and Releases",
     "description": "The latest Grok Bot announcements and app releases in one place: what changed, when, and what it means for how you use your Bots.",
@@ -121,14 +113,6 @@ export const PAGE_SEO = {
     "headline": "Glossary",
     "support": "Every Grok Bot term, defined plainly."
   },
-  "/pricing": {
-    "title": "Grok Bot Pricing — X Subscription Plans and Usage Explained",
-    "description": "What Grok Bot costs: the X Subscription plans that include it, how the weekly usage pool works, what uses it fastest, and what changes on older plans.",
-    "ogTitle": "Grok Bot Pricing",
-    "ogDescription": "The X Subscription plans that include Grok Bot and how usage works.",
-    "headline": "Pricing",
-    "support": "Plans, usage and what makes it go faster."
-  },
   "/skills": {
     "title": "Grok Bot Skill Recipes — Copyable Instructions by Area",
     "description": "Copyable Grok Bot skills for engineering, marketing, sales, support and more, with the apps each needs, what it produces and what needs your yes.",
@@ -144,14 +128,6 @@ export const PAGE_SEO = {
     "ogDescription": "Copyable routines with triggers, outputs and approval rules.",
     "headline": "Routine recipes",
     "support": "Copyable routines that run on a schedule, an event or a watch."
-  },
-  "/collections": {
-    "title": "Grok Bot Starter Collections — Bots, Recipes and Jobs by Goal",
-    "description": "Hand-picked sets of Marketplace Bots, routines, skills and connectors for common goals, from a founder’s first week to a support desk or a job search.",
-    "ogTitle": "Grok Bot Starter Collections",
-    "ogDescription": "Hand-picked Bots, recipes and connectors for common goals.",
-    "headline": "Collections",
-    "support": "Hand-picked starting sets for common goals."
   },
   "/search": {
     "title": "Search Grok Bot Explained",

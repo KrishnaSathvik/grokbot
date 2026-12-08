@@ -53,7 +53,7 @@ Each file records its source, `updatedAt` (when the records last changed), `chec
 
 **Hand-written content** lives in `data/` as typed TypeScript (types in `lib/content/types.ts`):
 
-- `features.ts`, `glossary.ts`, `recipes.ts` (skill and routine recipes), `collections.ts`
+- `features.ts`, `glossary.ts`, `recipes.ts` (skill and routine recipes)
 - `reference/*.ts`: long-form pages (Team Bots, Pages, templates, security, troubleshooting, developers, compare), drawn by one `ReferencePage` component
 - `blog*.ts`, `wild.ts`, `jobs.ts`, `cost.ts`, `sources.ts` and the original guide chapters
 
@@ -65,12 +65,12 @@ Navigation is grouped in `data/navigation.ts` (`NAV_GROUPS`). The header dropdow
 
 | Group | Routes |
 | --- | --- |
-| Learn | `/`, `/how-it-works`, `/getting-started`, `/features`, `/pricing`, `/trust-and-cost`, `/compare`, `/glossary` |
-| Explore | `/bots`, `/bots/[slug]`, `/plugins`, `/plugins/[slug]` (connectors), `/jobs`, `/skills`, `/routines`, `/collections`, `/avatar-system` |
+| Learn | `/`, `/how-it-works`, `/getting-started`, `/features`, `/trust-and-cost`, `/compare`, `/glossary` |
+| Explore | `/bots`, `/bots/[slug]`, `/plugins`, `/plugins/[slug]` (connectors), `/jobs`, `/skills`, `/routines`, `/avatar-system` |
 | Resources | `/team-bots`, `/pages`, `/templates`, `/security`, `/troubleshooting`, `/developers`, `/sources` |
-| Stay updated | `/whats-new`, `/changelog`, `/blog`, `/blog/[slug]`, `/in-the-wild`, `/in-the-wild/[slug]` |
+| Stay updated | `/whats-new`, `/blog`, `/blog/[slug]`, `/in-the-wild`, `/in-the-wild/[slug]` |
 
-Also served: `/search` (client-side search over `/search-index.json`), `/rss.xml`, `/llms.txt`, `/llms-full.txt`, and a read-only JSON API at `/api/v1/{index,bots,plugins,releases,news,recipes,jobs}.json`. All of them are generated at build time.
+Also served: `/search` (client-side search over `/search-index.json`), `/llms.txt`, `/llms-full.txt`, and a read-only JSON API at `/api/v1/{index,bots,plugins,releases,news,recipes,jobs}.json`. All of them are generated at build time.
 
 SEO fields live in `data/seo.ts`; reference pages carry their own. Every page has an Open Graph image in `public/og/`.
 
@@ -125,7 +125,7 @@ Canonical URLs, Open Graph, the sitemap and robots all read from `lib/site.ts`. 
 ## Layout
 
 - `app/`: routes, route handlers (RSS, API, llms, search index), sitemap, robots
-- `components/`: the layout shell and one folder per area (`directory/`, `reference/`, `recipes/`, `changelog/`, `search/`, `avatar/` and others)
+- `components/`: the layout shell and one folder per area (`directory/`, `reference/`, `recipes/`, `search/`, `avatar/` and others)
 - `lib/avatar/`: the avatar engine in pure TypeScript, including procedural versions of the Marketplace shape names
 - `lib/content/`: dataset loaders, content types, oversight and collection helpers
 - `scripts/`: sync, validation, link-check and OG rendering scripts

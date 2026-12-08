@@ -103,7 +103,6 @@ export const NAV_GROUPS: NavGroup[] = [
       { href: "/how-it-works", label: "How it works" },
       { href: "/getting-started", label: "Getting started" },
       { href: "/features", label: "Features" },
-      { href: "/pricing", label: "Pricing" },
       { href: "/trust-and-cost", label: "Trust & cost" },
       { href: "/compare", label: "Compare" },
       { href: "/glossary", label: "Glossary" },
@@ -118,7 +117,6 @@ export const NAV_GROUPS: NavGroup[] = [
       { href: "/jobs", label: "Jobs" },
       { href: "/skills", label: "Skill recipes" },
       { href: "/routines", label: "Routine recipes" },
-      { href: "/collections", label: "Collections" },
       { href: "/avatar-system", label: "Avatar system" },
     ],
   },
@@ -140,7 +138,6 @@ export const NAV_GROUPS: NavGroup[] = [
     label: "Stay updated",
     pages: [
       { href: "/whats-new", label: "What’s new" },
-      { href: "/changelog", label: "Changelog" },
       { href: "/blog", label: "Blog" },
       { href: "/in-the-wild", label: "In the wild" },
     ],

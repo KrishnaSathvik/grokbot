@@ -115,7 +115,7 @@ export function RecipePage({ kind, href }: { kind: RecipeKind; href: string }) {
         <p>{copy.intro}</p>
         <p className="mt-4 font-display text-[14px] text-muted">
           See also{" "}
-          <Link href={copy.other.href}>{copy.other.label}</Link> and <Link href="/collections">starter collections</Link>.
+          <Link href={copy.other.href}>{copy.other.label}</Link>.
         </p>
       </ContentHeader>
       <main id="main" className="pb-24 pt-2 md:pb-32">

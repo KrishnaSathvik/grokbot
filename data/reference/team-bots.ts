@@ -327,6 +327,6 @@ export const TEAM_BOTS_DOC: ReferenceDoc = {
     { label: "Templates and the Bot Marketplace", href: "/templates" },
     { label: "Pages", href: "/pages" },
     { label: "Security", href: "/security" },
-    { label: "Pricing", href: "/pricing" },
+    { label: "Trust & cost", href: "/trust-and-cost" },
   ],
 };

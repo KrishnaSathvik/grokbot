@@ -12,11 +12,11 @@ const HREF = "/glossary";
 export const metadata: Metadata = pageMetadata(HREF);
 
 const PAGE_LABELS: Record<string, string> = {
-  "/features": "Features", "/pricing": "Pricing", "/trust-and-cost": "Trust & cost", "/security": "Security",
+  "/features": "Features", "/trust-and-cost": "Trust & cost", "/security": "Security",
   "/routines": "Routines", "/skills": "Skills", "/team-bots": "Team Bots", "/pages": "Pages", "/templates": "Templates",
   "/developers": "Developers", "/compare": "Compare", "/bots": "Bots", "/plugins": "Plugins", "/troubleshooting": "Troubleshooting",
   "/how-it-works": "How it works", "/getting-started": "Getting started", "/jobs": "Jobs", "/avatar-system": "Avatars",
-  "/changelog": "Changelog", "/whats-new": "What’s new",
+  "/whats-new": "What’s new",
 };
 
 function letterOf(term: string) {

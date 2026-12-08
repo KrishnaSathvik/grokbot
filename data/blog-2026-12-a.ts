@@ -25,7 +25,6 @@ export const BLOG_DEC_A: BlogPost[] = [
     group: "start",
     related: [
       { href: "/whats-new", label: "What’s new" },
-      { href: "/changelog", label: "Changelog" },
       { href: "/team-bots", label: "Team Bots" },
       { href: "/pages", label: "Pages" },
     ],
@@ -194,7 +193,6 @@ export const BLOG_DEC_A: BlogPost[] = [
     category: "Pricing",
     group: "start",
     related: [
-      { href: "/pricing", label: "Pricing" },
       { href: "/trust-and-cost", label: "Trust & cost" },
       { href: "/routines", label: "Routines" },
       { href: "/getting-started", label: "Getting started" },

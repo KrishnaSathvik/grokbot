@@ -2,7 +2,6 @@ import { describe, expect, it } from "vitest";
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { BLOG_POSTS } from "@/data/blog";
-import { COLLECTIONS } from "@/data/collections";
 import { FEATURES, FEATURE_GROUPS } from "@/data/features";
 import { GLOSSARY } from "@/data/glossary";
 import { NAV_PAGES } from "@/data/navigation";
@@ -10,7 +9,6 @@ import { RECIPES } from "@/data/recipes";
 import { REFERENCE_DOCS } from "@/data/reference";
 import { ALL_SEO_PATHS, ogPath, seoPage } from "@/data/seo";
 import { API_ENDPOINTS, apiIndex } from "@/lib/api";
-import { resolveCollectionItem } from "@/lib/content/collections";
 import {
   BOTS,
   BOTS_DATASET,
@@ -123,11 +121,6 @@ describe("hand-written reference content", () => {
     }
   });
 
-  it("every collection item resolves to a real page", () => {
-    expect(unique(COLLECTIONS.map((c) => c.slug))).toBe(true);
-    for (const c of COLLECTIONS) for (const it of c.items) expect(() => resolveCollectionItem(it)).not.toThrow();
-  });
-
   it("blog has the December posts with unique slugs", () => {
     expect(BLOG_POSTS.length).toBeGreaterThanOrEqual(32);
     expect(unique(BLOG_POSTS.map((p) => p.slug))).toBe(true);
@@ -158,7 +151,7 @@ describe("site surfaces", () => {
   it("search index covers every kind of content", () => {
     const index = buildSearchIndex();
     const kinds = new Set(index.map((e) => e.k));
-    for (const k of ["Page", "Bot", "Connector", "Plugin", "Recipe", "Job", "Term", "Post", "Release", "Feature", "Project"]) expect(kinds.has(k as never)).toBe(true);
+    for (const k of ["Page", "Bot", "Connector", "Plugin", "Recipe", "Job", "Term", "Post", "Feature", "Project"]) expect(kinds.has(k as never)).toBe(true);
   });
 
   it("API index lists every endpoint with counts", () => {

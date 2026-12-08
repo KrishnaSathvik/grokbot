@@ -611,7 +611,7 @@ export const TROUBLESHOOTING_DOC: ReferenceDoc = {
   ],
   related: [
     { label: "Security & privacy", href: "/security" },
-    { label: "Pricing", href: "/pricing" },
+    { label: "Trust & cost", href: "/trust-and-cost" },
     { label: "Routines", href: "/routines" },
     { label: "Team Bots", href: "/team-bots" },
   ],

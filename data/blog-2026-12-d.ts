@@ -221,9 +221,9 @@ export const BLOG_DEC_D: BlogPost[] = [
     group: "workflow",
     related: [
       { href: "/features", label: "Features" },
-      { href: "/pricing", label: "Pricing" },
+      { href: "/trust-and-cost", label: "Trust & cost" },
       { href: "/team-bots", label: "Team Bots" },
-      { href: "/changelog", label: "Changelog" },
+      { href: "/whats-new", label: "What’s new" },
     ],
     blocks: [
       {
@@ -376,9 +376,7 @@ export const BLOG_DEC_D: BlogPost[] = [
         type: "ul",
         items: [
           "Features (/features): the full list of what a Bot can do.",
-          "Pricing (/pricing): which plans include Grok Bot and Meetings.",
           "Team Bots (/team-bots): shared Bots in Slack, Teams and calls.",
-          "Changelog (/changelog): voice and meeting changes release by release.",
         ],
       },
     ],
@@ -400,7 +398,6 @@ export const BLOG_DEC_D: BlogPost[] = [
     category: "Cost",
     group: "start",
     related: [
-      { href: "/pricing", label: "Pricing" },
       { href: "/trust-and-cost", label: "Trust & cost" },
       { href: "/routines", label: "Routines" },
       { href: "/troubleshooting", label: "Troubleshooting" },
@@ -559,7 +556,6 @@ export const BLOG_DEC_D: BlogPost[] = [
       {
         type: "ul",
         items: [
-          "Pricing (/pricing): plan-by-plan details for The X Subscription and legacy plans.",
           "Trust & cost (/trust-and-cost): how cost and approvals fit together.",
           "Routines (/routines): schedules and triggers, and how to keep them lean.",
           "Troubleshooting (/troubleshooting): what to check when usage or billing looks wrong.",
@@ -790,7 +786,7 @@ export const BLOG_DEC_D: BlogPost[] = [
       { href: "/compare", label: "Compare" },
       { href: "/how-it-works", label: "How it works" },
       { href: "/security", label: "Security" },
-      { href: "/pricing", label: "Pricing" },
+      { href: "/trust-and-cost", label: "Trust & cost" },
     ],
     blocks: [
       {
@@ -990,7 +986,6 @@ export const BLOG_DEC_D: BlogPost[] = [
           "Compare (/compare): our side-by-side notes on how Grok Bot is built.",
           "How it works (/how-it-works): one request followed from start to finish.",
           "Security (/security): isolation, Vault, approvals and Enterprise controls in depth.",
-          "Pricing (/pricing): plans, the weekly pool and spending caps.",
         ],
       },
     ],

@@ -35,7 +35,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     term: "Additional Usage",
     definition:
       "On The X Subscription, any first-party usage beyond a seat’s included weekly usage, plus any third-party model usage in Grok Build. It is paid from prepaid credit bought with top-ups.",
-    seeAlso: ["/pricing", "/trust-and-cost"],
+    seeAlso: ["/trust-and-cost"],
     source: { label: "Usage limits", href: `${XSUB}/usage-limits` },
   },
   {
@@ -101,7 +101,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     term: "Auto Top-up",
     definition:
       "An optional setting that charges your saved payment method when your prepaid credit drops below a threshold you choose. It is off unless you turn it on, and switching to The X Subscription doesn’t turn it on for you.",
-    seeAlso: ["/pricing"],
+    seeAlso: ["/trust-and-cost"],
     source: { label: "Prepaid balance and automatic top-ups", href: `${XSUB}/prepaid-balance` },
   },
   {
@@ -152,7 +152,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     term: "Credit grant",
     definition:
       "Credit provided by certain promotions, kept separate from your prepaid credit. Grants apply automatically to eligible usage and show their expiry date under Credit grants on the billing page.",
-    seeAlso: ["/pricing"],
+    seeAlso: ["/trust-and-cost"],
     source: { label: "Prepaid balance and automatic top-ups", href: `${XSUB}/prepaid-balance` },
   },
   {
@@ -218,7 +218,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     term: "Grok Build token rate",
     definition:
       "A charge of $0.25 per million tokens on eligible third-party model requests for Teams and Enterprise accounts on The X Subscription, on top of the model’s API price. Individual plans don’t pay it, and included models such as Grok are exempt.",
-    seeAlso: ["/pricing"],
+    seeAlso: ["/trust-and-cost"],
     source: { label: "Grok Build token rate", href: `${XSUB}/cursor-token-rate` },
   },
   {
@@ -267,7 +267,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     definition:
       "On a legacy plan, an individual SuperGrok, SuperGrok Plus, SuperGrok Heavy or X Premium+ subscription linked to give Grok Bot usage. A link is a usage grant, not a plan, and it is permanent; Grok Bot uses whichever of your plan or link grants more weekly usage.",
     aliases: ["Linked grant", "Link Grok Account"],
-    seeAlso: ["/pricing"],
+    seeAlso: ["/trust-and-cost"],
     source: { label: "Grok Bot FAQ", href: `${DOCS}/faq#which-grok-plans-can-i-link` },
   },
   {
@@ -319,7 +319,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     term: "Meetings",
     definition:
       "The capability that lets a Bot join Google Meet, Zoom or Microsoft Teams calls, take notes, answer in the meeting chat and send a summary afterward. It is available on Team, Enterprise, Ultra and Super plans.",
-    seeAlso: ["/team-bots", "/pricing"],
+    seeAlso: ["/team-bots", "/trust-and-cost"],
     source: { label: "Add a Bot to your meetings", href: `${DOCS}/meetings` },
   },
   {
@@ -336,7 +336,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     definition:
       "A spending cap on paid Additional Usage in a calendar month. Adding prepaid credit doesn’t raise it, so usage can stop at the cap even when credit remains; alerts, by contrast, don’t stop usage.",
     aliases: ["Spending cap"],
-    seeAlso: ["/pricing", "/trust-and-cost"],
+    seeAlso: ["/trust-and-cost"],
     source: { label: "Spending caps", href: `${XSUB}/spending-caps` },
   },
   {
@@ -361,7 +361,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     term: "On-demand usage",
     definition:
       "On legacy plans, usage that continues past the weekly usage limit when on-demand is enabled, billed separately. On The X Subscription, prepaid credit takes its place.",
-    seeAlso: ["/pricing"],
+    seeAlso: ["/trust-and-cost"],
     source: { label: "How much does Grok Bot cost?", href: `${DOCS}/faq#how-much-does-grok-bot-cost` },
   },
   {
@@ -386,7 +386,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     definition:
       "Credit you buy in advance on The X Subscription to pay for Additional Usage. On a team, seats share the workspace’s prepaid balance.",
     aliases: ["Prepaid credit"],
-    seeAlso: ["/pricing"],
+    seeAlso: ["/trust-and-cost"],
     source: { label: "Prepaid balance and automatic top-ups", href: `${XSUB}/prepaid-balance` },
   },
   {
@@ -508,7 +508,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     term: "The X Subscription",
     definition:
       "One subscription covering Grok, Grok Build and X, launched October 12, 2026, with Free, Plus, Premium, Super and Ultra plans. Grok Bot is included on Premium, Super and Ultra. Existing plans continue unless you switch.",
-    seeAlso: ["/pricing"],
+    seeAlso: ["/trust-and-cost"],
     source: { label: "What is The X Subscription?", href: `${XSUB}/overview` },
   },
   {
@@ -516,7 +516,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     term: "Top-up",
     definition:
       "Adding prepaid credit to your account, either once with Buy credits or automatically with Auto Top-up. That credit pays for Additional Usage.",
-    seeAlso: ["/pricing"],
+    seeAlso: ["/trust-and-cost"],
     source: { label: "Prepaid balance and automatic top-ups", href: `${XSUB}/prepaid-balance` },
   },
   {
@@ -533,7 +533,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     definition:
       "Combining eligible Grok Build (Cursor) and Grok accounts, and optionally an X account, under one X Subscription workspace, plan and bill. It is optional, but once completed it is permanent and Support can’t undo it.",
     aliases: ["Unify"],
-    seeAlso: ["/pricing"],
+    seeAlso: ["/trust-and-cost"],
     source: { label: "How to unify accounts", href: `${XSUB}/unify-accounts` },
   },
   {
@@ -541,7 +541,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     term: "Usage limit reset",
     definition:
       "A one-time reset that brings your weekly usage back to 0% right away. The warning at your weekly limit offers one, because using a reset early gives up the usage you had left that week. Referring a friend can earn a free reset.",
-    seeAlso: ["/pricing"],
+    seeAlso: ["/trust-and-cost"],
     source: { label: "Use a usage limit reset", href: `${DOCS}/settings-and-notifications#use-a-usage-limit-reset` },
   },
   {
@@ -575,7 +575,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     definition:
       "The usage included with each paid seat on The X Subscription, shared across Grok, Grok Bot and Grok Build rather than split per product. Higher tiers include larger pools, and usage past it is Additional Usage.",
     aliases: ["Weekly usage limit"],
-    seeAlso: ["/pricing", "/trust-and-cost"],
+    seeAlso: ["/trust-and-cost"],
     source: { label: "Usage limits", href: `${XSUB}/usage-limits` },
   },
   {

@@ -5,7 +5,7 @@ import { ContentHeader } from "@/components/layout/ContentHeader";
 import { breadcrumbs } from "@/components/reference/ReferencePage";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { BOT_NEWS, formatDate, latestRelease, PLATFORM_LABELS, type ReleasePlatform } from "@/lib/content/generated";
-import { absoluteUrl, pageMetadata } from "@/lib/site";
+import { pageMetadata } from "@/lib/site";
 
 const HREF = "/whats-new";
 export const metadata: Metadata = pageMetadata(HREF);
@@ -34,8 +34,7 @@ export default function Page() {
       <ContentHeader eyebrow="What’s new" title="What’s new in Grok Bot" wideTitle>
         <p>
           The official announcements that changed what Grok Bot does or how you get it, newest first, with the latest app
-          release for each platform. Every item links to the original. For the full release notes, see the{" "}
-          <Link href="/changelog">changelog</Link>; for a guided recap, read{" "}
+          release for each platform. Every item links to the original. For a guided recap, read{" "}
           <Link href="/blog/grok-bot-1-0-whats-new">everything new in Grok Bot 1.0</Link>.
         </p>
       </ContentHeader>
@@ -54,7 +53,9 @@ export default function Page() {
                     </p>
                     <p className="mt-2 text-[18px] font-semibold leading-tight">{r.title}</p>
                     <p className="mt-3 text-[14.5px]">
-                      <Link href={`/changelog#${r.id}`}>Read the notes →</Link>
+                      <a href={r.url} target="_blank" rel="noopener">
+                        Read the notes ↗<span className="visually-hidden"> (opens in a new tab)</span>
+                      </a>
                     </p>
                   </li>
                 );
@@ -86,8 +87,7 @@ export default function Page() {
               </div>
             ))}
             <p className="mt-10 font-display text-[14px] text-muted">
-              From <a href="https://grok.com/news">grok.com/news</a>. Also available as{" "}
-              <a href={absoluteUrl("/rss.xml")}>RSS</a>.
+              From <a href="https://grok.com/news">grok.com/news</a>.
             </p>
           </section>
         </Container>

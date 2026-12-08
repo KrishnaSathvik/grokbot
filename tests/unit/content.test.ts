@@ -56,7 +56,7 @@ describe("guide navigation", () => {
     const hrefs = NAV_PAGES.map((p) => p.href);
     expect(new Set(hrefs).size).toBe(hrefs.length);
     for (const p of GUIDE_PAGES) expect(hrefs).toContain(p.href);
-    for (const h of ["/blog", "/in-the-wild", "/bots", "/plugins", "/changelog", "/whats-new", "/features", "/glossary"]) expect(hrefs).toContain(h);
+    for (const h of ["/blog", "/in-the-wild", "/bots", "/plugins", "/whats-new", "/features", "/glossary"]) expect(hrefs).toContain(h);
   });
   it("gives every page unique metadata", () => {
     const titles = new Set(GUIDE_PAGES.map((p) => p.title));

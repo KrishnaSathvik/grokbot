@@ -42,7 +42,6 @@ export function llmsTxt(): string {
   }
   lines.push("## Data");
   lines.push(`- [JSON API index](${absoluteUrl("/api/v1/index.json")}): Bots, plugins, releases, announcements, recipes and jobs as JSON`);
-  lines.push(`- [RSS](${absoluteUrl("/rss.xml")}): guides, announcements and releases`);
   lines.push("");
   lines.push("## Optional");
   lines.push(`- [Full text](${absoluteUrl("/llms-full.txt")}): features, glossary, reference pages and recipe titles in one file`);
