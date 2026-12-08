@@ -20,6 +20,36 @@ interface Card { eyebrow: string; title: string; body: string }
 interface Og { file: string; headline: string; support: string; cards: Card[] }
 
 const OGS: Og[] = [
+  { file: "overview", headline: "They never log off.", support: "A practical guide to Grok Bot, SpaceXSI’s always-on helpers.", cards: [
+    { eyebrow: "Learn", title: "How it works", body: "A cloud computer that stays on." },
+    { eyebrow: "Explore", title: "Marketplace Bots", body: "Every one, explained." },
+    { eyebrow: "Start", title: "Your first week", body: "Observe, delegate, refine." },
+    { eyebrow: "Trust", title: "What it costs", body: "From $30 a month, Premium up." },
+  ] },
+  { file: "how-it-works", headline: "How Grok Bot works", support: "From assignment to tool use, schedules, and coming back when a decision is needed.", cards: [
+    { eyebrow: "01", title: "You assign", body: "A job in plain language." },
+    { eyebrow: "02", title: "It works", body: "On its own cloud computer." },
+    { eyebrow: "03", title: "Uses your apps", body: "The ones you connect." },
+    { eyebrow: "04", title: "Comes back", body: "When it needs your decision." },
+  ] },
+  { file: "getting-started", headline: "Getting started", support: "What to say on day one, how to pick a first job, and your first week.", cards: [
+    { eyebrow: "Stage 1", title: "Observe", body: "See how it works." },
+    { eyebrow: "Stage 2", title: "Delegate", body: "Nothing sends, nothing pays." },
+    { eyebrow: "Stage 3", title: "Refine", body: "Adjust what it does." },
+    { eyebrow: "Stage 4", title: "Loosen", body: "Let it run." },
+  ] },
+  { file: "blog", headline: "Blog", support: "Explainers, role guides and workflows for Grok Bot.", cards: [
+    { eyebrow: "Start here", title: "Grok Bot 1.0", body: "Everything new, through 1.7.0." },
+    { eyebrow: "Start here", title: "Pricing", body: "The X Subscription, explained." },
+    { eyebrow: "By role", title: "For founders", body: "And small businesses." },
+    { eyebrow: "Workflows", title: "Routines", body: "Scheduled and event-triggered." },
+  ] },
+  { file: "in-the-wild", headline: "In the wild", support: "Real Grok Bot projects, workflows, templates and public experiments.", cards: [
+    { eyebrow: "Official", title: "Guides & stories", body: "From SpaceXSI." },
+    { eyebrow: "Marketplace", title: "Bots to import", body: "Ready-made setups." },
+    { eyebrow: "GitHub", title: "Open source", body: "Public repositories." },
+    { eyebrow: "Community", title: "Use cases", body: "Labelled as the poster’s own." },
+  ] },
   { file: "bots", headline: "Every Marketplace Bot, explained", support: "Apps, routines, playbooks and how much oversight each one needs.", cards: [
     { eyebrow: "Sales", title: "Account Research Desk", body: "Pre-call briefs and account plans." },
     { eyebrow: "Marketing", title: "SEO & AEO Desk", body: "Briefs for search and AI answers." },
