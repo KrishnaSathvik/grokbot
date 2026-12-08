@@ -191,11 +191,11 @@ export const PAGES_DOC: ReferenceDoc = {
     },
     {
       id: "dashboard-ideas",
-      title: "Practical ideas for dashboards (this guide’s advice)",
+      title: "Ideas for dashboards",
       blocks: [
         {
           type: "p",
-          text: "These are suggestions from this guide, not product features. Each uses capabilities listed above.",
+          text: "A few ideas, each built from the features above.",
         },
         {
           type: "table",

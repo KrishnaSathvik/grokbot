@@ -21,7 +21,7 @@ export function KeyConcepts() {
           ))}
         </ol>
         <Link href="/how-it-works" className="arrow-link mt-8 inline-block font-display text-[15px] font-semibold no-underline hover:text-muted">
-          All five, in full{" "}
+          More in How it works{" "}
           <span className="arrow" aria-hidden="true">
             →
           </span>

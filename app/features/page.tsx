@@ -17,7 +17,7 @@ export default function Page() {
       <ContentHeader eyebrow="Features" title="Everything a Grok Bot can do" wideTitle>
         <p>
           {FEATURES.length} features in plain English: what each one is, how it works, what you can do with it, and the
-          limits the official docs state. Each entry links to the page it is based on. Checked December 8, 2026.
+          limits.
         </p>
       </ContentHeader>
       <main id="main" className="border-t border-rule pb-24 pt-10 md:pb-32">

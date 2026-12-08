@@ -24,7 +24,7 @@ export function PageHeader({
       <Container>
         <div className="grid grid-cols-1 gap-3 lg:grid-cols-[minmax(96px,120px)_minmax(0,1fr)] lg:gap-8">
           <p className="eyebrow text-muted lg:pt-4">
-            {page.number} / {page.label}
+            {page.label}
           </p>
           <div className="min-w-0">
             <h1 className={`internal-page-title ${href === "/trust-and-cost" ? "internal-page-title-trust" : ""}`}>

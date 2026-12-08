@@ -76,12 +76,12 @@ export function JobDialog({ job, onClose }: { job: Job | null; onClose: () => vo
 
           <dl className="mt-7 grid grid-cols-2 gap-x-6 gap-y-1 border-t border-rule pt-5">
             <div>
-              <dt className="eyebrow text-muted">Best as</dt>
+              <dt className="eyebrow text-muted">How often</dt>
               <dd className="mt-1.5 text-[16px] font-semibold">{CADENCE_LABEL[job.cadence]}</dd>
               <dd className="mt-0.5 text-[14px] text-muted">{CADENCE_NOTE[job.cadence]}</dd>
             </div>
             <div>
-              <dt className="eyebrow text-muted">Review needed</dt>
+              <dt className="eyebrow text-muted">How closely to watch</dt>
               <dd className="mt-1.5 text-[16px] font-semibold">{OVERSIGHT_LABEL[job.oversight]}</dd>
               <dd className="mt-0.5 text-[14px] text-muted">{OVERSIGHT_NOTE[job.oversight]}</dd>
             </div>
@@ -103,9 +103,6 @@ export function JobDialog({ job, onClose }: { job: Job | null; onClose: () => vo
               </a>
             )}
           </div>
-          <p className="mt-5 text-[13px] text-muted">
-            &ldquo;Best as&rdquo; and &ldquo;Review needed&rdquo; are this guide&rsquo;s suggestions, read off the job description, not official labels.
-          </p>
         </div>
       ) : null}
     </dialog>

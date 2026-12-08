@@ -119,7 +119,7 @@ export const AROUND_THE_WEB: AroundTheWebItem[] = [
     author: "grokbot.dev",
     venue: "Community index",
     description:
-      "Indexed marketing plugins and workflows, including open-source Marketing OS and multi-bot content setups—labeled community-reported.",
+      "Marketing plugins and workflows shared by the community, including open-source Marketing OS and multi-Bot content setups.",
     href: "https://grokbot.dev/categories/marketing/",
     lastChecked: "2026-12-08",
   },

@@ -5,7 +5,7 @@ const BUILD = "https://docs.grok.com/build";
 
 /**
  * /developers — MCP, custom connectors, skills, the plugin registry, deep
- * links, inference hooks, and this site's own open data endpoints.
+ * links and inference hooks.
  * Product facts come from the official docs and repo README in `sources`.
  */
 export const DEVELOPERS_DOC: ReferenceDoc = {
@@ -14,12 +14,12 @@ export const DEVELOPERS_DOC: ReferenceDoc = {
   title: "Building for Grok Bot: MCP, skills, plugins and deep links",
   seoTitle: "Grok Bot for Developers: MCP, Skills, Plugins, Deep Links",
   description:
-    "Grok Bot’s MCP support, custom and private servers, the SKILL.md format, the official plugin registry, deep links, inference hooks and this guide’s open data.",
+    "Grok Bot’s MCP support, custom and private servers, the SKILL.md format, the official plugin registry, deep links and inference hooks.",
   ogTitle: "Grok Bot for developers",
   ogDescription:
-    "MCP support, custom connectors, skills, the plugin registry, deep links, inference hooks and this guide’s JSON endpoints.",
+    "MCP support, custom connectors, skills, the plugin registry, deep links and inference hooks.",
   intro:
-    "Grok Bot is extended in three main ways: connected apps built on the Model Context Protocol (MCP), skills that package instructions, and links that open the app from elsewhere. This page collects the technical details from the official docs in one place, separates the Grok Bot plugin marketplace from the Grok Build plugin registry on GitHub, and documents the open data this guide publishes.",
+    "Grok Bot is extended in three main ways: connected apps built on the Model Context Protocol (MCP), skills that package instructions, and links that open the app from elsewhere. This page collects the technical details in one place.",
   checkedAt: "2026-12-08",
   sections: [
     {
@@ -293,38 +293,6 @@ export const DEVELOPERS_DOC: ReferenceDoc = {
         {
           type: "p",
           text: "Coverage limits: system prompts, tool definitions and hidden reasoning never go to your endpoint, and hooks cover Grok Bot only, not other Grok Build surfaces. Hooks judge inputs and proposed tool calls, not what a tool then does, so keep the network policy and Auto Review in place.",
-        },
-      ],
-    },
-    {
-      id: "use-this-guides-data",
-      title: "Use this guide’s data",
-      blocks: [
-        {
-          type: "p",
-          text: "This site publishes its own data as static files you can read without a key. They are regenerated when the site is rebuilt, not updated live, so treat each file as a snapshot from the last build. The Bot and plugin data is copied from the official marketplace, and every record links back to its official listing; the official marketplace is the source of truth.",
-        },
-        {
-          type: "table",
-          headers: ["Endpoint", "What it contains"],
-          rows: [
-            ["/api/v1/index.json", "A directory of the other endpoints."],
-            ["/api/v1/bots.json", "Bot Marketplace listings, with links to each official listing."],
-            ["/api/v1/plugins.json", "Plugin and connector listings, with links back to the official marketplace."],
-            ["/api/v1/releases.json", "Release notes this guide tracks, with links to the official changelog."],
-            ["/api/v1/recipes.json", "This guide’s skill and routine recipes (our own wording, labelled as advice)."],
-            ["/api/v1/jobs.json", "This guide’s catalog of jobs you can give a Bot."],
-            ["/rss.xml", "An RSS feed of new posts and updates."],
-            ["/llms.txt", "A plain-text map of the site for AI tools and crawlers."],
-          ],
-        },
-        {
-          type: "ul",
-          items: [
-            "This is an independent guide, not an official API. Field names may change between rebuilds.",
-            "When you reuse marketplace data, keep the link to the official listing so readers can check the current version.",
-            "Product facts on this site carry official source links; follow them rather than treating our copy as authoritative.",
-          ],
         },
       ],
     },

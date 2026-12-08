@@ -27,8 +27,7 @@ export function Footer() {
             An independent, practical guide to Grok Bot, SpaceXSI&rsquo;s always-on helpers. Not affiliated with SpaceXSI.
           </p>
           <p>
-            <a href="/rss.xml" className="text-muted">RSS</a> · <a href="/llms.txt" className="text-muted">llms.txt</a> ·{" "}
-            <a href="/api/v1/index.json" className="text-muted">JSON API</a>
+            <a href="/rss.xml" className="text-muted">RSS feed</a>
           </p>
         </div>
       </Container>

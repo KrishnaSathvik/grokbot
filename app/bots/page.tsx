@@ -5,7 +5,7 @@ import { Container } from "@/components/layout/Container";
 import { ContentHeader } from "@/components/layout/ContentHeader";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbs } from "@/components/reference/ReferencePage";
-import { BOT_CATEGORIES, BOTS, BOTS_DATASET, formatDate } from "@/lib/content/generated";
+import { BOT_CATEGORIES, BOTS, BOTS_DATASET } from "@/lib/content/generated";
 import { OVERSIGHT_TEXT, suggestedOversight } from "@/lib/content/oversight";
 import { absoluteUrl, pageMetadata } from "@/lib/site";
 
@@ -44,12 +44,8 @@ export default function Page() {
           <a href={BOTS_DATASET.source.url} target="_blank" rel="noopener">
             Grok Bot Marketplace
           </a>
-          , with the apps it connects to, the routines it can run and what to check before you add it. Listings are
-          imported from the Marketplace; last checked {formatDate(BOTS_DATASET.checkedAt)}.
-        </p>
-        <p className="mt-4 font-display text-[14px] text-muted">
-          Avatars are drawn from each listing&rsquo;s official shape and colour names, not copied images. The oversight
-          label is this guide&rsquo;s suggestion. New to the Marketplace? Read <Link href="/templates">how templates work</Link>.
+          , with the apps it connects to, the routines it can run and what to check before you add it. New to the
+          Marketplace? Read <Link href="/templates">how templates work</Link>.
         </p>
       </ContentHeader>
       <main id="main" className="pb-24 pt-2 md:pb-32">

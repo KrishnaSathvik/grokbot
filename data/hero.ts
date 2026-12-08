@@ -17,7 +17,7 @@ export const HERO = {
   lede: "Grok Bot isn't a chatbot you ask questions. It's a small team of helpers you hand real work to. They stay signed in on their own cloud computer, can keep working while you're away, and come back when they need a decision from you.",
   primaryCta: { label: "See 56 jobs", href: "/jobs" },
   secondaryCta: { label: "How it works", href: "/how-it-works" },
-  rosterLabel: "Example roster",
+  rosterLabel: "Example",
 } as const;
 
 /** What each status looks like in the roster, and which status it quietly moves to next. */

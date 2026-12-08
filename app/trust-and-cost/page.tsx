@@ -35,7 +35,7 @@ export default function Page() {
         items={[
           { id: "levels", label: "Trust" },
           { id: "trust", label: "What to delegate" },
-          { id: "matrix", label: "Oversight" },
+          { id: "matrix", label: "By kind of job" },
           { id: "cost", label: "Cost" },
           { id: "cost-control", label: "Cost control" },
         ]}

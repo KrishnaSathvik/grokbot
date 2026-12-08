@@ -9,7 +9,7 @@ const ROUTES = [
   { href: "/getting-started", h1: /day one/, title: /Getting Started/ },
   { href: "/trust-and-cost", h1: /hand over/, title: /trust/i },
   { href: "/sources", h1: /Sources/, title: /Sources/ },
-  { href: "/blog", h1: /Explainers/, title: /Grok Bot Blog/ },
+  { href: "/blog", h1: /Guides, explainers/, title: /Grok Bot Blog/ },
   { href: "/in-the-wild", h1: /in the wild/i, title: /in the Wild/i },
   { href: "/bots", h1: /Marketplace Bots/, title: /Marketplace Directory/ },
   { href: "/plugins", h1: /plugins and connectors/, title: /Plugins/ },
@@ -137,7 +137,7 @@ test.describe("directories", () => {
     await expect(page).toHaveURL(/\/bots\/account-book$/);
     await expect(page.locator("h1")).toHaveText("Account Research Desk");
     await expect(page.getByRole("link", { name: /Add to Grok Bot/ })).toHaveAttribute("href", /^https:\/\//);
-    await expect(page.getByText("This guide’s suggestion")).toBeVisible();
+    await expect(page.getByRole("heading", { name: /Before you add it/ })).toBeVisible();
   });
 
   test("plugins: connectors filter and a connector page lists Bots", async ({ page }) => {
@@ -226,7 +226,7 @@ test.describe("jobs", () => {
     await page.getByLabel("Search jobs").fill("receipt");
     await expect(count).toHaveText("1 job matching");
     await expect(page.locator("article")).toHaveCount(1);
-    await expect(page.locator("article")).toContainText("Recurring · Low oversight");
+    await expect(page.locator("article")).toContainText("Recurring · Runs alone");
     await page.getByLabel("Search jobs").fill("zzzz-nothing");
     await expect(page.getByText("No jobs match that search.")).toBeVisible();
     await page.getByRole("button", { name: "Clear search" }).click();

@@ -24,8 +24,11 @@ function letterOf(term: string) {
   return /[A-Z]/.test(c) ? c : "#";
 }
 
+const sortKey = (term: string) => term.replace(/^[^a-z0-9]+/i, "").toLowerCase();
+const TERMS = [...GLOSSARY].sort((a, b) => sortKey(a.term).localeCompare(sortKey(b.term)));
+
 export default function Page() {
-  const letters = [...new Set(GLOSSARY.map((t) => letterOf(t.term)))];
+  const letters = [...new Set(TERMS.map((t) => letterOf(t.term)))];
   const jsonLd = [
     {
       "@context": "https://schema.org",
@@ -41,8 +44,7 @@ export default function Page() {
       <JsonLd data={jsonLd} />
       <ContentHeader eyebrow="Glossary" title="Grok Bot terms, defined" wideTitle>
         <p>
-          {GLOSSARY.length} terms you meet in Grok Bot, each in a sentence or two, with a link to the official page it
-          comes from.
+          {GLOSSARY.length} terms you meet in Grok Bot, each in a sentence or two.
         </p>
         <nav aria-label="Jump to letter" className="mt-5 flex flex-wrap gap-x-3 gap-y-1 font-display text-[15px] font-semibold">
           {letters.map((l) => <a key={l} href={`#letter-${l}`} className="no-underline hover:underline">{l}</a>)}
@@ -57,7 +59,7 @@ export default function Page() {
                 <section key={l} id={`letter-${l}`} data-filter-group aria-label={l} className="mt-8">
                   <p aria-hidden="true" className="font-display text-[28px] font-extrabold">{l}</p>
                   <dl>
-                    {GLOSSARY.filter((t) => letterOf(t.term) === l).map((t) => (
+                    {TERMS.filter((t) => letterOf(t.term) === l).map((t) => (
                       <div key={t.slug} id={t.slug} data-filter-item data-filter-text={`${t.term} ${(t.aliases ?? []).join(" ")} ${t.definition}`.toLowerCase()} className="scroll-mt-32 border-t border-rule py-4">
                         <dt className="font-display text-[18px] font-semibold">
                           {t.term}

@@ -9,7 +9,7 @@ import { RECIPES } from "@/data/recipes";
 import { OVERSIGHT_TEXT } from "@/lib/content/oversight";
 import type { Recipe, RecipeKind } from "@/lib/content/types";
 
-const TRIGGER_LABEL = { schedule: "Schedule", event: "App event", watch: "Watch", manual: "Manual" } as const;
+const TRIGGER_LABEL = { schedule: "On a schedule", event: "When something happens", watch: "When a page changes", manual: "When you ask" } as const;
 
 function List({ title, items, muted }: { title: string; items: string[]; muted?: boolean }) {
   if (items.length === 0) return null;
@@ -58,7 +58,7 @@ function RecipeCard({ r }: { r: Recipe }) {
           </div>
         </div>
         <p className="mt-5 text-[14px] text-muted">
-          This guide&rsquo;s suggested oversight: <span className="font-semibold text-ink">{OVERSIGHT_TEXT[r.oversight]}</span>.
+          How closely to watch it: <span className="font-semibold text-ink">{OVERSIGHT_TEXT[r.oversight]}</span>.
         </p>
       </details>
     </article>
@@ -72,8 +72,7 @@ const COPY: Record<RecipeKind, { eyebrow: string; title: string; intro: React.Re
     intro: (
       <>
         A skill is a set of instructions your Bot follows whenever you ask for that kind of work. Paste one of these into
-        your Bot&rsquo;s chat and ask it to save it as a skill, then adjust the details. Wording is this guide&rsquo;s own;
-        product behaviour follows the <a href="https://docs.grok.com/grok-bot/skills-routines-and-automations" target="_blank" rel="noopener">official skills docs</a>.
+        your Bot&rsquo;s chat and ask it to save it as a skill, then adjust the details.
       </>
     ),
     other: { href: "/routines", label: "Routine recipes" },
@@ -84,9 +83,7 @@ const COPY: Record<RecipeKind, { eyebrow: string; title: string; intro: React.Re
     intro: (
       <>
         A routine is a job your Bot runs on its own: on a schedule, when something happens in a connected app, or when a
-        watched page or app changes. Paste one of these into your Bot&rsquo;s chat to set it up. Triggers follow the{" "}
-        <a href="https://docs.grok.com/grok-bot/routine-triggers" target="_blank" rel="noopener">official routines docs</a>; web page
-        watches share a limit across all your routines, so check it before adding several.
+        watched page or app changes. Paste one of these into your Bot&rsquo;s chat to set it up.
       </>
     ),
     other: { href: "/skills", label: "Skill recipes" },
@@ -117,7 +114,7 @@ export function RecipePage({ kind, href }: { kind: RecipeKind; href: string }) {
       <ContentHeader eyebrow={copy.eyebrow} title={`${recipes.length} ${copy.title.toLowerCase()}`} wideTitle>
         <p>{copy.intro}</p>
         <p className="mt-4 font-display text-[14px] text-muted">
-          Each recipe lists the apps it needs, what it returns, and the actions that should wait for your yes. See also{" "}
+          See also{" "}
           <Link href={copy.other.href}>{copy.other.label}</Link> and <Link href="/collections">starter collections</Link>.
         </p>
       </ContentHeader>

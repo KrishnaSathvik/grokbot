@@ -39,19 +39,19 @@ export const WILD_SECTIONS: Array<{ id: WildSection; label: string; title: strin
     id: "guides",
     label: "From SpaceXSI",
     title: "Official guides and case studies",
-    blurb: "Multi-Bot setups published by SpaceXSI authors as guides, plus customer and internal stories from the official news page. Figures in them are as reported by the authors.",
+    blurb: "Multi-Bot setups and customer stories published by SpaceXSI.",
   },
   {
     id: "marketplace",
     label: "Marketplace",
-    title: "Importable bots worth studying",
-    blurb: "Hand-picked templates from the public Marketplace. Import them, then tighten permissions before anything can send or spend.",
+    title: "Marketplace Bots worth a look",
+    blurb: "Ready-made Bots you can add. Tighten permissions before anything can send or spend.",
   },
   {
     id: "community",
     label: "Community",
     title: "Directories, playbooks and experiments",
-    blurb: "Public repos and community indexes, not run by SpaceXSI. Useful for discovery and contribution—not product certification.",
+    blurb: "Projects, lists and experiments shared by the community, not by SpaceXSI.",
   },
 ];
 
@@ -123,7 +123,7 @@ function indexedFromX(p: WildInput): WildProject {
 const GROKBOT_DEV_NOTE = `Indexed on grokbot.dev, an independent community directory (its feed was last generated ${GROKBOT_DEV_FEED_DATE}). The claims are the original poster’s, as summarized by grokbot.dev; we have not reproduced them.`;
 
 export const WILD_INTRO =
-  "A curated look at real Grok Bot work in public: SpaceXSI guides and case studies, Marketplace templates you can import, and community directories and experiments. We write what each one actually does—and where human approval still matters.";
+  "Real Grok Bot work in public: official guides and customer stories, Marketplace Bots you can add, and community projects. What each one does, and where a person still has to approve.";
 
 const GUIDE_PROJECTS: WildProject[] = [
   guide({

@@ -40,13 +40,13 @@ export const JOB_CATEGORIES: JobCategory[] = [
 export const CADENCE_LABEL: Record<JobCadence, string> = {
   "one-off": "One-off",
   recurring: "Recurring",
-  monitoring: "Monitoring",
+  monitoring: "Ongoing watch",
 };
 
 export const OVERSIGHT_LABEL: Record<JobOversight, string> = {
-  low: "Low",
-  review: "Review",
-  approval: "Approval",
+  low: "Runs alone",
+  review: "You check it",
+  approval: "Needs your yes",
 };
 
 const j = (

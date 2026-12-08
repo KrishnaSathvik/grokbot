@@ -29,7 +29,6 @@ export function SourceList() {
                       >
                         <span className="min-w-0">
                           <span className="font-display text-[17px] font-semibold group-hover:underline">{s.title}</span>
-                          <span className="ml-2 inline-block border border-rule px-1.5 py-0.5 align-middle font-display text-[10px] font-semibold uppercase tracking-wide">{s.kind === "outside" ? "Independent review" : s.kind}</span>
                           <span className="mt-1 block text-[15.5px] leading-[1.5] text-muted">{s.description}</span>
                           <span className="mt-1 block truncate font-mono text-[12px] text-subtle">{s.href.replace(/^https?:\/\//, "")}</span>
                         </span>

@@ -24,11 +24,11 @@ export default function Page() {
       <JsonLd data={breadcrumbs([{ name: "Changelog", href: HREF }])} />
       <ContentHeader eyebrow="Changelog" title="Every Grok Bot release" wideTitle>
         <p>
-          {RELEASES.length} release notes for the desktop, iPhone and Android apps, imported from the{" "}
+          {RELEASES.length} release notes for the desktop, iPhone and Android apps, from the{" "}
           <a href={RELEASES_DATASET.source.url} target="_blank" rel="noopener">
             official changelog
           </a>
-          ; last checked {formatDate(RELEASES_DATASET.checkedAt)}. Newest first. For the bigger picture, see <Link href="/whats-new">what&rsquo;s new</Link>.
+          , newest first. For the bigger picture, see <Link href="/whats-new">what&rsquo;s new</Link>.
         </p>
         <ul className="mt-5 flex list-none flex-wrap gap-x-6 gap-y-1 p-0 font-display text-[14.5px]">
           {PLATFORMS.map((p) => {

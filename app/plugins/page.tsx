@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { PluginsExplorer, type PluginCardData } from "@/components/directory/PluginsExplorer";
 import { Container } from "@/components/layout/Container";
 import { ContentHeader } from "@/components/layout/ContentHeader";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbs } from "@/components/reference/ReferencePage";
-import { BOTS, CONNECTORS, formatDate, PLUGIN_CATEGORIES, pluginCategoryLabel, PLUGINS, PLUGINS_DATASET } from "@/lib/content/generated";
+import { BOTS, CONNECTORS, PLUGIN_CATEGORIES, pluginCategoryLabel, PLUGINS, PLUGINS_DATASET } from "@/lib/content/generated";
 import { pageMetadata } from "@/lib/site";
 
 const HREF = "/plugins";
@@ -39,13 +38,8 @@ export default function Page() {
           <a href={PLUGINS_DATASET.source.url} target="_blank" rel="noopener">
             Grok Bot plugin marketplace
           </a>
-          . <strong className="font-semibold">Connectors</strong> ({CONNECTORS.length}) are first-party app connections
-          such as Gmail or GitHub; <strong className="font-semibold">plugins</strong> bundle skills, MCP servers and hooks
-          from other publishers. Imported from the official lists; last checked {formatDate(PLUGINS_DATASET.checkedAt)}.
-        </p>
-        <p className="mt-4 font-display text-[14px] text-muted">
-          Connectors have a page here showing the Marketplace Bots that use them. Plugins link to their official listing.
-          Building your own? See <Link href="/developers">the developer guide</Link>.
+          . <strong className="font-semibold">Connectors</strong> ({CONNECTORS.length}) link Grok Bot to apps such as
+          Gmail or GitHub. <strong className="font-semibold">Plugins</strong> add extra tools made by other companies.
         </p>
       </ContentHeader>
       <main id="main" className="pb-24 pt-2 md:pb-32">

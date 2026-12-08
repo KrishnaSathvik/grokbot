@@ -79,7 +79,7 @@ export function ReferencePage({ doc }: { doc: ReferenceDoc }) {
       <ContentHeader eyebrow={doc.eyebrow} title={doc.title} wideTitle>
         <p>{doc.intro}</p>
         <p className="mt-4 font-display text-[14px] text-muted">
-          Checked against official sources on {formatDate(doc.checkedAt, { day: "numeric", month: "long", year: "numeric" })}.
+          Updated {formatDate(doc.checkedAt, { day: "numeric", month: "long", year: "numeric" })}.
         </p>
       </ContentHeader>
       <main id="main" className="border-t border-rule pb-24 pt-10 md:pb-32">

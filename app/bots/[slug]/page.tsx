@@ -6,7 +6,7 @@ import { Container } from "@/components/layout/Container";
 import { ReadingContainer } from "@/components/layout/ReadingContainer";
 import { breadcrumbs, RelatedLinks, SourceList } from "@/components/reference/ReferencePage";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { bot, BOTS, connector, formatDate, PLUGINS, relatedBots, type BotApp } from "@/lib/content/generated";
+import { bot, BOTS, connector, PLUGINS, relatedBots, type BotApp } from "@/lib/content/generated";
 import { OVERSIGHT_TEXT, suggestedOversight } from "@/lib/content/oversight";
 import { absoluteUrl, articleMetadata } from "@/lib/site";
 
@@ -86,7 +86,7 @@ export default async function BotPage({ params }: Props) {
               <p className="mt-3 font-display text-[15px] text-muted">
                 By {b.creator}
                 {b.handle ? ` (@${b.handle})` : ""}
-                {b.fromGrokBotTeam ? " · Listed under “From Grok Bot Team”" : ""} · Listing updated {formatDate(b.listingUpdatedAt)}
+                {b.fromGrokBotTeam ? " · Grok Bot Team" : ""}
               </p>
             </div>
           </div>
@@ -101,21 +101,17 @@ export default async function BotPage({ params }: Props) {
               <span className="visually-hidden"> (opens in a new tab)</span>
             </a>
           </div>
-          <p className="mt-4 font-display text-[13px] text-muted">
-            Avatar redrawn from the listing&rsquo;s shape ({b.avatar.shape}) and colour ({b.avatar.color}); the official image may differ.
-          </p>
         </Container>
       </header>
       <main id="main" className="border-t border-rule pb-24 pt-4 md:pb-32">
         <Container>
           <ReadingContainer className="prose-flow text-body">
             <aside aria-labelledby="before-title" className="mt-10 border border-ink p-5 font-display">
-              <p className="eyebrow text-muted">This guide&rsquo;s suggestion</p>
-              <h2 id="before-title" className="mt-1 text-[20px]">Before you add it: {OVERSIGHT_TEXT[oversight.level].toLowerCase()}</h2>
+              <h2 id="before-title" className="text-[20px]">Before you add it: {OVERSIGHT_TEXT[oversight.level].toLowerCase()}</h2>
               <p className="mt-2 text-[15.5px] leading-[1.55] text-muted">{oversight.reason}</p>
               <p className="mt-2 text-[15.5px] leading-[1.55] text-muted">
-                Adding a template copies its setup into a new Bot of your own. Check which of your apps it asks to connect,
-                and read <Link href="/security">how approvals work</Link>.
+                Adding it gives you your own copy. Check which of your apps it asks to connect, and read{" "}
+                <Link href="/security">how approvals work</Link>.
               </p>
             </aside>
 
@@ -135,8 +131,7 @@ export default async function BotPage({ params }: Props) {
 
             {b.playbooks.length > 0 ? (
               <>
-                <H2 id="playbooks">Playbooks ({b.playbooks.length})</H2>
-                <p className="text-muted">The listing calls these skills: instructions it follows for a kind of request.</p>
+                <H2 id="playbooks">Skills ({b.playbooks.length})</H2>
                 <ul className="list-none space-y-3 p-0">
                   {b.playbooks.map((p) => (
                     <li key={p.name} className="border-t border-rule pt-3">
@@ -151,7 +146,7 @@ export default async function BotPage({ params }: Props) {
             {b.routines.length > 0 ? (
               <>
                 <H2 id="routines">Routines ({b.routines.length})</H2>
-                <p className="text-muted">Jobs it can run on its own. See <Link href="/routines">routine recipes</Link> for how triggers work.</p>
+                <p className="text-muted">Jobs it runs on its own.</p>
                 <ul className="list-none space-y-3 p-0">
                   {b.routines.map((r) => (
                     <li key={r.name} className="border-t border-rule pt-3">

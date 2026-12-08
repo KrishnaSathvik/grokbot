@@ -36,7 +36,7 @@ export interface BlogPost {
 }
 
 export const BLOG_INTRO =
-  "Narrower explainers than the seven pillars: real projects, Marketplace tours, role playbooks, and operating guides. Written to answer a specific search—and to send you back into Jobs, Getting started, Trust & cost, or In the wild when you are ready to act.";
+  "Practical posts on what Grok Bot can do: real projects, Marketplace tours, guides by role, and how to run a team of Bots.";
 
 export const BLOG_SECTIONS: Array<{ id: BlogGroup; title: string; blurb: string }> = [
   { id: "start", title: "Start here", blurb: "What Grok Bot is now, what it costs, Team Bots, the Marketplace and how it compares." },

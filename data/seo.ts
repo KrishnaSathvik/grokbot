@@ -50,20 +50,20 @@ export const PAGE_SEO = {
     "support": "What to hand over, what to review, what to keep control of, and how to keep costs predictable."
   },
   "/sources": {
-    "title": "Sources & Methodology — Grok Bot Explained",
-    "description": "See where the information in this guide comes from: official Grok Bot pages, SpaceXSI documentation, community avatar research, and the methodology behind this guide.",
-    "ogTitle": "Sources & Methodology",
-    "ogDescription": "Official sources, community references, and the methodology behind this Grok Bot guide.",
-    "headline": "Sources & methodology",
-    "support": "Official pages, community references, and the methodology behind this guide."
+    "title": "Sources — Grok Bot Explained",
+    "description": "Where the information in this guide comes from: official Grok Bot pages and SpaceXSI documentation, plus a few community and independent sources.",
+    "ogTitle": "Sources",
+    "ogDescription": "The official pages, community projects and independent write-ups behind this Grok Bot guide.",
+    "headline": "Sources",
+    "support": "Official pages, community projects and independent write-ups."
   },
   "/blog": {
-    "title": "Grok Bot Blog — Explainers, Role Guides & Ecosystem Notes",
-    "description": "Narrower Grok Bot explainers than the main guide: real projects, Marketplace tours, role playbooks, SEO & AEO, security and GitHub—each linking back into Jobs and Getting started.",
+    "title": "Grok Bot Blog — Explainers, Role Guides & Real Workflows",
+    "description": "Practical Grok Bot posts: real projects, Marketplace tours, guides by role, pricing, security and running a team of Bots.",
     "ogTitle": "Grok Bot Blog",
-    "ogDescription": "Explainers and role guides that extend the main Grok Bot pillars without duplicating them.",
+    "ogDescription": "Explainers, role guides and real workflows for Grok Bot.",
     "headline": "Blog",
-    "support": "Narrower explainers that link back into the guide."
+    "support": "Explainers, role guides and real workflows."
   },
   "/in-the-wild": {
     "title": "Grok Bot in the Wild — Real Projects, Workflows & Templates",

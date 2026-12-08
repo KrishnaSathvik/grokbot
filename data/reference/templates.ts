@@ -125,10 +125,6 @@ export const TEMPLATES_DOC: ReferenceDoc = {
           type: "p",
           text: "Featured listings on that date were dr eggbot, Overheard, Tradbot and Projects Manager. Two Bots the docs point to by name are dr eggbot, which asks a few questions and then sets up Bots for you, one job each, and tinkabot, which wraps an API in a plugin made of an MCP server and skills.",
         },
-        {
-          type: "p",
-          text: "The corpus this guide checks against does not describe a process for submitting a Bot to the Marketplace, so this page doesn’t cover one.",
-        },
       ],
     },
     {
@@ -157,11 +153,11 @@ export const TEMPLATES_DOC: ReferenceDoc = {
     },
     {
       id: "import-safely",
-      title: "Checklist: importing a community template safely (this guide’s advice)",
+      title: "Checklist: adding a community template safely",
       blocks: [
         {
           type: "p",
-          text: "The official guide’s own warning is to be very careful about what you install, to view the details, and to evaluate templates the way you would evaluate skills or software. The checklist below is this guide’s advice on how to do that.",
+          text: "The official guide’s own warning is to be very careful about what you install, to view the details, and to evaluate templates the way you would evaluate skills or software.",
         },
         {
           type: "ul",

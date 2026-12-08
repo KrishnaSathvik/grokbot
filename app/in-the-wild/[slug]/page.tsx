@@ -82,8 +82,7 @@ export default async function WildProjectPage({ params }: Props) {
                 <p>{project.summary}</p>
                 {project.status === "Community" ? (
                   <p>
-                    This entry is community-reported. We link the public evidence we found; we have not independently
-                    audited the claims.
+                    Shared by its author. The claims are theirs.
                   </p>
                 ) : null}
                 <h3>What to take from it</h3>

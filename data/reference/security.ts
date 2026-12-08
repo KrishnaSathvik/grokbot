@@ -18,7 +18,7 @@ export const SECURITY_DOC: ReferenceDoc = {
   ogDescription:
     "Isolation, approvals, Vault, data use, Team Bot boundaries and Enterprise controls — from the official docs.",
   intro:
-    "Grok Bot does real work on a real computer, so the useful security questions are concrete: whose computer, whose accounts, who says yes, and where the data goes. This page answers them from the official documentation, then ends with this guide’s own setup checklist. The official security pages still use the Cursor name for the account, dashboard and infrastructure behind Grok Bot (Cursor’s coding products were renamed Grok Build on November 30, 2026), so we keep that wording where the docs use it.",
+    "Grok Bot does real work on a real computer, so the useful security questions are concrete: whose computer, whose accounts, who says yes, and where the data goes. This page answers them, then ends with a setup checklist. Some account and privacy settings still use the name Cursor, Grok Build’s name before November 30, 2026.",
   checkedAt: "2026-12-08",
   sections: [
     {
@@ -236,7 +236,7 @@ export const SECURITY_DOC: ReferenceDoc = {
       blocks: [
         {
           type: "p",
-          text: "This section sticks to what the docs say. For contractual detail, the docs point to the current Cursor Privacy Policy, security page and Data Processing Agreement.",
+          text: "For contractual detail, the docs point to the current Cursor Privacy Policy, security page and Data Processing Agreement.",
         },
         {
           type: "ul",
@@ -426,11 +426,11 @@ export const SECURITY_DOC: ReferenceDoc = {
     },
     {
       id: "checklist",
-      title: "This guide’s security checklist",
+      title: "Security checklist",
       blocks: [
         {
           type: "p",
-          text: "This is our advice, not a product setting. It turns the docs’ least-privilege guidance into a starting routine you can actually follow.",
+          text: "A starting routine: give each Bot only what it needs.",
         },
         {
           type: "ul",

@@ -110,7 +110,6 @@ export function AvatarStudio() {
   }, []);
 
   const shapeName = ALL_SHAPES.find((s) => s.id === look.shape)!.name;
-  const extended = EXTENDED_SHAPES.some((s) => s.id === look.shape);
   const exported = exportedAvatarAsset(look, state);
   const fileBase = `grok-bot-avatar-${look.shape}-${look.color}-${look.expression}`;
 
@@ -186,13 +185,6 @@ export function AvatarStudio() {
             <p className="mt-1 text-[16px] font-semibold leading-snug" aria-live="polite">
               {shapeName} · {expressionName} · {colourName}
             </p>
-            <p className="mt-2 text-[13px] text-muted" aria-live="polite">
-              {exported
-                ? "Exported artwork · still preview"
-                : extended
-                  ? "Marketplace shape name, redrawn here · not official artwork"
-                  : "Approximate preview · no export for this combination"}
-            </p>
             <div className="mt-3 hidden flex-wrap gap-2 lg:flex lg:justify-center" role="group" aria-label="Preview animation">
               {PREVIEW_STATES.map((s) => (
                 <button
@@ -250,10 +242,7 @@ export function AvatarStudio() {
           </div>
         </Group>
 
-        <Group id="more-shapes" title="Marketplace shapes" count={EXTENDED_SHAPES.length}>
-          <p className="-mt-1 mb-3 font-display text-[13.5px] text-muted">
-            Shape names used by Bots on the official Marketplace, redrawn by this guide. Approximations, not official artwork.
-          </p>
+        <Group id="more-shapes" title="More shapes" count={EXTENDED_SHAPES.length}>
           <div role="radiogroup" aria-label="Marketplace shape" className={`${row} sm:grid-cols-4`}>
             {EXTENDED_SHAPES.map((s) => (
               <Tile key={s.id} label={s.name} selected={look.shape === s.id} onClick={() => set("shape", s.id as AvatarShape)}>

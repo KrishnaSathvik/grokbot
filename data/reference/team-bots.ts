@@ -288,7 +288,7 @@ export const TEAM_BOTS_DOC: ReferenceDoc = {
           type: "p",
           text: "His summary: you can’t one-shot a great Team Bot. Ship something small, dogfood it, and build the feedback loop early.",
         },
-        { type: "h3", text: "This guide’s advice" },
+        { type: "h3", text: "Tips" },
         {
           type: "ul",
           items: [

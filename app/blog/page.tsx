@@ -15,7 +15,7 @@ const FEATURED = BLOG_POSTS[0];
 export default function BlogIndexPage() {
   return (
     <>
-      <ContentHeader eyebrow="Blog" title="Explainers that don’t repeat the pillars">
+      <ContentHeader eyebrow="Blog" title="Guides, explainers and real workflows">
         <p>{BLOG_INTRO}</p>
       </ContentHeader>
       <main id="main">

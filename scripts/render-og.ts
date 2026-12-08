@@ -170,11 +170,11 @@ const OGS: Og[] = [
     { eyebrow: "Face", title: "16 expressions", body: "Neutral, attentive, surprised…" },
     { eyebrow: "Motion", title: "15 animations", body: "States that show status." },
   ] },
-  { file: "sources", headline: "Sources & methodology", support: "Where every fact in this guide comes from, and how official and community material are kept apart.", cards: [
+  { file: "sources", headline: "Sources", support: "Where the facts in this guide come from.", cards: [
     { eyebrow: "Official", title: "SpaceXSI", body: "Product pages, docs and news." },
-    { eyebrow: "Community", title: "Projects & directories", body: "Labelled as not SpaceXSI’s." },
-    { eyebrow: "Outside", title: "Outside review", body: "Checked against official pages." },
-    { eyebrow: "Method", title: "Checked and dated", body: "Prices and limits change." },
+    { eyebrow: "Community", title: "Projects & lists", body: "Made by the community." },
+    { eyebrow: "Outside", title: "Independent", body: "Write-ups by others." },
+    { eyebrow: "Prices", title: "Check before you buy", body: "Plans change often." },
   ] },
   { file: "search", headline: "Search the guide", support: "Pages, Bots, plugins, recipes, terms and releases.", cards: [] },
 ];

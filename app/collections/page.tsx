@@ -20,8 +20,8 @@ export default function Page() {
       <JsonLd data={breadcrumbs([{ name: "Collections", href: HREF }])} />
       <ContentHeader eyebrow="Collections" title="Starter collections" wideTitle>
         <p>
-          Hand-picked sets of Marketplace Bots, recipes, connectors and guides for common goals. The picks are this
-          guide&rsquo;s own; each item links to its full page. Start with the first item in a set, not all of them at once.
+          Hand-picked Bots, recipes, connectors and guides for common goals. Start with the first item in a set, not all
+          of them at once.
         </p>
         <nav aria-label="Collections" className="mt-5 flex flex-wrap gap-x-5 gap-y-1 font-display text-[15px] font-semibold">
           {COLLECTIONS.map((c) => <a key={c.slug} href={`#${c.slug}`}>{c.title}</a>)}

@@ -38,10 +38,6 @@ export function ExampleRoster({ entries, label }: { entries: RosterEntry[]; labe
     <div className="border border-ink px-4 pb-2 pt-1.5 sm:px-5" aria-label="Example roster of helpers (illustration, not live data)">
       <p className="eyebrow flex items-center justify-between border-b border-rule py-3 text-muted">
         {label}
-        <span className="flex items-center gap-1.5 normal-case tracking-normal">
-          <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-subtle" />
-          demo
-        </span>
       </p>
       <ul className="m-0 list-none p-0">
         {entries.map((r, k) => {

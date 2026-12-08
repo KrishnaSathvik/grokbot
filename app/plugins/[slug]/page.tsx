@@ -5,7 +5,7 @@ import { BotAvatar } from "@/components/directory/BotAvatar";
 import { Container } from "@/components/layout/Container";
 import { ContentHeader } from "@/components/layout/ContentHeader";
 import { ReadingContainer } from "@/components/layout/ReadingContainer";
-import { breadcrumbs, RelatedLinks, SourceList } from "@/components/reference/ReferencePage";
+import { breadcrumbs, RelatedLinks } from "@/components/reference/ReferencePage";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { RECIPES } from "@/data/recipes";
 import { botsUsing, connector, CONNECTORS, pluginCategoryLabel } from "@/lib/content/generated";
@@ -99,14 +99,12 @@ export default async function ConnectorPage({ params }: Props) {
             ) : null}
 
             <aside className="!mt-14 border border-ink p-5 font-display">
-              <p className="eyebrow text-muted">This guide&rsquo;s suggestion</p>
-              <p className="mt-2 text-[15.5px] leading-[1.55] text-muted">
+              <p className="text-[15.5px] leading-[1.55] text-muted">
                 Connect an app to the Bot that needs it, not to every Bot. Anything that sends, publishes, pays or deletes
                 should wait for your yes. <Link href="/security">How approvals work</Link>.
               </p>
             </aside>
 
-            <SourceList sources={[{ label: `${c.name} on the Grok Bot plugin marketplace`, href: c.url }]} title="Source" />
             <RelatedLinks
               links={[
                 { label: "All plugins & connectors", href: "/plugins" },

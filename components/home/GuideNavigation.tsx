@@ -4,9 +4,9 @@ import { Section } from "@/components/layout/Section";
 import { guidePage } from "@/data/navigation";
 
 const CARDS = [
-  { href: "/how-it-works", blurb: "Understand what it is, which Grok is which, the five things to know (including Team Bots and routines), and a morning start to finish." },
-  { href: "/jobs", blurb: "56 jobs drawn from Grok Bot's official use cases, searchable by group, with a suggested cadence and level of oversight." },
-  { href: "/avatar-system", blurb: "Explore shapes, expressions, colours and all fifteen state previews in an interactive studio." },
+  { href: "/how-it-works", blurb: "What it is, how it differs from Grok chat, and a morning with a helper from start to finish." },
+  { href: "/jobs", blurb: "Practical work you could hand over, from inbox sorting to expenses, and how closely to watch each one." },
+  { href: "/avatar-system", blurb: "Make your own helper face: pick a shape, an expression and a colour." },
   { href: "/getting-started", blurb: "Things to say on day one, how to pick a first job, and your first week stage by stage." },
 ];
 
@@ -14,12 +14,12 @@ const DISCOVERY = [
   {
     href: "/blog",
     label: "Blog",
-    blurb: "Narrower explainers—real projects, Marketplace tours, and team workflows—that link back into the guide pillars.",
+    blurb: "Explainers, role guides and real team workflows.",
   },
   {
     href: "/in-the-wild",
     label: "In the wild",
-    blurb: "Official team guides, Marketplace templates you can import, and open-source directories—grouped by how we found them.",
+    blurb: "Real projects and setups people have built with Grok Bot.",
   },
 ];
 
@@ -41,7 +41,6 @@ export function GuideNavigation() {
                   className="arrow-link row-link -mx-4 grid min-h-full grid-cols-[minmax(0,1fr)_auto] items-start gap-x-6 px-4 py-7 no-underline md:py-8"
                 >
                   <div>
-                    <span className="eyebrow text-muted">{p.number}</span>
                     <span className="mt-2 block font-display text-[clamp(1.625rem,3vw,2.25rem)] font-extrabold leading-none tracking-tight">
                       {p.label === "Jobs" ? "56 jobs" : p.label}
                     </span>

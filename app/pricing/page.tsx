@@ -5,7 +5,6 @@ import { ReadingContainer } from "@/components/layout/ReadingContainer";
 import { breadcrumbs, RelatedLinks, SourceList } from "@/components/reference/ReferencePage";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { CostExplainer } from "@/components/trust/CostExplainer";
-import { COST } from "@/data/cost";
 import { pageMetadata } from "@/lib/site";
 
 const HREF = "/pricing";
@@ -18,8 +17,7 @@ export default function Page() {
       <ContentHeader eyebrow="Pricing" title="What Grok Bot costs" wideTitle>
         <p>
           Grok Bot isn&rsquo;t sold on its own. It comes with The X Subscription from Premium up, and draws on a weekly
-          usage pool it shares with Grok and Grok Build. Prices checked against the official pricing page on December 8,
-          2026.
+          usage pool it shares with Grok and Grok Build.
         </p>
       </ContentHeader>
       <main id="main">
@@ -27,18 +25,7 @@ export default function Page() {
         <section aria-labelledby="pool-title" className="section-pad border-t border-rule">
           <Container>
             <ReadingContainer className="prose-flow text-body">
-              <h2 id="pool-title" className="text-[clamp(1.5rem,2.5vw,1.875rem)]">What decides the bill</h2>
-              <dl className="space-y-4">
-                {COST.drivers.map((d) => (
-                  <div key={d.title}>
-                    <dt className="font-display font-semibold">{d.title}</dt>
-                    <dd className="mt-1 text-muted">{d.body}</dd>
-                  </div>
-                ))}
-              </dl>
-              <h2 className="!mt-12 text-[clamp(1.5rem,2.5vw,1.875rem)]">On an older plan?</h2>
-              <p>{COST.legacy}</p>
-              <p className="text-muted">{COST.note}</p>
+              <h2 id="pool-title" className="visually-hidden">Sources and related pages</h2>
               <SourceList
                 sources={[
                   { label: "Grok pricing", href: "https://grok.com/pricing" },

@@ -19,7 +19,7 @@ const CARDS = [
     isThis: false,
   },
   {
-    meta: "Agent · this guide",
+    meta: "Agent",
     word: "Work",
     title: "Grok Bot",
     best: "Best for finishing jobs",

@@ -96,13 +96,13 @@ export const COMPARE_DOC: ReferenceDoc = {
         },
         {
           type: "p",
-          text: "The table summarizes the official pages listed under Sources. Where a cell says “not described”, the source this guide checked doesn’t cover it; that doesn’t mean the feature is missing.",
+          text: "“Not described” means the official pages don’t say, not that the feature is missing.",
         },
       ],
     },
     {
       id: "when-to-use-which",
-      title: "When to use which (this guide’s advice)",
+      title: "When to use which",
       blocks: [
         {
           type: "table",
@@ -180,7 +180,7 @@ export const COMPARE_DOC: ReferenceDoc = {
       blocks: [
         {
           type: "p",
-          text: "Several companies now sell agents that keep context and act over time. This guide makes no claims about other products, because we can’t verify their features or prices. Instead, check each product against these criteria using its own official documentation, and write down where you found each answer.",
+          text: "Several companies now sell agents that keep context and act over time. We can’t check their features or prices, so use these questions to compare them with each product’s own documentation.",
         },
         { type: "h3", text: "Where and how it works" },
         {
