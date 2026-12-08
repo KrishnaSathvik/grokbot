@@ -12,7 +12,7 @@ export type JobCategory =
 /** How the job tends to run once it's set up. */
 export type JobCadence = "one-off" | "recurring" | "monitoring";
 
-/** How closely a person should stay in the loop. This guide's suggestion, read off each job's description — not an xAI label. */
+/** How closely a person should stay in the loop. This guide's suggestion, read off each job's description — not an official label. */
 export type JobOversight = "low" | "review" | "approval";
 
 export interface Job {
@@ -73,11 +73,11 @@ export const STARTER_JOB_SLUGS = [
 
 export const JOBS: Job[] = [
   j("Everyday", "your-assistant", "Your assistant", "Reads through your messages, email, calendar and meeting notes, then tells you what's new, why it matters and what to do about it.", "recurring", "low"),
-  j("Everyday", "morning-catch-up", "Morning catch-up", "A short briefing to start the day, and an instant summary whenever you're pulled into a conversation halfway through.", "recurring", "low"),
+  j("Everyday", "morning-catch-up", "Morning catch-up", "A short briefing to start the day, and a quick summary whenever you're pulled into a conversation halfway through.", "recurring", "low"),
   j("Everyday", "inbox-helper", "Inbox helper", "Sorts your email into sensible piles, points out what's urgent, and writes the replies. You still press send.", "recurring", "review"),
   j("Everyday", "news-filter", "News filter", "Cuts the day's noise down to the few stories that actually matter to you.", "recurring", "low"),
   j("Everyday", "to-do-keeper", "To-do keeper", "Collects every loose promise from documents, meetings and chats into one list, with a morning reminder.", "recurring", "low"),
-  j("Everyday", "slide-maker", "Slide maker", "Builds presentations using your own template, so you never start from a blank slide.", "one-off", "review"),
+  j("Everyday", "slide-maker", "Slide maker", "Builds presentations using your own template, so you don't start from a blank slide.", "one-off", "review"),
   j("Sales", "finding-customers", "Finding customers", "Looks up companies overnight, works out who's worth contacting, writes the emails in your voice, and leaves them for you to approve.", "recurring", "approval"),
   j("Sales", "company-research", "Company research", "Digs into a company before you speak to them and puts together a short briefing you can share.", "one-off", "low"),
   j("Sales", "pipeline-check", "Pipeline check", "Tidies your records, points out deals that have gone quiet, and leaves a Monday morning scoreboard.", "recurring", "low"),
@@ -112,7 +112,7 @@ export const JOBS: Job[] = [
   j("Money", "expenses", "Expenses", "Builds the weekly summary, files receipts that arrive by email, and nudges people who haven't tagged theirs.", "recurring", "low"),
   j("Money", "invoices", "Invoices", "Keeps invoices moving, matches what it can, and only raises the ones that need a person.", "recurring", "review"),
   j("Money", "contracts", "Contracts", "Shows you the week's paperwork at a glance — where each one is, who has it, what's stuck.", "monitoring", "low"),
-  j("Money", "supplier-accounts", "Supplier accounts", "Handles renewals and seat changes on supplier websites and only reports back the odd ones.", "recurring", "approval"),
+  j("Money", "supplier-accounts", "Supplier accounts", "Handles renewals and seat changes on supplier websites, asks before each change, and reports back the odd ones.", "recurring", "approval"),
   j("Money", "long-forms", "Long forms", "Fills in those endless questionnaires from your past answers and leaves the submit button to you.", "one-off", "approval"),
   j("Product", "feedback", "Feedback", "Gathers what customers are saying from everywhere, groups it, and suggests what to do first.", "recurring", "low"),
   j("Product", "who-asked-for-it", "Who asked for it", "Keeps a running list of requests tied to the customers who made them.", "monitoring", "low"),

@@ -1,0 +1,52 @@
+name: Submit a project
+description: Suggest a Grok Bot project, template, repository or write-up for In the wild.
+title: "[Submit] "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sending something in. Entries are listed only after a maintainer opens the link and checks what it says.
+        Please don't include personal contact details or anything private.
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      description: A public page, Marketplace listing, repository or post.
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Project name
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it?
+      options:
+        - Marketplace Bot or template
+        - Open-source repository
+        - Write-up, video or thread
+        - Plugin or MCP server
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What does it do?
+      description: One or two sentences, in your own words.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: The link is public and works without signing in.
+          required: true
+        - label: I'm the author, or I'm linking to someone else's public work with credit.
+          required: true

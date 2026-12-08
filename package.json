@@ -9,7 +9,16 @@
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "sync": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/sync-all.ts",
+    "sync:bots": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/sync-bots.ts",
+    "sync:plugins": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/sync-plugins.ts",
+    "sync:releases": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/sync-releases.ts",
+    "sync:news": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/sync-news.ts",
+    "sync:community": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/sync-community.ts",
+    "validate:content": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/validate-content.ts",
+    "check:links": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check-links.ts",
+    "og": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/render-og.ts"
   },
   "dependencies": {
     "next": "16.3.5",

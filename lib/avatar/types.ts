@@ -11,7 +11,21 @@ export type AvatarShape =
   | "triangle"
   | "hexagon"
   | "cloud"
-  | "droplet";
+  | "droplet"
+  // Extended silhouettes: procedural approximations of shape names used by
+  // the official Bot Marketplace. No exported stills exist for these.
+  | "tablet"
+  | "blob"
+  | "shield"
+  | "wedge"
+  | "crystal"
+  | "gem"
+  | "leaf"
+  | "dome"
+  | "cylinder"
+  | "bean"
+  | "arch"
+  | "egg";
 
 export type AvatarColor =
   | "ink"

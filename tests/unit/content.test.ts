@@ -4,7 +4,7 @@ import { BLOG_POSTS, blogPost } from "@/data/blog";
 import { COST } from "@/data/cost";
 import { JOB_CATEGORIES, JOBS, STARTER_JOB_SLUGS, STARTER_JOBS } from "@/data/jobs";
 import { PROMPTS } from "@/data/prompts";
-import { FOOTER_PAGES, GUIDE_PAGES, guideNeighbours, HEADER_EXTRA, HEADER_PAGES, SECONDARY_PAGES } from "@/data/navigation";
+import { FOOTER_PAGES, GUIDE_PAGES, guideNeighbours, HEADER_PAGES, NAV_GROUPS, NAV_PAGES } from "@/data/navigation";
 import { SOURCES } from "@/data/sources";
 import { TRUST_LEVELS } from "@/data/trust";
 import { WILD_FILTERS, WILD_PROJECTS, wildMatches, wildProject } from "@/data/wild";
@@ -52,8 +52,11 @@ describe("guide navigation", () => {
     expect(GUIDE_PAGES.map((p) => p.number)).toEqual(["01", "02", "03", "04", "05", "06", "07"]);
     expect(HEADER_PAGES.map((p) => p.href)).not.toContain("/sources");
     expect(FOOTER_PAGES.map((p) => p.href)).toEqual(["/sources"]);
-    expect(HEADER_EXTRA.map((p) => p.href)).toEqual(["/blog", "/in-the-wild"]);
-    expect(SECONDARY_PAGES.map((p) => p.href)).toEqual(["/blog", "/in-the-wild", "/sources"]);
+    expect(NAV_GROUPS.map((g) => g.label)).toEqual(["Learn", "Explore", "Resources", "Stay updated"]);
+    const hrefs = NAV_PAGES.map((p) => p.href);
+    expect(new Set(hrefs).size).toBe(hrefs.length);
+    for (const p of GUIDE_PAGES) expect(hrefs).toContain(p.href);
+    for (const h of ["/blog", "/in-the-wild", "/bots", "/plugins", "/changelog", "/whats-new", "/features", "/glossary"]) expect(hrefs).toContain(h);
   });
   it("gives every page unique metadata", () => {
     const titles = new Set(GUIDE_PAGES.map((p) => p.title));

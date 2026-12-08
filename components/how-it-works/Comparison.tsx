@@ -15,7 +15,7 @@ const CARDS = [
     word: "Reply",
     title: "@grok on X",
     best: "Best for a reply in a thread",
-    body: "Use when you tag it under a post on X. Free, with limits. This is what most people mean when they say “the Grok bot” — but it’s not the thing this guide is about.",
+    body: "Use when you tag @grok under a post on X and want a public reply. This is what many people mean by “the Grok bot” — but it’s not the thing this guide is about. Tagging @bot on X is different: it hands the post to your own Grok Bot as a task.",
     isThis: false,
   },
   {
@@ -23,7 +23,7 @@ const CARDS = [
     word: "Work",
     title: "Grok Bot",
     best: "Best for finishing jobs",
-    body: "Use when you want helpers that do work inside your own accounts, on a cloud computer that stays on around the clock.",
+    body: "Use when you want helpers that do work inside your own accounts, on a persistent cloud computer, and check with you before risky steps.",
     isThis: true,
   },
 ];

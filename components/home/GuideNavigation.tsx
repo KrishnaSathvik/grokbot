@@ -4,8 +4,8 @@ import { Section } from "@/components/layout/Section";
 import { guidePage } from "@/data/navigation";
 
 const CARDS = [
-  { href: "/how-it-works", blurb: "Understand what it is, which Grok is which, the five things to know, and a morning start to finish." },
-  { href: "/jobs", blurb: "Every ready-made helper xAI offers, searchable by group, with a suggested cadence and level of oversight." },
+  { href: "/how-it-works", blurb: "Understand what it is, which Grok is which, the five things to know (including Team Bots and routines), and a morning start to finish." },
+  { href: "/jobs", blurb: "56 jobs drawn from Grok Bot's official use cases, searchable by group, with a suggested cadence and level of oversight." },
   { href: "/avatar-system", blurb: "Explore shapes, expressions, colours and all fifteen state previews in an interactive studio." },
   { href: "/getting-started", blurb: "Things to say on day one, how to pick a first job, and your first week stage by stage." },
 ];

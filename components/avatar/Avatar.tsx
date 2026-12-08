@@ -16,6 +16,8 @@ export interface AvatarProps {
   title?: string;
   /** Crop the viewBox to the body for small thumbnails that carry no effects. */
   tight?: boolean;
+  /** Always draw the procedural SVG, even when supplied artwork exists (used for SVG export). */
+  procedural?: boolean;
 }
 
 function EffectNode({ e }: { e: Effect }) {
@@ -94,10 +96,10 @@ function EffectNode({ e }: { e: Effect }) {
 /**
  * Exact supplied artwork when available; otherwise renders a procedural SVG pose.
  */
-export function Avatar({ appearance, state = "idle", pose, time, size = 64, className, title, tight = false }: AvatarProps) {
+export function Avatar({ appearance, state = "idle", pose, time, size = 64, className, title, tight = false, procedural = false }: AvatarProps) {
   const id = useId();
   const maskId = `m${id.replace(/[^a-zA-Z0-9]/g, "")}`;
-  const exported = !pose ? exportedAvatarAsset(appearance, state) : undefined;
+  const exported = !pose && !procedural ? exportedAvatarAsset(appearance, state) : undefined;
   if (exported) return <ExportedAvatar src={exported} size={size} title={title} className={className} />;
   const model = poseToSvg(pose ?? samplePose(appearance, state, time));
 
@@ -110,6 +112,7 @@ export function Avatar({ appearance, state = "idle", pose, time, size = 64, clas
       role={title ? "img" : undefined}
       aria-hidden={title ? undefined : true}
       focusable="false"
+      xmlns="http://www.w3.org/2000/svg"
     >
       {title ? <title>{title}</title> : null}
       <defs>

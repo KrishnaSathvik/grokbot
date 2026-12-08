@@ -1,6 +1,10 @@
 /** Blog posts — narrower intent than the seven guide pillars. */
 
 import { BLOG_CLUSTER_POSTS } from "./blog-cluster";
+import { BLOG_DEC_A } from "./blog-2026-12-a";
+import { BLOG_DEC_B } from "./blog-2026-12-b";
+import { BLOG_DEC_C } from "./blog-2026-12-c";
+import { BLOG_DEC_D } from "./blog-2026-12-d";
 
 export type ContentBadge = "OFFICIAL" | "GITHUB" | "X / COMMUNITY" | "MEDIUM" | "MARKETPLACE";
 export type BlogGroup = "start" | "role" | "workflow";
@@ -35,9 +39,9 @@ export const BLOG_INTRO =
   "Narrower explainers than the seven pillars: real projects, Marketplace tours, role playbooks, and operating guides. Written to answer a specific search—and to send you back into Jobs, Getting started, Trust & cost, or In the wild when you are ready to act.";
 
 export const BLOG_SECTIONS: Array<{ id: BlogGroup; title: string; blurb: string }> = [
-  { id: "start", title: "Start here", blurb: "Projects, team setup and the Marketplace—orientation before role deep-dives." },
-  { id: "role", title: "By role", blurb: "Marketing, engineering, sales & GTM, product and Chief of Staff." },
-  { id: "workflow", title: "Build better workflows", blurb: "SEO & AEO, GitHub, security and X—cross-cutting operating guides." },
+  { id: "start", title: "Start here", blurb: "What Grok Bot is now, what it costs, Team Bots, the Marketplace and how it compares." },
+  { id: "role", title: "By role", blurb: "Founders, small businesses, marketing, engineering, sales, product, data and more." },
+  { id: "workflow", title: "Build better workflows", blurb: "Skills, routines, Pages, plugins, MCP, memory, security and the tools around them." },
 ];
 
 const STARTER_POSTS: BlogPost[] = [
@@ -46,11 +50,11 @@ const STARTER_POSTS: BlogPost[] = [
     title: "15 Real Grok Bot Projects and Workflows People Are Building",
     seoTitle: "15 Real Grok Bot Projects and Workflows People Are Building in 2026",
     description:
-      "From mobile apps and marketing teams to GTM workflows, engineering fleets and open-source directories, here are real Grok Bot projects published by xAI and the community.",
+      "From mobile apps and marketing teams to GTM workflows, engineering fleets and open-source directories, here are real Grok Bot projects published by SpaceXSI and the community.",
     ogTitle: "15 Real Grok Bot Projects",
     ogDescription: "Official and community Grok Bot projects people are actually publishing in 2026.",
     publishedAt: "2026-09-24",
-    modifiedAt: "2026-09-24",
+    modifiedAt: "2026-12-08",
     category: "Projects",
     group: "start",
     related: [
@@ -69,12 +73,12 @@ const STARTER_POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Some examples below come directly from xAI. Others are open-source projects or community builds. Those distinctions matter: an official case tells us what the product is designed to support; a community post tells us what someone says they built, not necessarily what has been independently verified.",
+        text: "Some examples below come directly from SpaceXSI, the company that makes Grok Bot. Others are open-source projects or community builds. Those distinctions matter: an official case tells us what the product is designed to support; a community post tells us what someone says they built, not necessarily what has been independently verified.",
       },
       { type: "h2", text: "1. A six-Bot mobile game studio", href: "https://grok.com/guides/bot/grok-bot-for-mobile-app-development", badge: "OFFICIAL" },
       {
         type: "p",
-        text: "One of xAI’s most concrete examples is Rank’em, a mobile game operated with a team of six Grok Bots. Different Bots handle different parts of the work around the app, including analytics and user acquisition. The author reported that the game had crossed 1,000 iOS and Android downloads during the week described in the guide.",
+        text: "One of SpaceXSI’s most concrete examples is Rank’em, a mobile game operated with a team of six Grok Bots. Different Bots handle different parts of the work around the app, including analytics and user acquisition. The author reported that the game had crossed 1,000 iOS and Android downloads during the week described in the guide.",
       },
       {
         type: "p",
@@ -83,7 +87,7 @@ const STARTER_POSTS: BlogPost[] = [
       { type: "h2", text: "2. An engineering team managing other coding agents", href: "https://grok.com/guides/bot/grok-bot-for-engineering", badge: "OFFICIAL" },
       {
         type: "p",
-        text: "An xAI engineering guide describes Grok Bots supervising cloud coding agents, checking work and keeping engineering jobs moving while the human is away. The post also reports significant internal development output, including an early Grok Bot iOS build completed using Grok Bot.",
+        text: "A SpaceXSI engineering guide describes Grok Bots supervising cloud coding agents, checking work and keeping engineering jobs moving while the human is away. The post also reports significant internal development output, including an early Grok Bot iOS build completed using Grok Bot.",
       },
       {
         type: "p",
@@ -101,24 +105,24 @@ const STARTER_POSTS: BlogPost[] = [
       { type: "h2", text: "4. A GTM team that works overnight", href: "https://grok.com/guides/bot/grok-bot-for-gtm", badge: "OFFICIAL" },
       {
         type: "p",
-        text: "xAI’s GTM guide includes a Chief of Staff, prospecting Bot, customer experts, forecasting, slides and sales coaching. The prospecting setup can research accounts overnight and leave material ready for review the next morning.",
+        text: "SpaceXSI’s GTM guide includes a Chief of Staff, prospecting Bot, customer experts, forecasting, slides and sales coaching. The prospecting setup can research accounts overnight and leave material ready for review the next morning.",
       },
       { type: "h2", text: "5. A PM with an agent team", href: "https://grok.com/guides/bot/grok-bot-for-pms", badge: "OFFICIAL" },
       {
         type: "p",
-        text: "xAI product manager Kevin Niparko describes using specialized Bots for engineering management, engineering, analytics, product work and recruiting. One particularly interesting idea is an attention list generated from the work actually happening across Slack, email, meetings and calendar activity.",
+        text: "SpaceXSI product manager Kevin Niparko describes using specialized Bots for engineering management, engineering, analytics, product work and recruiting. One particularly interesting idea is an attention list generated from the work actually happening across Slack, email, meetings and calendar activity.",
       },
       { type: "h2", text: "6. Projects Manager", href: "https://grok.com/marketplace/bots/projects-manager", badge: "MARKETPLACE" },
       {
         type: "p",
         text: "The official Marketplace includes Projects Manager, which uses Notion projects and tasks as an operating layer for specialist Bots. The manager coordinates; the specialists execute.",
       },
-      { type: "h2", text: "7. SEO & AEO Desk", href: "https://grok.com/marketplace", badge: "MARKETPLACE" },
+      { type: "h2", text: "7. SEO & AEO Desk", href: "https://grok.com/marketplace/bots/seo-aeo-desk", badge: "MARKETPLACE" },
       {
         type: "p",
         text: "The Marketplace’s SEO & AEO Desk converts keyword or Search Console input into content ideas and writer-ready briefs.",
       },
-      { type: "h2", text: "8. Stalk Bot", href: "https://grok.com/marketplace/product", badge: "MARKETPLACE" },
+      { type: "h2", text: "8. Stalk Bot", href: "https://grok.com/marketplace/bots/stalk-bot", badge: "MARKETPLACE" },
       {
         type: "p",
         text: "Stalk Bot takes competitive research unusually far: its Marketplace description says it can sign up for competitor newsletters and products, walk onboarding, and monitor pricing, changelogs, hiring and X.",
@@ -153,10 +157,19 @@ const STARTER_POSTS: BlogPost[] = [
         type: "p",
         text: "Community indexes have documented a public Marketing OS built around Grok Bot with modules for audits, copy, ads, GEO, email, social, launches and positioning. This belongs in the community example bucket rather than the official-capability bucket.",
       },
-      { type: "h2", text: "15. last30days research Bot", href: "https://grok.com/marketplace/product", badge: "MARKETPLACE" },
+      { type: "h2", text: "15. last30days research Bot", href: "https://grok.com/marketplace/bots/last30days", badge: "MARKETPLACE" },
       {
         type: "p",
-        text: "last30days researches what people actually say about a topic across Reddit, X, YouTube, TikTok, Hacker News, GitHub and the web—then writes a grounded brief. It is a strong Marketplace example of multi-source research with receipts.",
+        text: "last30days researches what people actually say about a topic across Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub and the web—then writes a grounded brief. It is a strong Marketplace example of multi-source research with receipts.",
+      },
+      { type: "h2", text: "More first-party examples since September", href: "https://grok.com/news/team-bots", badge: "OFFICIAL" },
+      {
+        type: "p",
+        text: "Update, December 2026: Every Marketplace Bot named above was still listed on December 8, 2026. Since September, SpaceXSI has published more write-ups, and most of them use Team Bots, which launched on September 28 and are shared by a whole team rather than owned by one person.",
+      },
+      {
+        type: "p",
+        text: "Examples include a sales team with Account Intel Bot, Quote Bot and Deal Bot; Data Bot, which answers one-off data questions from the warehouse; five accounting Team Bots that run jobs from provisioning to collections; and IncidentWatch and IncidentSweep for support incidents. As before, the results they report are first-party, not independent benchmarks. See Team Bots and In the wild for the details.",
       },
       { type: "h2", text: "The pattern behind the interesting builds", href: "https://docs.grok.com/grok-bot/bots" },
       {
@@ -165,7 +178,7 @@ const STARTER_POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "A useful Bot usually has a narrow outcome, a known set of tools, a repeatable workflow and a clear point where a person reviews or approves the result. That is also consistent with xAI’s current guidance for creating Bots.",
+        text: "A useful Bot usually has a narrow outcome, a known set of tools, a repeatable workflow and a clear point where a person reviews or approves the result. That is also consistent with SpaceXSI’s current guidance: most Bots work best with one clear job.",
       },
       {
         type: "p",
@@ -182,7 +195,7 @@ const STARTER_POSTS: BlogPost[] = [
     ogTitle: "Grok Bot Team Workflows",
     ogDescription: "Specialize when jobs differ—don’t add Bots for the sake of an org chart.",
     publishedAt: "2026-09-24",
-    modifiedAt: "2026-09-24",
+    modifiedAt: "2026-12-08",
     category: "Teams",
     group: "start",
     related: [
@@ -205,7 +218,7 @@ const STARTER_POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "xAI’s own Bot guidance recommends creating separate Bots when work has a distinct goal, set of tools, working style, approval boundary or recurring schedule.",
+        text: "SpaceXSI’s own guidance says most Bots work best with one clear job. Start new work with your primary Bot; when the same kind of request keeps coming back with its own sources, rules or schedule, give it its own Bot.",
       },
       {
         type: "p",
@@ -236,7 +249,7 @@ const STARTER_POSTS: BlogPost[] = [
       { type: "h2", text: "Give each Bot an approval boundary" },
       {
         type: "p",
-        text: "The official examples repeatedly preserve human approval for important external or irreversible actions. xAI’s GTM and product guides both describe keeping humans involved in sends, purchases, destructive changes and other consequential actions.",
+        text: "The official examples repeatedly preserve human approval for important external or irreversible actions. SpaceXSI’s GTM and product guides both describe keeping humans involved in sends, purchases, destructive changes and other consequential actions.",
       },
       {
         type: "p",
@@ -267,6 +280,23 @@ const STARTER_POSTS: BlogPost[] = [
         type: "p",
         text: "But the coordinator is not automatically the first Bot you should create. If you only have one useful workflow, introducing a manager for it is overhead.",
       },
+      {
+        type: "p",
+        text: "Update, December 2026: Grok Bot’s docs now describe a built-in front door. Your primary Bot, marked with a star in the sidebar, is your main point of contact: it checks in with you on its own and coordinates work with your other Bots. In most setups it is the natural place for the Chief of Staff role, rather than an extra Bot.",
+      },
+      { type: "h2", text: "A team of Bots can now be shared", href: "https://docs.grok.com/grok-bot/team-bots", badge: "OFFICIAL" },
+      {
+        type: "p",
+        text: "Update, December 2026: When this post was written, a “team of Bots” meant one person’s roster. Team Bots, launched September 28 and part of Grok Bot 1.0 since November 11, add a second meaning: one Bot shared by a team of people. A Team Bot needs a Team or Enterprise plan and at least one other person on your team.",
+      },
+      {
+        type: "p",
+        text: "Everyone works with the same Bot, with one set of apps, secrets, skills and files, while each person’s chat stays private. Teammates can use it in Grok Bot, Slack or Microsoft Teams. The owner and Managers change its settings; when a Collaborator teaches it something for the team, the owner or a Manager approves the suggestion first.",
+      },
+      {
+        type: "p",
+        text: "The advice above still applies. Build a Team Bot around one role or workflow your team shares, and give it the same two-part job description: what it owns, and what it must not do without approval.",
+      },
       { type: "h2", text: "The goal is not a bigger roster" },
       {
         type: "p",
@@ -291,7 +321,7 @@ const STARTER_POSTS: BlogPost[] = [
     ogTitle: "Grok Bot Marketplace Guide",
     ogDescription: "Useful Marketplace Bots to study—and what to inspect before you add one.",
     publishedAt: "2026-09-24",
-    modifiedAt: "2026-09-25",
+    modifiedAt: "2026-12-08",
     category: "Marketplace",
     group: "start",
     related: [
@@ -310,12 +340,12 @@ const STARTER_POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "The official Marketplace currently lists on the order of eighty public templates across engineering, sales, marketing, design, personal work, recruiting, product and operations—with a Featured row that rotates notable bots.",
+        text: "When this guide was first published, the official Marketplace listed roughly eighty public templates. On December 8, 2026 it listed 94, across engineering, sales, marketing, design, personal work, recruiting and people, product and operations, plus a “From Grok Bot Team” group.",
       },
       { type: "h2", text: "Haggle Bot", badge: "MARKETPLACE", href: "https://grok.com/marketplace/bots/haggle-bot" },
       {
         type: "p",
-        text: "From Grok Bot Team: maps vendor spend, unused seats and renewals, then drafts negotiation moves. xAI’s procurement write-up is the best public case study—savings figures are author-reported, and every vendor-facing send still needs a human yes.",
+        text: "From Grok Bot Team: inventories SaaS spend from Ramp and bills, finds evidence-backed savings such as unused seats, duplicates and cheaper alternatives, and drafts vendor counters for your review. Its listing says it never spends, signs or sends without you. SpaceXSI’s procurement write-up is the best public case study; the savings figures are author-reported.",
       },
       { type: "h2", text: "Projects Manager", badge: "MARKETPLACE", href: "https://grok.com/marketplace/bots/projects-manager" },
       {
@@ -343,12 +373,12 @@ const STARTER_POSTS: BlogPost[] = [
       { type: "h2", text: "Lingxi’s Engineer Bot", badge: "MARKETPLACE", href: "https://grok.com/marketplace/bots/engineer-bot" },
       {
         type: "p",
-        text: "This one acts more like an engineering supervisor: it boards work, launches cloud coding agents, watches pull requests and escalates merge decisions.",
+        text: "This one acts more like an engineering supervisor: it boards work, launches cloud agents on the repo you name, watches pull requests on a 30-minute cadence and only asks you to merge.",
       },
       { type: "h2", text: "Stalk Bot", badge: "MARKETPLACE", href: "https://grok.com/marketplace/bots/stalk-bot" },
       {
         type: "p",
-        text: "Stalk Bot is a competitor-intelligence setup that monitors products, newsletters, pricing, jobs, changelogs and public X activity.",
+        text: "Stalk Bot is a competitor-intelligence setup that monitors products, newsletters, pricing, jobs, changelogs and public X activity. Its listing says it never posts or contacts anyone.",
       },
       { type: "h2", text: "Flora", badge: "MARKETPLACE", href: "https://grok.com/marketplace/bots/flora" },
       {
@@ -377,11 +407,21 @@ const STARTER_POSTS: BlogPost[] = [
         type: "p",
         text: "Treat a template as a starting configuration, not as proof that a workflow is safe or appropriate for your accounts.",
       },
+      { type: "h2", text: "Update, December 2026", href: "https://grok.com/news/team-bots", badge: "OFFICIAL" },
+      {
+        type: "p",
+        text: "Update, December 2026: Every Bot named in this guide was still listed in the Marketplace on December 8, 2026. The main change since September is Team Bots: Bots shared by a whole team, which need a Team or Enterprise plan. SpaceXSI’s Team Bots announcement offered pre-built Team Bots for sales, product and engineering, marketing and data analytics.",
+      },
+      {
+        type: "p",
+        text: "If you plan to share a Bot with your team, add one more question to the list above: whose apps and secrets will it use? A Team Bot uses the apps and secrets its owner added, so only add keys and files you are happy for everyone you share it with to use.",
+      },
     ],
   },
 ];
 
-export const BLOG_POSTS: BlogPost[] = [...STARTER_POSTS, ...BLOG_CLUSTER_POSTS];
+/** December 2026 posts first, so each section leads with the newest guidance. */
+export const BLOG_POSTS: BlogPost[] = [...BLOG_DEC_A, ...BLOG_DEC_B, ...BLOG_DEC_C, ...BLOG_DEC_D, ...STARTER_POSTS, ...BLOG_CLUSTER_POSTS];
 
 export function blogPost(slug: string): BlogPost | undefined {
   return BLOG_POSTS.find((p) => p.slug === slug);

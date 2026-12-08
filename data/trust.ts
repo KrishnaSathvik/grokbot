@@ -17,8 +17,8 @@ export const TRUST = {
       "Messages to customers or public posts, which can't be taken back",
       "Anything legal, medical or official, where a person has to be answerable",
       "Giving someone access, or deleting things",
-      "Long stretches with nobody checking — it's new, and still in beta",
-      "Treating two helpers as a wall between jobs — they share one computer and the logins on it",
+      "Long stretches with nobody checking — it can still get things wrong with confidence",
+      "Treating two helpers as a wall between jobs — your helpers share one computer, its logins and your saved Vault cards",
     ],
   },
   note: "The usual problem with helpers like this isn't refusing to do things. It's doing something slightly wrong with complete confidence, and nobody noticing until later. Treat it like a capable new hire in their first week: give it real work, then read what it did. Some sites will still block automation, ask for a CAPTCHA, or need you to take over — it should hand those steps back rather than push through.",
@@ -72,7 +72,7 @@ export const TRUST_LEVELS: TrustLevel[] = [
     title: "Approve",
     tagline: "Nothing happens until you say yes",
     oversight: 3,
-    summary: "Irreversible or sensitive actions stay behind your yes, every time.",
+    summary: "Irreversible or sensitive actions wait for your yes. Set an Ask first rule for each, and don't save a card you want to approve every time.",
     examples: [
       "Spending money or paying someone",
       "Giving someone access",
@@ -94,6 +94,6 @@ export const TRUST_MATRIX: TrustMatrixRow[] = [
   { task: "Gathering and tidying", autonomy: "High", review: "Light — skim the morning summary" },
   { task: "Watching a queue or inbox", autonomy: "High", review: "When it flags something" },
   { task: "Drafting replies and posts", autonomy: "Medium", review: "Yes — read before it goes out" },
-  { task: "Booking, buying, paying", autonomy: "Low", review: "Required — your approval each time" },
+  { task: "Booking, buying, paying", autonomy: "Low", review: "Required — an Ask first rule, and no saved card" },
   { task: "Access and deleting", autonomy: "Low", review: "Required — and rarely worth delegating" },
 ];

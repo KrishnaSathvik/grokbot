@@ -116,11 +116,11 @@ export default function Page() {
                 grokbots.ai/studio
               </a>{" "}
               lets you pick a shape, expression and colour, play every animation, and download it as a picture. It&rsquo;s a
-              community project, not xAI&rsquo;s, built on Jérémy Perret&rsquo;s{" "}
+              community project, not SpaceXSI&rsquo;s, built on Jérémy Perret&rsquo;s{" "}
               <a href="https://github.com/jeremy-prt/bloub" target="_blank" rel="noopener">
                 open-source recreation
               </a>{" "}
-              of the avatar. xAI&rsquo;s own{" "}
+              of the avatar. SpaceXSI&rsquo;s own{" "}
               <a href="https://grok.com/news/designing-grok-bot" target="_blank" rel="noopener">
                 design write-up
               </a>{" "}

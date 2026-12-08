@@ -15,7 +15,7 @@ export function JobsLegend() {
         <dd className="mt-1.5">
           <strong className="font-semibold text-ink">Low</strong> means skim the summary,{" "}
           <strong className="font-semibold text-ink">Review</strong> means read before it goes out, and{" "}
-          <strong className="font-semibold text-ink">Approval</strong> means nothing happens without your yes. Both tags are this guide&rsquo;s suggestion, read off each job&rsquo;s description, not an xAI label.
+          <strong className="font-semibold text-ink">Approval</strong> means nothing happens without your yes. Both tags are this guide&rsquo;s suggestion, read off each job&rsquo;s description, not an official label.
         </dd>
       </div>
     </dl>

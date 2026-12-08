@@ -24,7 +24,7 @@ const jsonLd = {
         name: "Grok Bot",
         applicationCategory: "BusinessApplication",
         operatingSystem: "macOS, Windows, Linux, iOS, Android",
-        author: { "@type": "Organization", name: "xAI", url: "https://x.ai" },
+        author: { "@type": "Organization", name: "SpaceXSI", url: "https://grok.com" },
         url: "https://grok.com/product/bot",
       },
     },
@@ -36,7 +36,7 @@ const jsonLd = {
           name: "What is Grok Bot?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Grok Bot is xAI's team of always-on AI helpers. They work on a cloud computer, sign into the tools you use, and finish jobs while you're away, coming back only when they need a decision from you. Helpers on one account share that computer.",
+            text: "Grok Bot is SpaceXSI's team of always-on AI helpers. They work on a cloud computer, sign into the tools you use, and finish jobs while you're away, coming back only when they need a decision from you. Helpers on one account share that computer.",
           },
         },
         {
@@ -60,7 +60,7 @@ const jsonLd = {
           name: "What can Grok Bot do?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "xAI offers 56 ready-made helpers across everyday admin, sales, marketing, support, hiring, finance, product, technical and personal tasks — from sorting your inbox and prepping meetings to chasing receipts, screening candidates and booking travel.",
+            text: "Helpers take on recurring work across everyday admin, sales, marketing, support, hiring, finance, product, technical and personal tasks — from sorting your inbox and prepping meetings to chasing receipts, screening candidates and booking travel. This guide lists 56 such jobs, and the official Bot Marketplace has ready-made Bots you can add.",
           },
         },
         {

@@ -15,7 +15,7 @@ export function Methodology() {
           ))}
         </dl>
         <p className="mt-8 max-w-[60ch] text-[15px] leading-[1.55] text-muted">
-          Not affiliated with xAI. The avatar engine here is an independent implementation; the product&rsquo;s own avatars
+          Not affiliated with SpaceXSI. The avatar engine here is an independent implementation; the product&rsquo;s own avatars
           may differ in detail.
         </p>
       </SectionHead>

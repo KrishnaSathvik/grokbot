@@ -4,9 +4,9 @@ import { SectionHead } from "@/components/layout/SectionHead";
 
 const STEPS = [
   { t: "You ask", title: "The job", body: "“Check the support inbox every morning and write the replies. Don’t send anything — leave them for me.”" },
-  { t: "Once", title: "Getting in", body: "You log it into the support account once, on its computer. It only ever reaches the accounts you’ve signed it into." },
+  { t: "Once", title: "Getting in", body: "You log it into the support account once, on its computer. It reaches what’s signed in there, including logins your other helpers made." },
   { t: "06:00", title: "Overnight", body: "At six it reads the new messages, looks up what was said last time, checks the help pages, and writes each reply the way you would." },
-  { t: "Morning", title: "The handover", body: "A short summary, the drafts waiting for a quick read, and nothing at all on quiet days. Your edits become how it writes tomorrow." },
+  { t: "Morning", title: "The handover", body: "A short summary and the drafts waiting for a quick read. Tell it what you changed, and it can remember that for tomorrow." },
 ];
 
 export function MorningTimeline() {

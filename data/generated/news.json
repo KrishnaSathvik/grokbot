@@ -1,0 +1,485 @@
+{
+  "id": "news",
+  "source": {
+    "label": "Grok news",
+    "url": "https://grok.com/news"
+  },
+  "updatedAt": "2026-12-08T01:58:46.178Z",
+  "checkedAt": "2026-12-08T01:58:46.178Z",
+  "hash": "660c8c6efc30429eb648e6d4ecdf23613c5309133285653fb229779462b8fa1a",
+  "count": 59,
+  "items": [
+    {
+      "slug": "post-quantum-migration-with-grok-build",
+      "title": "Migrate to Post-Quantum Cryptography with Grok Build",
+      "description": "A new Post-Quantum Upgrade Project template, updated security agents, and forward-deployed engineers help teams move to post-quantum cryptography faster.",
+      "product": "build",
+      "date": "2026-12-04",
+      "url": "https://grok.com/news/post-quantum-migration-with-grok-build"
+    },
+    {
+      "slug": "grok-bot-small-business-connectors",
+      "title": "Introducing Grok Bot connectors for small businesses",
+      "description": "New connectors let Grok Bot work directly in the tools small businesses use for accounting, sales, their store, and growth.",
+      "product": "bot",
+      "date": "2026-12-02",
+      "url": "https://grok.com/news/grok-bot-small-business-connectors"
+    },
+    {
+      "slug": "cursor-is-now-grok-build",
+      "title": "Cursor is now Grok Build",
+      "description": "SpaceXSI’s and Cursor’s coding products come together under the Grok Build brand.",
+      "product": "build",
+      "date": "2026-11-30",
+      "url": "https://grok.com/news/cursor-is-now-grok-build"
+    },
+    {
+      "slug": "grok-bot-accounting",
+      "title": "Building an accounting team with Grok Bot",
+      "description": "Five Grok Bots at SpaceXSI each own an accounting job end to end, from provisioning a customer account to collecting payment. They only involve a person when the work needs judgment.",
+      "product": "bot",
+      "date": "2026-11-16",
+      "url": "https://grok.com/news/grok-bot-accounting"
+    },
+    {
+      "slug": "grok-bot-1-0",
+      "title": "Introducing Grok Bot 1.0",
+      "description": "Bots now work with your whole team, take on work without being asked, and get more done, faster.",
+      "product": "bot",
+      "date": "2026-11-11",
+      "url": "https://grok.com/news/grok-bot-1-0"
+    },
+    {
+      "slug": "data-bot",
+      "title": "Giving every team a data scientist with Grok Bot",
+      "description": "Data Bot is a Team Bot in Grok Bot that the data science team teaches, so every team can query the warehouse, run analyses, and get answers the way a data scientist would.",
+      "product": "bot",
+      "date": "2026-11-02",
+      "url": "https://grok.com/news/data-bot"
+    },
+    {
+      "slug": "grok-bot-sales",
+      "title": "Your next sales teammate should be a Grok Bot",
+      "description": "The SpaceXSI Sales team built Team Bots for prospecting, quoting, and deal review so every rep works from the same up-to-date expertise.",
+      "product": "bot",
+      "date": "2026-10-27",
+      "url": "https://grok.com/news/grok-bot-sales"
+    },
+    {
+      "slug": "incident-sweep",
+      "title": "Using Grok Bot to detect and respond to incidents",
+      "description": "IncidentWatch spots ticket spikes before internal alerts fire. IncidentSweep clears the related backlog in an approved batch.",
+      "product": "bot",
+      "date": "2026-10-20",
+      "url": "https://grok.com/news/incident-sweep"
+    },
+    {
+      "slug": "grok-voice-3",
+      "title": "Introducing Grok Voice 3.0",
+      "description": "The world’s most intelligent voice model.",
+      "product": "voice",
+      "date": "2026-10-14",
+      "url": "https://grok.com/news/grok-voice-3"
+    },
+    {
+      "slug": "x-subscription",
+      "title": "Introducing The X Subscription",
+      "description": "Grok, Grok Bot, Cursor, and X Premium, all on one plan.",
+      "product": "grok",
+      "date": "2026-10-12",
+      "url": "https://grok.com/news/x-subscription"
+    },
+    {
+      "slug": "team-bots",
+      "title": "Team Bots: shared AI teammates that learn as they work",
+      "description": "Give a Grok Bot the files, apps, and expertise it needs, then share it so your whole team can work from the same context.",
+      "product": "bot",
+      "date": "2026-09-28",
+      "url": "https://grok.com/news/team-bots"
+    },
+    {
+      "slug": "grok-bot-customer-support",
+      "title": "How SpaceXSI is using Grok Bot to scale customer support",
+      "description": "We rebuilt the combined SpaceXSI and Cursor support operation around Grok Bot, expanding to a much broader product portfolio without adding headcount.",
+      "product": "bot",
+      "date": "2026-09-22",
+      "url": "https://grok.com/news/grok-bot-customer-support"
+    },
+    {
+      "slug": "grok-voice-transcribe-2",
+      "title": "Introducing Grok Voice Transcribe 2.0",
+      "description": "Announcing SpaceXSI's newest speech-to-text model, with unparalleled accuracy and cost effectiveness.",
+      "product": "voice",
+      "date": "2026-09-18",
+      "url": "https://grok.com/news/grok-voice-transcribe-2"
+    },
+    {
+      "slug": "grok-build-memory",
+      "title": "Memory in Grok Build",
+      "description": "Grok Build now carries conventions, decisions, and project facts from one session to the next. Notes are written in the background as you work and read back when you return to the project.",
+      "product": "build",
+      "date": "2026-09-16",
+      "url": "https://grok.com/news/grok-build-memory"
+    },
+    {
+      "slug": "grok-bot-procurement",
+      "title": "Setting Grok Bot loose on procurement",
+      "description": "We gave Grok Bot access to vendor spend, contracts, and usage data. It found more than $100,000 in direct savings.",
+      "product": "bot",
+      "date": "2026-09-04",
+      "url": "https://grok.com/news/grok-bot-procurement"
+    },
+    {
+      "slug": "designing-grok-bot",
+      "title": "Designing Grok Bot for a world of persistent agents",
+      "description": "How we designed Grok Bot for agents that persist beyond a single session — from a chat history to a Bot roster, presence, a computer of the Bot’s own, and work that starts without a prompt.",
+      "product": "bot",
+      "date": "2026-09-03",
+      "url": "https://grok.com/news/designing-grok-bot"
+    },
+    {
+      "slug": "grok-bot-for-enterprise",
+      "title": "Grok Bot for Enterprise",
+      "description": "Grok Bot is now available for enterprises. Grok and Cursor Enterprise customers have free usage for the next two weeks, and can invite their whole organization, including people without an existing seat.",
+      "product": "bot",
+      "date": "2026-09-03",
+      "url": "https://grok.com/news/grok-bot-for-enterprise"
+    },
+    {
+      "slug": "grok-bot-and-x",
+      "title": "Grok Bot now works with X",
+      "description": "Grok Bot now has a tighter integration with X.",
+      "product": "bot",
+      "date": "2026-08-29",
+      "url": "https://grok.com/news/grok-bot-and-x"
+    },
+    {
+      "slug": "grok-bot-more-plans",
+      "title": "Grok Bot is now included with more plans",
+      "description": "Grok Bot is now available for SuperGrok, Cursor Pro, and all Cursor Teams plans.",
+      "product": "bot",
+      "date": "2026-08-26",
+      "url": "https://grok.com/news/grok-bot-more-plans"
+    },
+    {
+      "slug": "grok-build-for-everyone",
+      "title": "Grok Build on web and mobile",
+      "description": "Grok Build is now available on every plan, on the web and on mobile.",
+      "product": "build",
+      "date": "2026-08-19",
+      "url": "https://grok.com/news/grok-build-for-everyone"
+    },
+    {
+      "slug": "introducing-grok-bot",
+      "title": "Introducing Grok Bot",
+      "description": "Grok Bot is your team of always-on agents. They have their own computer, work inside tools and apps like you do, and keep working 24/7.",
+      "product": "bot",
+      "date": "2026-08-11",
+      "url": "https://grok.com/news/introducing-grok-bot"
+    },
+    {
+      "slug": "grok-imagine-image-2",
+      "title": "Imagine Image 2.0",
+      "description": "Precise image generation and editing, built for real creative work.",
+      "product": "imagine",
+      "date": "2026-08-07",
+      "url": "https://grok.com/news/grok-imagine-image-2"
+    },
+    {
+      "slug": "grok-imagine-video-1-5-references",
+      "title": "Imagine Video 1.5 with References",
+      "description": "Our best video model, now with text, image, and voice references — generating up to 1080p.",
+      "product": "imagine",
+      "date": "2026-07-31",
+      "url": "https://grok.com/news/grok-imagine-video-1-5-references"
+    },
+    {
+      "slug": "grok-build-mode",
+      "title": "Introducing Build Mode",
+      "description": "Create and share websites, apps, games, and interactive dashboards. Now in Early Beta for SuperGrok Heavy subscribers on grok.com, iOS, and Android.",
+      "product": "build",
+      "date": "2026-07-28",
+      "url": "https://grok.com/news/grok-build-mode"
+    },
+    {
+      "slug": "introducing-google-workspace-addon",
+      "title": "Grok in Google Workspace",
+      "description": "Use the Grok add-on for Google Workspace to work directly in Sheets, Slides, and Docs.",
+      "product": "grok",
+      "date": "2026-07-24",
+      "url": "https://grok.com/news/introducing-google-workspace-addon"
+    },
+    {
+      "slug": "workflows",
+      "title": "Workflows in Grok Build",
+      "description": "Grok Build can now write and run workflows: orchestration scripts that fan a task out across hundreds of parallel agents, verify the results, and report back in one background run.",
+      "product": "build",
+      "date": "2026-07-23",
+      "url": "https://grok.com/news/workflows"
+    },
+    {
+      "slug": "grok-4-5-everywhere",
+      "title": "Bringing Grok 4.5 to iOS, Android, Web, and X",
+      "description": "Grok 4.5, our most intelligent model yet, is now on grok.com, X, iOS, and Android.",
+      "product": "grok",
+      "date": "2026-07-22",
+      "url": "https://grok.com/news/grok-4-5-everywhere"
+    },
+    {
+      "slug": "introducing-outlook-addin",
+      "title": "Introducing Grok for Outlook",
+      "description": "Use the Grok add-in for Microsoft Outlook to summarize long email threads, draft replies in your voice, and keep your inbox organized.",
+      "product": "grok",
+      "date": "2026-07-21",
+      "url": "https://grok.com/news/introducing-outlook-addin"
+    },
+    {
+      "slug": "introducing-excel-addin",
+      "title": "Introducing Grok for Excel",
+      "description": "Use the Grok add-in for Microsoft Excel to ask questions in plain English, write formulas, and run scenarios without leaving the workbook.",
+      "product": "grok",
+      "date": "2026-07-20",
+      "url": "https://grok.com/news/introducing-excel-addin"
+    },
+    {
+      "slug": "grok-automations",
+      "title": "Automations in Grok",
+      "description": "Describe a job once and Grok runs it on a schedule or when an email arrives, then reports back.",
+      "product": "grok",
+      "date": "2026-07-16",
+      "url": "https://grok.com/news/grok-automations"
+    },
+    {
+      "slug": "grok-build-open-source",
+      "title": "Grok Build is Now Open Source",
+      "description": "Explore the harness behind our coding agent and TUI.",
+      "product": "build",
+      "date": "2026-07-15",
+      "url": "https://grok.com/news/grok-build-open-source"
+    },
+    {
+      "slug": "new-flagship-voices",
+      "title": "21 New Flagship Grok Voices",
+      "description": "New multilingual voices for Grok Voice, plus improved naturalness for the original five.",
+      "product": "voice",
+      "date": "2026-07-06",
+      "url": "https://grok.com/news/new-flagship-voices"
+    },
+    {
+      "slug": "grok-voice-agent-builder",
+      "title": "Introducing the Voice Agent Builder",
+      "description": "Create a personalized voice agent in under 2 minutes without a single line of code.",
+      "product": "voice",
+      "date": "2026-07-01",
+      "url": "https://grok.com/news/grok-voice-agent-builder"
+    },
+    {
+      "slug": "introducing-goal",
+      "title": "Introducing /goal",
+      "description": "Use /goal for long-running autonomous task execution in Grok Build.",
+      "product": "build",
+      "date": "2026-06-22",
+      "url": "https://grok.com/news/introducing-goal"
+    },
+    {
+      "slug": "introducing-word-addin",
+      "title": "Introducing Grok for Word",
+      "description": "Use the Grok add-in for Microsoft Word to turn notes into documents, style and format your work, or bring research from the web into Word.",
+      "product": "grok",
+      "date": "2026-06-18",
+      "url": "https://grok.com/news/introducing-word-addin"
+    },
+    {
+      "slug": "grok-imagine-video-1-5",
+      "title": "Grok Imagine Video 1.5",
+      "description": "Improved quality at even faster speeds.",
+      "product": "imagine",
+      "date": "2026-06-16",
+      "url": "https://grok.com/news/grok-imagine-video-1-5"
+    },
+    {
+      "slug": "introducing-powerpoint-addin",
+      "title": "Introducing Grok for PowerPoint",
+      "description": "Grok now works inside Microsoft PowerPoint — turn outlines into slides, expand the deck, and tighten the narrative without leaving the app.",
+      "product": "grok",
+      "date": "2026-06-16",
+      "url": "https://grok.com/news/introducing-powerpoint-addin"
+    },
+    {
+      "slug": "agent-dashboard",
+      "title": "Agent Dashboard in Grok Build",
+      "description": "Manage many coding sessions at once. See what each is doing, reply to the ones that need you, and dispatch new work.",
+      "product": "build",
+      "date": "2026-06-15",
+      "url": "https://grok.com/news/agent-dashboard"
+    },
+    {
+      "slug": "grok-warp",
+      "title": "Use Grok in Warp",
+      "description": "Use your Grok and X Premium subscription inside Warp.",
+      "product": "api",
+      "date": "2026-06-15",
+      "url": "https://grok.com/news/grok-warp"
+    },
+    {
+      "slug": "grok-plugin-marketplace",
+      "title": "Grok Build Plugin Marketplace",
+      "description": "Launching the built-in plugin marketplace for Grok Build.",
+      "product": "build",
+      "date": "2026-06-11",
+      "url": "https://grok.com/news/grok-plugin-marketplace"
+    },
+    {
+      "slug": "grok-imagine-1-5",
+      "title": "Grok Imagine 1.5 Preview",
+      "description": "grok-imagine-video-1.5-preview, our latest image-to-video model, is now available via the xAI API in preview.",
+      "product": "imagine",
+      "date": "2026-06-03",
+      "url": "https://grok.com/news/grok-imagine-1-5"
+    },
+    {
+      "slug": "composer-2-5",
+      "title": "Composer 2.5",
+      "description": "Composer 2.5 is now available in Grok Build. Try it from the /models menu.",
+      "product": "build",
+      "date": "2026-06-01",
+      "url": "https://grok.com/news/composer-2-5"
+    },
+    {
+      "slug": "grok-build-0-1",
+      "title": "Grok Build 0.1 on API",
+      "description": "Grok Build 0.1, our fastest coding model, is now available via the xAI API in public beta.",
+      "product": "api",
+      "date": "2026-05-29",
+      "url": "https://grok.com/news/grok-build-0-1"
+    },
+    {
+      "slug": "grok-kilocode",
+      "title": "Use Grok in Kilo Code",
+      "description": "Use your SuperGrok or X Premium+ subscription inside Kilo Code, the open-source agentic coding platform.",
+      "product": "api",
+      "date": "2026-05-27",
+      "url": "https://grok.com/news/grok-kilocode"
+    },
+    {
+      "slug": "grok-build-cli",
+      "title": "Introducing Grok Build",
+      "description": "Now in early beta for all SuperGrok and X Premium Plus subscribers — Grok Build is a new coding agent that runs right from your terminal.",
+      "product": "build",
+      "date": "2026-05-25",
+      "url": "https://grok.com/news/grok-build-cli"
+    },
+    {
+      "slug": "grok-opencode",
+      "title": "Use Grok in OpenCode",
+      "description": "Use your SuperGrok or X Premium subscription inside OpenCode.",
+      "product": "api",
+      "date": "2026-05-21",
+      "url": "https://grok.com/news/grok-opencode"
+    },
+    {
+      "slug": "grok-openclaw",
+      "title": "Use Grok in OpenClaw",
+      "description": "Use your SuperGrok or X Premium subscription inside OpenClaw, an open-source, local-first agent and personal assistant.",
+      "product": "api",
+      "date": "2026-05-19",
+      "url": "https://grok.com/news/grok-openclaw"
+    },
+    {
+      "slug": "grok-skills",
+      "title": "Skills in web, iOS, and Android",
+      "description": "Persistent expertise for Grok. Generate documents, decks, and spreadsheets. Automate workflows. Build and share your own skills.",
+      "product": "grok",
+      "date": "2026-05-18",
+      "url": "https://grok.com/news/grok-skills"
+    },
+    {
+      "slug": "grok-hermes",
+      "title": "Connect Grok to Hermes Agent",
+      "description": "Use your Grok account and subscription inside Nous Research’s open-source, self-improving Hermes agent.",
+      "product": "api",
+      "date": "2026-05-15",
+      "url": "https://grok.com/news/grok-hermes"
+    },
+    {
+      "slug": "grok-connectors",
+      "title": "Connectors in web, iOS, and Android",
+      "description": "Deep integrations that bring the apps you use every day directly into Grok.",
+      "product": "grok",
+      "date": "2026-05-06",
+      "url": "https://grok.com/news/grok-connectors"
+    },
+    {
+      "slug": "grok-imagine-quality-mode",
+      "title": "Grok Imagine Quality Mode API",
+      "description": "Higher realism. Stronger text rendering. Better creative control.",
+      "product": "api",
+      "date": "2026-05-06",
+      "url": "https://grok.com/news/grok-imagine-quality-mode"
+    },
+    {
+      "slug": "grok-custom-voices",
+      "title": "Custom Voices",
+      "description": "Your voice. Your brand. Clone a voice from a short recording and use it across Grok Text to Speech and Voice Agent APIs.",
+      "product": "voice",
+      "date": "2026-04-30",
+      "url": "https://grok.com/news/grok-custom-voices"
+    },
+    {
+      "slug": "grok-stt-and-tts-apis",
+      "title": "Grok Speech to Text and Text to Speech APIs",
+      "description": "Fast and accurate. Natural, expressive voices. Simple pricing. Multilingual support.",
+      "product": "api",
+      "date": "2026-04-17",
+      "url": "https://grok.com/news/grok-stt-and-tts-apis"
+    },
+    {
+      "slug": "grok-imagine-api",
+      "title": "Grok Imagine API",
+      "description": "State-of-the-art video generation across quality, cost, and latency.",
+      "product": "api",
+      "date": "2026-01-28",
+      "url": "https://grok.com/news/grok-imagine-api"
+    },
+    {
+      "slug": "grok-business",
+      "title": "Introducing Grok Business and Grok Enterprise",
+      "description": "The best assistant in the world is now Enterprise ready.",
+      "product": "grok",
+      "date": "2025-12-30",
+      "url": "https://grok.com/news/grok-business"
+    },
+    {
+      "slug": "grok-collections-api",
+      "title": "Grok Collections API",
+      "description": "State-of-the-art RAG system built directly into our API.",
+      "product": "api",
+      "date": "2025-12-22",
+      "url": "https://grok.com/news/grok-collections-api"
+    },
+    {
+      "slug": "grok-voice-agent-api",
+      "title": "Grok Voice Agent API",
+      "description": "Bringing the power of Grok Voice to all developers.",
+      "product": "api",
+      "date": "2025-12-17",
+      "url": "https://grok.com/news/grok-voice-agent-api"
+    },
+    {
+      "slug": "grok-1212",
+      "title": "Bringing Grok to Everyone",
+      "description": "Grok is now faster, sharper, and has improved multilingual support. It is available to everyone on the 𝕏 platform.",
+      "product": "grok",
+      "date": "2024-12-12",
+      "url": "https://grok.com/news/grok-1212"
+    },
+    {
+      "slug": "grok-image-generation-release",
+      "title": "Grok Image Generation Release",
+      "description": "We are updating Grok's capabilities with a new autoregressive image generation model, code-named Aurora, available on the 𝕏 platform.",
+      "product": "grok",
+      "date": "2024-12-09",
+      "url": "https://grok.com/news/grok-image-generation-release"
+    }
+  ]
+}

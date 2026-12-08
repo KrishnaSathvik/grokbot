@@ -16,9 +16,9 @@ export default function Page() {
     <>
       <PageHeader href={HREF} title={`${JOBS.length} jobs you could hand over`}>
         <p>
-          These are the ready-made helpers xAI offers. Not every one needs to become a full automation: start with something
-          repeatable, observable and easy to review. Most of the popular ones have nothing to do with computers.
-          They&rsquo;re sales, hiring, marketing and money.
+          These jobs come from Grok Bot&rsquo;s official use cases, rewritten in plain English. Not every one needs to become
+          a full automation: start with something repeatable, observable and easy to review. Many have nothing to do with
+          code. They&rsquo;re sales, hiring, marketing and money.
         </p>
       </PageHeader>
       <main id="main">

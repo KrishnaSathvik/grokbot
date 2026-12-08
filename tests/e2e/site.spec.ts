@@ -11,6 +11,24 @@ const ROUTES = [
   { href: "/sources", h1: /Sources/, title: /Sources/ },
   { href: "/blog", h1: /Explainers/, title: /Grok Bot Blog/ },
   { href: "/in-the-wild", h1: /in the wild/i, title: /in the Wild/i },
+  { href: "/bots", h1: /Marketplace Bots/, title: /Marketplace Directory/ },
+  { href: "/plugins", h1: /plugins and connectors/, title: /Plugins/ },
+  { href: "/changelog", h1: /Every Grok Bot release/, title: /Changelog/ },
+  { href: "/whats-new", h1: /What’s new/, title: /What’s New/ },
+  { href: "/features", h1: /Everything a Grok Bot can do/, title: /Features/ },
+  { href: "/glossary", h1: /terms, defined/, title: /Glossary/ },
+  { href: "/pricing", h1: /costs/, title: /Pricing/ },
+  { href: "/skills", h1: /skills you can copy/, title: /Skill Recipes/ },
+  { href: "/routines", h1: /routines you can copy/, title: /Routine Recipes/ },
+  { href: "/collections", h1: /Starter collections/, title: /Collections/ },
+  { href: "/team-bots", h1: /Team Bots/, title: /Team Bots/ },
+  { href: "/pages", h1: /Pages/, title: /Pages/ },
+  { href: "/templates", h1: /templates/i, title: /Templates/ },
+  { href: "/security", h1: /security/i, title: /Security/ },
+  { href: "/troubleshooting", h1: /troubleshooting/i, title: /Troubleshooting/ },
+  { href: "/developers", h1: /Building for Grok Bot/, title: /Developers/ },
+  { href: "/compare", h1: /Grok Bot vs/, title: /Grok Bot vs/ },
+  { href: "/submit", h1: /Send a project/, title: /Submit/ },
 ];
 
 const CONTENT_ROUTES = [
@@ -74,35 +92,100 @@ test.describe("routes", () => {
 });
 
 test.describe("navigation", () => {
-  test("mobile menu opens, lists pages and navigates", async ({ page, isMobile }) => {
+  test("mobile menu opens, lists grouped pages and navigates", async ({ page, isMobile }) => {
     test.skip(!isMobile, "mobile only");
     await page.goto("/");
     const trigger = page.getByRole("button", { name: "Menu" });
     await expect(trigger).toHaveAttribute("aria-expanded", "false");
     await trigger.click();
     await expect(page.getByRole("button", { name: "Close" })).toHaveAttribute("aria-expanded", "true");
-    const menu = page.getByRole("navigation", { name: "Guide pages" }).last();
-    for (const label of ["Overview", "How it works", "Jobs", "Avatar system", "Getting started", "Trust & cost", "Blog", "In the wild", "Sources"]) {
-      await expect(menu.getByRole("link", { name: label })).toBeVisible();
+    const menu = page.getByRole("dialog", { name: "Site navigation" });
+    for (const label of ["Learn", "Explore", "Resources", "Stay updated"]) await expect(menu.getByText(label, { exact: true })).toBeVisible();
+    for (const label of ["Overview", "How it works", "Jobs", "Bot directory", "Trust & cost", "Blog", "In the wild", "Sources"]) {
+      await expect(menu.getByRole("link", { name: label, exact: true })).toBeAttached();
     }
     await menu.getByRole("link", { name: "Trust & cost" }).click();
     await expect(page).toHaveURL(/\/trust-and-cost$/);
     await expect(page.getByRole("button", { name: "Menu" })).toHaveAttribute("aria-expanded", "false");
   });
 
-  test("desktop header links to the pages and marks the current one", async ({ page, isMobile }) => {
+  test("desktop dropdowns link to pages and mark the current group", async ({ page, isMobile }) => {
     test.skip(isMobile, "desktop only");
     await page.goto("/jobs");
-    const nav = page.getByRole("navigation", { name: "Guide pages" }).first();
-    for (const label of ["Overview", "How it works", "Jobs", "Avatar system", "Getting started", "Trust & cost", "Blog", "In the wild"]) {
-      await expect(nav.getByRole("link", { name: label })).toBeVisible();
-    }
+    const nav = page.getByRole("navigation", { name: "Site" });
+    const explore = nav.getByRole("button", { name: "Explore" });
+    await expect(explore).toHaveAttribute("aria-expanded", "false");
+    await explore.click();
+    await expect(explore).toHaveAttribute("aria-expanded", "true");
     await expect(nav.getByRole("link", { name: "Jobs" })).toHaveAttribute("aria-current", "page");
-    await expect(nav.getByRole("link", { name: "Sources" })).toHaveCount(0);
+    await page.keyboard.press("Escape");
+    await expect(explore).toHaveAttribute("aria-expanded", "false");
+    await nav.getByRole("button", { name: "Learn" }).click();
+    await nav.getByRole("link", { name: "How it works" }).click();
+    await expect(page).toHaveURL(/\/how-it-works$/);
     const footer = page.getByRole("contentinfo");
-    await expect(footer.getByRole("link")).toHaveCount(0);
-    await nav.getByRole("link", { name: "Avatar system" }).click();
-    await expect(page).toHaveURL(/\/avatar-system$/);
+    await expect(footer.getByRole("link", { name: "Sources" })).toBeVisible();
+  });
+});
+
+test.describe("directories", () => {
+  test("bots: search narrows the list and a Bot page shows its details", async ({ page }) => {
+    await page.goto("/bots");
+    await page.getByLabel("Search Bots, apps or creators").fill("account research");
+    const card = page.getByRole("link", { name: "Account Research Desk" });
+    await expect(card).toBeVisible();
+    await card.click();
+    await expect(page).toHaveURL(/\/bots\/account-book$/);
+    await expect(page.locator("h1")).toHaveText("Account Research Desk");
+    await expect(page.getByRole("link", { name: /Add to Grok Bot/ })).toHaveAttribute("href", /^https:\/\//);
+    await expect(page.getByText("This guide’s suggestion")).toBeVisible();
+  });
+
+  test("plugins: connectors filter and a connector page lists Bots", async ({ page }) => {
+    await page.goto("/plugins");
+    await page.getByRole("button", { name: "Connectors", exact: true }).click();
+    await expect(page.getByText(/^\d+ results?$/)).toHaveText(/^2\d results$/);
+    await page.goto("/plugins/github");
+    await expect(page.locator("h1")).toHaveText("GitHub for Grok Bot");
+    await expect(page.getByRole("heading", { name: /Marketplace Bots that use GitHub/ })).toBeVisible();
+  });
+
+  test("changelog filters by platform", async ({ page, isMobile }) => {
+    await page.goto("/changelog");
+    const visible = page.locator("article[data-filter-item]:visible");
+    const all = await visible.count();
+    if (isMobile) await page.getByRole("combobox", { name: "Platform" }).selectOption("desktop");
+    else await page.getByRole("button", { name: /^Desktop/ }).click();
+    await expect.poll(() => visible.count()).toBeLessThan(all);
+    await expect(visible.first()).toContainText("Desktop");
+  });
+
+  test("search finds a Bot from the JSON index", async ({ page }) => {
+    await page.goto("/search?q=morning%20newspaper");
+    await expect(page.locator(`a[href="/bots/the-morning-newspaper"]`)).toBeVisible();
+  });
+
+  test("recipes copy a prompt", async ({ page, context, isMobile }) => {
+    test.skip(isMobile, "clipboard permissions are desktop only");
+    await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+    await page.goto("/routines");
+    await page.locator("#daily-engineering-briefing").getByRole("button", { name: /Copy/ }).click();
+    const text = await page.evaluate(() => navigator.clipboard.readText());
+    expect(text).toContain("weekday at 8:00 AM");
+  });
+});
+
+test.describe("feeds and data", () => {
+  test("rss, llms.txt and the JSON API respond", async ({ request }) => {
+    const rss = await request.get("/rss.xml");
+    expect(rss.headers()["content-type"]).toContain("xml");
+    expect(await rss.text()).toContain("<rss");
+    const llms = await request.get("/llms.txt");
+    expect(await llms.text()).toContain("# Grok Bot Explained");
+    const index = await (await request.get("/api/v1/index.json")).json();
+    expect(index.endpoints.length).toBeGreaterThan(4);
+    const bots = await (await request.get("/api/v1/bots.json")).json();
+    expect(bots.items.length).toBe(bots.count);
   });
 });
 
@@ -160,7 +243,7 @@ test.describe("jobs", () => {
     await expect(dialog).toBeVisible();
     await expect(dialog.getByRole("heading", { name: "Expenses" })).toBeVisible();
     await expect(dialog).toContainText("Every Friday, pull the week's expenses together");
-    await expect(dialog.getByRole("link", { name: /Open in Grok Bot/ })).toHaveAttribute("href", /x\.ai\/bot/);
+    await expect(dialog.getByRole("link", { name: /See it in the Marketplace/ })).toHaveAttribute("href", /grok\.com\/marketplace/);
     await page.keyboard.press("Escape");
     await expect(dialog).toBeHidden();
     if (isMobile) await page.getByLabel("Category", { exact: true }).selectOption("Hiring");

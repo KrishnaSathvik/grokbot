@@ -94,17 +94,17 @@ export function JobDialog({ job, onClose }: { job: Job | null; onClose: () => vo
                   Copy prompt
                 </CopyPrompt>
                 <a href={prompt.href} target="_blank" rel="noopener" className="pill">
-                  Open in Grok Bot ↗
+                  See it in the Marketplace ↗
                 </a>
               </>
             ) : (
               <a href="https://grok.com/guides/bot/templates" target="_blank" rel="noopener" className="pill pill-solid">
-                See xAI&rsquo;s version ↗
+                See official templates ↗
               </a>
             )}
           </div>
           <p className="mt-5 text-[13px] text-muted">
-            &ldquo;Best as&rdquo; and &ldquo;Review needed&rdquo; are this guide&rsquo;s suggestions, read off the job description, not xAI labels.
+            &ldquo;Best as&rdquo; and &ldquo;Review needed&rdquo; are this guide&rsquo;s suggestions, read off the job description, not official labels.
           </p>
         </div>
       ) : null}

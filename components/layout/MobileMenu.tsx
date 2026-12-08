@@ -3,11 +3,9 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useId, useState } from "react";
-import type { GuidePage, SecondaryPage } from "@/data/navigation";
+import type { NavGroup } from "@/data/navigation";
 
-type NavItem = Pick<GuidePage, "href" | "label"> | SecondaryPage;
-
-export function MobileMenu({ pages, extra }: { pages: GuidePage[]; extra: NavItem[] }) {
+export function MobileMenu({ groups }: { groups: NavGroup[] }) {
   const id = useId();
   const pathname = usePathname();
   // Open only while the path that opened the menu is still current — navigating closes it.
@@ -65,8 +63,6 @@ export function MobileMenu({ pages, extra }: { pages: GuidePage[]; extra: NavIte
   const isCurrent = (href: string) =>
     href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(`${href}/`);
 
-  const all = [...pages, ...extra];
-
   return (
     <div className="lg:hidden">
       <button
@@ -91,18 +87,35 @@ export function MobileMenu({ pages, extra }: { pages: GuidePage[]; extra: NavIte
             aria-label="Guide pages"
             className="h-full overflow-y-auto overscroll-contain px-6 pb-10 pt-3 [-webkit-overflow-scrolling:touch]"
           >
-            {all.map((p, i) => (
-              <Link
-                key={p.href}
-                href={p.href}
-                aria-current={isCurrent(p.href) ? "page" : undefined}
-                onClick={() => setOpen(false)}
-                className={`block border-b border-rule py-4 font-display text-[22px] font-semibold no-underline ${
-                  i === 0 ? "border-t" : ""
-                }`}
-              >
-                {p.label}
-              </Link>
+            <Link
+              href="/search"
+              onClick={() => setOpen(false)}
+              className="mb-2 flex min-h-12 items-center gap-2 border border-rule bg-wash px-4 font-display text-[16px] text-muted no-underline"
+            >
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" className="h-5 w-5">
+                <circle cx="10.5" cy="10.5" r="6.5" />
+                <path d="m16 16 4.5 4.5" />
+              </svg>
+              Search the guide
+            </Link>
+            {groups.map((g) => (
+              <div key={g.id} className="mt-6">
+                <p className="eyebrow text-muted">{g.label}</p>
+                <ul className="mt-1 list-none p-0">
+                  {g.pages.map((p, i) => (
+                    <li key={p.href}>
+                      <Link
+                        href={p.href}
+                        aria-current={isCurrent(p.href) ? "page" : undefined}
+                        onClick={() => setOpen(false)}
+                        className={`block border-b border-rule py-3 font-display text-[19px] font-semibold no-underline ${i === 0 ? "border-t" : ""}`}
+                      >
+                        {p.label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             ))}
           </nav>
         </div>
