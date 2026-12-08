@@ -28,7 +28,6 @@ const ROUTES = [
   { href: "/troubleshooting", h1: /troubleshooting/i, title: /Troubleshooting/ },
   { href: "/developers", h1: /Building for Grok Bot/, title: /Developers/ },
   { href: "/compare", h1: /Grok Bot vs/, title: /Grok Bot vs/ },
-  { href: "/submit", h1: /Send a project/, title: /Submit/ },
 ];
 
 const CONTENT_ROUTES = [

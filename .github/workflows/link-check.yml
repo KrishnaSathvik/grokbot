@@ -1,13 +1,13 @@
 name: Link check
 
+# Manual only: Actions → Link check → Run workflow. The same check runs
+# locally with `npm run check:links`.
+
 on:
-  schedule:
-    - cron: "41 7 * * 1"
   workflow_dispatch:
 
 permissions:
   contents: read
-  issues: write
 
 jobs:
   links:
@@ -18,12 +18,4 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Check outbound links
-        id: check
-        continue-on-error: true
-        run: node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check-links.ts > link-report.md
-      - name: Open an issue when links are broken
-        if: steps.check.outcome == 'failure'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh issue create --title "Broken links $(date +%F)" --body-file link-report.md --label links
+      - run: npm run check:links

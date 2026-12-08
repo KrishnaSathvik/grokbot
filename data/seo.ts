@@ -29,7 +29,7 @@ export const PAGE_SEO = {
     "title": "Grok Bot Avatar System — Shapes, Colours, Expressions & Animations",
     "description": "Explore the Grok Bot avatar system: shapes, colours, expressions, state previews, and a live studio showing how the character is customized.",
     "ogTitle": "Grok Bot Avatar System",
-    "ogDescription": "Explore Grok Bot’s avatar system: 8 shapes, 12 colours, 16 expressions, and 15 state previews.",
+    "ogDescription": "Explore Grok Bot’s avatar system: 20 shapes, 12 colours, 16 expressions, and 15 animation states.",
     "headline": "Avatar system",
     "support": "Shapes, colours, expressions and state previews."
   },
@@ -152,14 +152,6 @@ export const PAGE_SEO = {
     "ogDescription": "Hand-picked Bots, recipes and connectors for common goals.",
     "headline": "Collections",
     "support": "Hand-picked starting sets for common goals."
-  },
-  "/submit": {
-    "title": "Submit a Grok Bot Project, Correction or Source",
-    "description": "Send a Grok Bot project, template or article for In the wild, or report something on this guide that is wrong or out of date.",
-    "ogTitle": "Submit to Grok Bot Explained",
-    "ogDescription": "Send a project or report a correction.",
-    "headline": "Submit",
-    "support": "Send a project or report a correction."
   },
   "/search": {
     "title": "Search Grok Bot Explained",

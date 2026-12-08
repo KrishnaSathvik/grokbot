@@ -45,7 +45,7 @@ export default function Page() {
             Grok Bot Marketplace
           </a>
           , with the apps it connects to, the routines it can run and what to check before you add it. Listings are
-          imported from the Marketplace and checked daily; last changed {formatDate(BOTS_DATASET.updatedAt)}.
+          imported from the Marketplace; last checked {formatDate(BOTS_DATASET.checkedAt)}.
         </p>
         <p className="mt-4 font-display text-[14px] text-muted">
           Avatars are drawn from each listing&rsquo;s official shape and colour names, not copied images. The oversight

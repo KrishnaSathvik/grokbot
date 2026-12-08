@@ -27,8 +27,8 @@ export default function Page() {
           {RELEASES.length} release notes for the desktop, iPhone and Android apps, imported from the{" "}
           <a href={RELEASES_DATASET.source.url} target="_blank" rel="noopener">
             official changelog
-          </a>{" "}
-          and checked daily. Newest first. For the bigger picture, see <Link href="/whats-new">what&rsquo;s new</Link>.
+          </a>
+          ; last checked {formatDate(RELEASES_DATASET.checkedAt)}. Newest first. For the bigger picture, see <Link href="/whats-new">what&rsquo;s new</Link>.
         </p>
         <ul className="mt-5 flex list-none flex-wrap gap-x-6 gap-y-1 p-0 font-display text-[14.5px]">
           {PLATFORMS.map((p) => {

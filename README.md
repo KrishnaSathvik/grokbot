@@ -1,6 +1,6 @@
 # Grok Bot Explained
 
-A static-first [Next.js](https://nextjs.org) guide to **Grok Bot**, SpaceXSI’s always-on helpers. It explains what Grok Bot is, how it works, what it costs and what to trust it with. It also keeps a searchable directory of every Bot, plugin, connector and release on the official marketplaces, re-imported from official pages every day.
+A static-first [Next.js](https://nextjs.org) guide to **Grok Bot**, SpaceXSI’s always-on helpers. It explains what Grok Bot is, how it works, what it costs and what to trust it with. It also keeps a searchable directory of every Bot, plugin, connector and release on the official marketplaces, imported from official pages with the manual scripts below.
 
 Stack: Next.js 16, React 19, Tailwind CSS 4, TypeScript, Vitest and Playwright. Node 22.18 or later is needed, because the content scripts are plain `.ts` files run by Node.
 
@@ -67,28 +67,57 @@ Navigation is grouped in `data/navigation.ts` (`NAV_GROUPS`). The header dropdow
 | --- | --- |
 | Learn | `/`, `/how-it-works`, `/getting-started`, `/features`, `/pricing`, `/trust-and-cost`, `/compare`, `/glossary` |
 | Explore | `/bots`, `/bots/[slug]`, `/plugins`, `/plugins/[slug]` (connectors), `/jobs`, `/skills`, `/routines`, `/collections`, `/avatar-system` |
-| Resources | `/team-bots`, `/pages`, `/templates`, `/security`, `/troubleshooting`, `/developers`, `/sources`, `/submit` |
+| Resources | `/team-bots`, `/pages`, `/templates`, `/security`, `/troubleshooting`, `/developers`, `/sources` |
 | Stay updated | `/whats-new`, `/changelog`, `/blog`, `/blog/[slug]`, `/in-the-wild`, `/in-the-wild/[slug]` |
 
 Also served: `/search` (client-side search over `/search-index.json`), `/rss.xml`, `/llms.txt`, `/llms-full.txt`, and a read-only JSON API at `/api/v1/{index,bots,plugins,releases,news,recipes,jobs}.json`. All of them are generated at build time.
 
 SEO fields live in `data/seo.ts`; reference pages carry their own. Every page has an Open Graph image in `public/og/`.
 
-## Automation
+## Refreshing the data
+
+Nothing updates on a schedule. Imported data changes only when someone runs the scripts below and commits the result.
+
+```bash
+npm run sync              # re-import all five datasets, then validate them
+```
+
+Or refresh one dataset at a time:
+
+```bash
+npm run sync:bots         # data/generated/bots.json — Bot Marketplace
+npm run sync:plugins      # data/generated/plugins.json — plugins and connectors
+npm run sync:releases     # data/generated/releases.json — desktop, iPhone and Android changelog
+npm run sync:news         # data/generated/news.json — official announcements
+npm run sync:community    # data/generated/community.json — grokbot.dev index metadata
+```
+
+Then review and ship:
+
+1. `git diff data/generated/` and read what changed. A sync that fails validation, or returns far fewer records than before, leaves the file untouched and says why.
+2. `npm run validate:content`
+3. `npm run lint && npm run typecheck && npm test`
+4. `npm run build`, then `npm run test:e2e` if pages changed shape.
+5. Update any hand-written text that quotes the changed facts (counts, latest versions, prices).
+6. Commit and deploy.
+
+Occasional checks, also manual:
+
+- `npm run check:links` fetches every outbound link once and checks that each `#anchor` exists on its page. It exits non-zero on broken links or missing anchors. Some sites refuse automated requests; those are listed separately and are not failures.
+- `npm run build && npm run og [names…]` re-renders Open Graph cards from `scripts/render-og.ts` into `public/og/`. Card text lives in that file; keep it to facts the page itself states.
+
+## CI
 
 `.github/workflows/`:
 
-- **`ci.yml`** runs lint, typecheck, content validation, unit tests, the build and the Playwright e2e tests on every pull request and on pushes to `main`.
-- **`content-sync.yml`** runs the sync daily (and on demand). It validates and builds, then opens or updates a pull request from `automation/content-sync`. Nothing is published until someone merges it. The repository must allow GitHub Actions to create pull requests (Settings → Actions → General).
-- **`link-check.yml`** checks outbound links weekly and opens an issue when it finds broken ones.
-
-Issue templates for project submissions and corrections live in `.github/ISSUE_TEMPLATE/`, and `/submit` links to them.
+- **`ci.yml`** runs lint, typecheck, content validation, unit tests and the production build on pull requests and on pushes to `main`. It only reads the repository.
+- **`link-check.yml`** runs `npm run check:links` when started by hand from the Actions tab. It has no schedule and writes nothing.
 
 ## Deploy
 
 1. Copy `.env.example` to `.env.local`, or set the variables in your host.
-2. Set `SITE_URL` to your real HTTPS origin, with no path (for example `https://example.com`).
-3. Set `SITE_INDEXING=true` only on the production deployment.
+2. On the production deployment set `SITE_URL=https://www.grokbotexplained.app` (no trailing slash or path) and `SITE_INDEXING=true`.
+3. Leave `SITE_INDEXING` unset on previews and staging. Vercel preview deployments stay noindex either way.
 4. Deploy from this folder. Vercel works out of the box.
 
 Canonical URLs, Open Graph, the sitemap and robots all read from `lib/site.ts`. Without `SITE_URL`, canonical tags are left out, and social URLs fall back to localhost for local work. Details are in [`docs/seo.md`](docs/seo.md).

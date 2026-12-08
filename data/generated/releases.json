@@ -4,9 +4,9 @@
     "label": "Grok Bot release notes",
     "url": "https://grok.com/product/bot/changelog"
   },
-  "updatedAt": "2026-12-08T01:58:45.911Z",
-  "checkedAt": "2026-12-08T01:58:45.911Z",
-  "hash": "7250111971fc0f3acba8f0af68584654f7e30d197a8e70b188ad3763d86daeec",
+  "updatedAt": "2026-12-08T02:32:37.528Z",
+  "checkedAt": "2026-12-08T02:32:37.528Z",
+  "hash": "54f3b8956483b6f72ffdc66586660e0d911e8e8decc5d5956edb51a8a607f27e",
   "count": 88,
   "items": [
     {
@@ -15,7 +15,7 @@
       "version": "1.30.0",
       "title": "Flight search and a full-screen message editor",
       "date": "2026-12-04",
-      "url": "https://grok.com/product/bot/changelog#android-v1.30.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -77,7 +77,7 @@
       "version": "1.30.0",
       "title": "Apple Health and flight search",
       "date": "2026-12-04",
-      "url": "https://grok.com/product/bot/changelog#ios-v1.30.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -287,7 +287,7 @@
       "version": "1.29.0",
       "title": "Widgets, Skills, and Special Bot deals",
       "date": "2026-12-01",
-      "url": "https://grok.com/product/bot/changelog#ios-v1.29.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -358,7 +358,7 @@
       "version": "1.29.0",
       "title": "Skills, Special Bot deals, and card menus",
       "date": "2026-11-30",
-      "url": "https://grok.com/product/bot/changelog#android-v1.29.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -420,7 +420,7 @@
       "version": "1.28.0",
       "title": "Voice calls, Try-on, and Vault purchases",
       "date": "2026-11-30",
-      "url": "https://grok.com/product/bot/changelog#android-v1.28.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -557,7 +557,7 @@
       "version": "1.28.0",
       "title": "Voice calls, Try on, and Vault purchases",
       "date": "2026-11-29",
-      "url": "https://grok.com/product/bot/changelog#ios-v1.28.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -752,7 +752,7 @@
       "version": "1.27.0",
       "title": "Library search, photo markup, and bulk approvals",
       "date": "2026-11-23",
-      "url": "https://grok.com/product/bot/changelog#android-v1.27.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -816,7 +816,7 @@
       "version": "1.27.0",
       "title": "Library search, photo markup, and bulk approvals",
       "date": "2026-11-23",
-      "url": "https://grok.com/product/bot/changelog#ios-v1.27.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -939,7 +939,7 @@
       "version": "1.26.0",
       "title": "Rental car search and clearer usage limits",
       "date": "2026-11-16",
-      "url": "https://grok.com/product/bot/changelog#android-v1.26.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -1121,7 +1121,7 @@
       "version": "1.26.0",
       "title": "Rental car search and clearer usage limits",
       "date": "2026-11-16",
-      "url": "https://grok.com/product/bot/changelog#ios-v1.26.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -1172,7 +1172,7 @@
       "version": "1.25.0",
       "title": "Hotel search and rooms to compare",
       "date": "2026-11-14",
-      "url": "https://grok.com/product/bot/changelog#android-v1.25.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -1226,7 +1226,7 @@
       "version": "1.25.0",
       "title": "Hotel search and rooms to compare",
       "date": "2026-11-14",
-      "url": "https://grok.com/product/bot/changelog#ios-v1.25.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -1482,7 +1482,7 @@
       "version": "1.24.0",
       "title": "Place search, share sheet, and 26 new languages",
       "date": "2026-11-10",
-      "url": "https://grok.com/product/bot/changelog#android-v1.24.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -1549,7 +1549,7 @@
       "version": "1.24.1",
       "title": "Place search, share sheet, and 26 new languages",
       "date": "2026-11-10",
-      "url": "https://grok.com/product/bot/changelog#ios-v1.24.1",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -1780,7 +1780,7 @@
       "version": "0.78.4",
       "title": "Refund requests and smoother checkout",
       "date": "2026-11-03",
-      "url": "https://grok.com/product/bot/changelog#v0.78.4",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -1831,7 +1831,7 @@
       "version": "1.19.1",
       "title": "Team access card and filled-in call answers",
       "date": "2026-11-03",
-      "url": "https://grok.com/product/bot/changelog#ios-v1.19.1",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -1863,7 +1863,7 @@
       "version": "1.19.0",
       "title": "Team Bots, calls by your Bot, and weather cards",
       "date": "2026-11-02",
-      "url": "https://grok.com/product/bot/changelog#android-v1.19.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -1930,7 +1930,7 @@
       "version": "1.19.0",
       "title": "Team Bots, calls by your Bot, and weather cards",
       "date": "2026-11-02",
-      "url": "https://grok.com/product/bot/changelog#ios-v1.19.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -1999,7 +1999,7 @@
       "version": "1.18.0",
       "title": "Shopping cards, order cards, and Import memory",
       "date": "2026-10-27",
-      "url": "https://grok.com/product/bot/changelog#android-v1.18.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -2066,7 +2066,7 @@
       "version": "0.78.1",
       "title": "Shopping cards and subscription templates",
       "date": "2026-10-27",
-      "url": "https://grok.com/product/bot/changelog#v0.78.1",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -2191,7 +2191,7 @@
       "version": "1.18.0",
       "title": "Shopping cards, order cards, and Import memory",
       "date": "2026-10-27",
-      "url": "https://grok.com/product/bot/changelog#ios-v1.18.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -2261,7 +2261,7 @@
       "version": "0.77.0",
       "title": "Permissions, Vault payments, and question cards",
       "date": "2026-10-26",
-      "url": "https://grok.com/product/bot/changelog#v0.77.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -2419,7 +2419,7 @@
       "version": "0.75.8",
       "title": "Auto-review rule cards and smarter connectors",
       "date": "2026-10-24",
-      "url": "https://grok.com/product/bot/changelog#v0.75.8",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -2463,7 +2463,7 @@
       "version": "0.75.5",
       "title": "Vault, email forwarding, and fewer approval cards",
       "date": "2026-10-23",
-      "url": "https://grok.com/product/bot/changelog#v0.75.5",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -2513,7 +2513,7 @@
       "version": "0.75.2",
       "title": "Pages, new chat cards, and video creation",
       "date": "2026-10-22",
-      "url": "https://grok.com/product/bot/changelog#v0.75.2",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -2615,7 +2615,7 @@
       "version": "0.71.2",
       "title": "Smarter notifications and larger file attachments",
       "date": "2026-10-14",
-      "url": "https://grok.com/product/bot/changelog#v0.71.2",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -2742,7 +2742,7 @@
       "version": "0.70.2",
       "title": "Bot email addresses, X search, and in-chat apps",
       "date": "2026-10-11",
-      "url": "https://grok.com/product/bot/changelog#v0.70.2",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -2834,7 +2834,7 @@
       "version": "0.68.1",
       "title": "Slide decks and Bot-colored chats",
       "date": "2026-10-07",
-      "url": "https://grok.com/product/bot/changelog#v0.68.1",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -2875,7 +2875,7 @@
       "version": "0.68.0",
       "title": "New languages and computer removal",
       "date": "2026-10-05",
-      "url": "https://grok.com/product/bot/changelog#v0.68.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -2915,7 +2915,7 @@
       "version": "0.67.0",
       "title": "Connect Apps and new working status",
       "date": "2026-10-02",
-      "url": "https://grok.com/product/bot/changelog#v0.67.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "Improved",
@@ -2950,7 +2950,7 @@
       "version": "0.66.0",
       "title": "Proactivity, primary Bot and more reliable updates",
       "date": "2026-10-02",
-      "url": "https://grok.com/product/bot/changelog#v0.66.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -2980,7 +2980,7 @@
       "version": "0.65.0",
       "title": "Team Bot voice chat and automatic updates",
       "date": "2026-09-30",
-      "url": "https://grok.com/product/bot/changelog#v0.65.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -3010,7 +3010,7 @@
       "version": "0.64.0",
       "title": "Team Bot managers and refreshed avatars",
       "date": "2026-09-30",
-      "url": "https://grok.com/product/bot/changelog#v0.64.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -3035,7 +3035,7 @@
       "version": "0.63.0",
       "title": "Slack approvals and faster browsing",
       "date": "2026-09-29",
-      "url": "https://grok.com/product/bot/changelog#v0.63.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -3074,7 +3074,7 @@
       "version": "0.62.0",
       "title": "Quotes, lists, and spell check",
       "date": "2026-09-28",
-      "url": "https://grok.com/product/bot/changelog#v0.62.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -3114,7 +3114,7 @@
       "version": "0.61.0",
       "title": "Team Bots",
       "date": "2026-09-26",
-      "url": "https://grok.com/product/bot/changelog#v0.61.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -3145,7 +3145,7 @@
       "version": "0.60.0",
       "title": "Outlook drafts and more reliable replies",
       "date": "2026-09-26",
-      "url": "https://grok.com/product/bot/changelog#v0.60.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -3180,7 +3180,7 @@
       "version": "0.59.0",
       "title": "Team Secrets and a centered layout",
       "date": "2026-09-25",
-      "url": "https://grok.com/product/bot/changelog#v0.59.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -3216,7 +3216,7 @@
       "version": "0.58.0",
       "title": "New languages, sidebar, and accessibility",
       "date": "2026-09-22",
-      "url": "https://grok.com/product/bot/changelog#v0.58.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -3255,7 +3255,7 @@
       "version": "0.57.0",
       "title": "Projects and richer link previews",
       "date": "2026-09-18",
-      "url": "https://grok.com/product/bot/changelog#v0.57.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -3291,7 +3291,7 @@
       "version": "0.56.0",
       "title": "GitHub, spreadsheets, and clearer approvals",
       "date": "2026-09-17",
-      "url": "https://grok.com/product/bot/changelog#v0.56.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "Improved",
@@ -3320,7 +3320,7 @@
       "version": "0.55.0",
       "title": "Setup Checklist and form filling",
       "date": "2026-09-16",
-      "url": "https://grok.com/product/bot/changelog#v0.55.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "Improved",
@@ -3345,7 +3345,7 @@
       "version": "0.54.0",
       "title": "Search, HEIC photos, and 1Password",
       "date": "2026-09-16",
-      "url": "https://grok.com/product/bot/changelog#v0.54.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -3377,7 +3377,7 @@
       "version": "0.53.0",
       "title": "1Password, file uploads, and time zones",
       "date": "2026-09-15",
-      "url": "https://grok.com/product/bot/changelog#v0.53.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -3411,7 +3411,7 @@
       "version": "0.52.0",
       "title": "GitHub connection and routine pausing",
       "date": "2026-09-15",
-      "url": "https://grok.com/product/bot/changelog#v0.52.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -3445,7 +3445,7 @@
       "version": "0.51.0",
       "title": "First Bot setup, routines, and scrolling",
       "date": "2026-09-14",
-      "url": "https://grok.com/product/bot/changelog#v0.51.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -3477,7 +3477,7 @@
       "version": "0.50.0",
       "title": "Route web traffic through your computer",
       "date": "2026-09-11",
-      "url": "https://grok.com/product/bot/changelog#v0.50.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -3499,7 +3499,7 @@
       "version": "0.49.0",
       "title": "Repository access, search, and file links",
       "date": "2026-09-11",
-      "url": "https://grok.com/product/bot/changelog#v0.49.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -3533,7 +3533,7 @@
       "version": "0.48.0",
       "title": "Multiple accounts and a new Marketplace",
       "date": "2026-09-09",
-      "url": "https://grok.com/product/bot/changelog#v0.48.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -3565,7 +3565,7 @@
       "version": "0.46.0",
       "title": "Usage & Billing and chat renaming",
       "date": "2026-09-09",
-      "url": "https://grok.com/product/bot/changelog#v0.46.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -3597,7 +3597,7 @@
       "version": "0.45.0",
       "title": "Email and Slack drafts, and admin Auto-review",
       "date": "2026-09-08",
-      "url": "https://grok.com/product/bot/changelog#v0.45.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -3629,7 +3629,7 @@
       "version": "0.44.0",
       "title": "Chat forms, timestamps, and AutoFill",
       "date": "2026-09-06",
-      "url": "https://grok.com/product/bot/changelog#v0.44.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -3663,7 +3663,7 @@
       "version": "0.41.0",
       "title": "Bots in the Marketplace and plugin setup",
       "date": "2026-09-04",
-      "url": "https://grok.com/product/bot/changelog#v0.41.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -3695,7 +3695,7 @@
       "version": "0.40.0",
       "title": "Enterprise access, languages, and Support menu",
       "date": "2026-09-03",
-      "url": "https://grok.com/product/bot/changelog#v0.40.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -3721,7 +3721,7 @@
       "version": "0.39.0",
       "title": "Vietnamese, Indonesian, and greetings",
       "date": "2026-09-03",
-      "url": "https://grok.com/product/bot/changelog#v0.39.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -3755,7 +3755,7 @@
       "version": "0.38.0",
       "title": "Group Access and sidebar names",
       "date": "2026-09-03",
-      "url": "https://grok.com/product/bot/changelog#v0.38.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "Improved",
@@ -3777,7 +3777,7 @@
       "version": "0.37.0",
       "title": "Setup choices, sharing menu, and follow-ups",
       "date": "2026-09-03",
-      "url": "https://grok.com/product/bot/changelog#v0.37.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -3812,7 +3812,7 @@
       "version": "0.36.0",
       "title": "Copy links, routine chats, and Always allow",
       "date": "2026-09-02",
-      "url": "https://grok.com/product/bot/changelog#v0.36.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -3841,7 +3841,7 @@
       "version": "0.35.0",
       "title": "Longer tasks, purchases, and shared Bots",
       "date": "2026-09-02",
-      "url": "https://grok.com/product/bot/changelog#v0.35.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "Improved",
@@ -3866,7 +3866,7 @@
       "version": "0.34.0",
       "title": "Pull request previews and Bots in sections",
       "date": "2026-09-01",
-      "url": "https://grok.com/product/bot/changelog#v0.34.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -3897,7 +3897,7 @@
       "version": "0.33.0",
       "title": "Group Access, team trials, and Link cards",
       "date": "2026-09-01",
-      "url": "https://grok.com/product/bot/changelog#v0.33.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -3925,7 +3925,7 @@
       "version": "0.32.0",
       "title": "International typing and team setup",
       "date": "2026-09-01",
-      "url": "https://grok.com/product/bot/changelog#v0.32.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "Improved",
@@ -3947,7 +3947,7 @@
       "version": "0.31.0",
       "title": "Onboarding, team invites, and HTML previews",
       "date": "2026-09-01",
-      "url": "https://grok.com/product/bot/changelog#v0.31.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -3984,7 +3984,7 @@
       "version": "0.30.0",
       "title": "Template sharing, Link purchases, and languages",
       "date": "2026-08-28",
-      "url": "https://grok.com/product/bot/changelog#v0.30.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -4021,7 +4021,7 @@
       "version": "0.29.0",
       "title": "Computers in Settings and phone replies",
       "date": "2026-08-27",
-      "url": "https://grok.com/product/bot/changelog#v0.29.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -4050,7 +4050,7 @@
       "version": "0.28.0",
       "title": "Russian, Turkish, Italian, and Swedish",
       "date": "2026-08-26",
-      "url": "https://grok.com/product/bot/changelog#v0.28.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -4078,7 +4078,7 @@
       "version": "0.27.0",
       "title": "Pro and SuperGrok access, and webhook data",
       "date": "2026-08-25",
-      "url": "https://grok.com/product/bot/changelog#v0.27.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -4107,7 +4107,7 @@
       "version": "0.26.0",
       "title": "App menu, right-to-left typing, and updates",
       "date": "2026-08-25",
-      "url": "https://grok.com/product/bot/changelog#v0.26.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -4139,7 +4139,7 @@
       "version": "0.25.0",
       "title": "Multi-select questions and on-demand limits",
       "date": "2026-08-25",
-      "url": "https://grok.com/product/bot/changelog#v0.25.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -4176,7 +4176,7 @@
       "version": "0.24.0",
       "title": "Setting links, team sign-in, and voice input",
       "date": "2026-08-21",
-      "url": "https://grok.com/product/bot/changelog#v0.24.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -4210,7 +4210,7 @@
       "version": "0.22.0",
       "title": "Team setup and translation fixes",
       "date": "2026-08-20",
-      "url": "https://grok.com/product/bot/changelog#v0.22.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "Fixed",
@@ -4227,7 +4227,7 @@
       "version": "0.21.0",
       "title": "App languages, emoji, and webhook routines",
       "date": "2026-08-19",
-      "url": "https://grok.com/product/bot/changelog#v0.21.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -4264,7 +4264,7 @@
       "version": "0.20.0",
       "title": "Dictation, formatting, and clearer errors",
       "date": "2026-08-14",
-      "url": "https://grok.com/product/bot/changelog#v0.20.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -4295,7 +4295,7 @@
       "version": "0.19.0",
       "title": "Manage Plan, scrolling, and Bot naming",
       "date": "2026-08-14",
-      "url": "https://grok.com/product/bot/changelog#v0.19.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -4331,7 +4331,7 @@
       "version": "0.18.0",
       "title": "Cancel Trial in Usage & Billing",
       "date": "2026-08-12",
-      "url": "https://grok.com/product/bot/changelog#v0.18.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -4347,7 +4347,7 @@
       "version": "0.17.0",
       "title": "More routine triggers and pull request links",
       "date": "2026-08-12",
-      "url": "https://grok.com/product/bot/changelog#v0.17.0",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",

@@ -91,7 +91,7 @@ export const AROUND_THE_WEB: AroundTheWebItem[] = [
     description:
       "Independent roundup ranking self-hosted stacks that aim at persistent bots + computers (Rakazo, OpenBot, OpenMausBot, and others)—useful context, not Marketplace listings.",
     href: "https://www.opensourcealternatives.to/alternative-to/grok-bot",
-    lastChecked: "2026-09-25",
+    lastChecked: "2026-12-08",
   },
   {
     source: "GitHub",

@@ -1,30 +1,40 @@
 # SEO configuration
 
-- `data/seo.ts`: exact page titles, descriptions, social copy and image headlines. `ogPath()` points at static cards in `public/og/`.
-- `lib/site.ts`: site identity, canonical origin, guide `pageMetadata`, and article `articleMetadata` helpers.
-- `public/og/*.png`: static 1200 × 630 Open Graph cards (guide pages plus `blog.png` and `in-the-wild.png` hubs).
-- `app/sitemap.ts` and `app/robots.ts`: crawl discovery for guide pages, `/blog`, `/in-the-wild`, posts and project entries.
-- `docs/og-image-prompts.md`: reusable prompts if the cards need regenerating.
+- `data/seo.ts`: page titles, descriptions and social copy. Reference pages derive theirs from `data/reference/`. `ogPath()` maps each route to its card in `public/og/`.
+- `lib/site.ts`: site identity, canonical origin, indexing switch, and the `pageMetadata` / `articleMetadata` helpers.
+- `public/og/*.png`: one 1200 × 630 card per page (27 in all), rendered by `scripts/render-og.ts` in a single shared design. Blog posts share `blog.png`; Bot, plugin and project detail pages share their hub's card.
+- `app/sitemap.ts`, `app/robots.ts`, `app/rss.xml`, `app/llms.txt`, `app/llms-full.txt`: all generated at build time from the same data.
 
 ## Content layers
 
-- **Guide pillars** (seven numbered pages) stay the canonical explanations.
-- **`/blog`** targets narrower search intent; the index leads with a featured post and section jump list. Posts link back into Jobs, How it works, Getting started, Trust & cost, and In the wild. Each post ships `BlogPosting` + `BreadcrumbList` JSON-LD and uses the shared `/og/blog.png` card.
-- **`/in-the-wild`** groups curated entries by how we found them (xAI guides, Marketplace, open source) with takeaway-led detail pages. Community entries note that claims are not independently audited. Hub social cards use `/og/in-the-wild.png`.
-- **Around the web** on the blog index is summary + attribution + outbound link only—never a republication.
+- **Guide pages** stay the canonical explanations. **Reference pages** (features, pricing, security and the rest) carry official source links.
+- **`/blog`** targets narrower questions. Each post ships `BlogPosting` and `BreadcrumbList` JSON-LD and links back into the guide.
+- **`/in-the-wild`** groups curated entries by where they came from (official guides, Marketplace, open source, community). Community entries say their claims are the poster's own.
+- **Around the web** on the blog index is summary, attribution and an outbound link only, never a republication.
+- **`/search`** is `noindex` and left out of the sitemap.
 
 ## Production setup
 
-Set `SITE_URL` to the final HTTPS origin (no path), and `SITE_INDEXING=true` only for production, then rebuild. Copy `.env.example` for local configuration. No real domain was supplied, so none is invented. Without a URL, canonical tags are omitted and social URLs use localhost for development only.
+On the production deployment only:
 
-Indexing requires a configured origin, a production build and explicit opt-in. Vercel preview/development deployments remain noindex even if they inherit the production settings. For other hosts, leave `SITE_INDEXING=false` on previews and staging. The sitemap is empty while indexing is disabled. Robots allows crawling so crawlers can read the noindex meta tags; robots exclusion alone does not prevent indexing.
+```
+SITE_URL=https://www.grokbotexplained.app
+SITE_INDEXING=true
+```
 
-All pages export absolute titles to avoid duplicated brand suffixes. Every page has its own OG and Twitter image with alt text. Job filters remain local UI state on `/jobs`.
+then rebuild. Indexing needs all three of a configured origin, a production build and `SITE_INDEXING=true`; Vercel preview deployments stay noindex even if they inherit the variables. Without `SITE_URL`, canonical tags are left out and social URLs fall back to localhost for local work. While indexing is off, every page is `noindex` and the sitemap is empty. Robots always allows crawling, so crawlers can read the noindex tags.
+
+All pages export absolute titles, so there are no doubled brand suffixes. Every page has its own Open Graph and Twitter image with alt text.
 
 ## Artwork
 
-The existing supplied logo is preserved, including its baked-in checkerboard background. A transparent logo export is still needed for a clean final mark. The avatar count is 15 exported state previews, matching the current app; PNG previews are not advertised as live animations.
+The supplied logo is kept as is. The avatar page shows 15 exported animation states as still previews; they are not advertised as live animations.
 
 ## Verification
 
-Run `npm run lint`, `npm run test`, `npm run build`, then `npm run test:e2e`. Inspect the static cards at `/og/overview.png`, `/og/how-it-works.png`, `/og/jobs.png`, `/og/avatar-system.png`, `/og/getting-started.png`, `/og/trust-and-cost.png`, `/og/sources.png`, `/og/blog.png`, `/og/in-the-wild.png`.
+```bash
+SITE_URL=https://www.grokbotexplained.app SITE_INDEXING=true npm run build
+npm start
+```
+
+Then check `/robots.txt`, `/sitemap.xml`, `/rss.xml`, `/llms.txt`, and the canonical, `og:image` and JSON-LD tags of a few pages. Rebuild without the variables before running `npm run test:e2e`.

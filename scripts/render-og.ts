@@ -152,9 +152,29 @@ const OGS: Og[] = [
     { eyebrow: "Code", title: "Grok Build", body: "Formerly Cursor." },
     { eyebrow: "Developers", title: "Grok API", body: "Models in your own apps." },
   ] },
-  { file: "submit", headline: "Send a project or a correction", support: "Submissions and corrections are public GitHub issues.", cards: [
-    { eyebrow: "In the wild", title: "Submit a project", body: "Bots, repos and write-ups." },
-    { eyebrow: "Any page", title: "Report a correction", body: "With an official link." },
+  { file: "jobs", headline: "56 jobs you could hand over", support: "Practical work across nine areas, each marked with how closely to watch it.", cards: [
+    { eyebrow: "Everyday", title: "Inbox helper", body: "Sorts and drafts. You send." },
+    { eyebrow: "Sales", title: "Company research", body: "A briefing before you speak." },
+    { eyebrow: "Marketing", title: "Watching rivals", body: "What competitors launch." },
+    { eyebrow: "Money", title: "Expenses", body: "The weekly summary, receipts filed." },
+  ] },
+  { file: "trust-and-cost", headline: "What to trust Grok Bot with", support: "What it can run alone, what to review, what waits for your yes, and what it costs.", cards: [
+    { eyebrow: "Level 1", title: "Hand over", body: "Low-risk, easy to undo." },
+    { eyebrow: "Level 2", title: "Review", body: "It drafts, you read." },
+    { eyebrow: "Level 3", title: "Approve", body: "Nothing happens until you say yes." },
+    { eyebrow: "Cost", title: "Stay predictable", body: "Plans, pool and spending caps." },
+  ] },
+  { file: "avatar-system", headline: "The avatar system", support: "One simple shape, two eyes. How every helper gets a face.", cards: [
+    { eyebrow: "Body", title: "20 shapes", body: "Circle to egg." },
+    { eyebrow: "Colour", title: "12 colours", body: "Ink to cream." },
+    { eyebrow: "Face", title: "16 expressions", body: "Neutral, attentive, surprised…" },
+    { eyebrow: "Motion", title: "15 animations", body: "States that show status." },
+  ] },
+  { file: "sources", headline: "Sources & methodology", support: "Where every fact in this guide comes from, and how official and community material are kept apart.", cards: [
+    { eyebrow: "Official", title: "SpaceXSI", body: "Product pages, docs and news." },
+    { eyebrow: "Community", title: "Projects & directories", body: "Labelled as not SpaceXSI’s." },
+    { eyebrow: "Outside", title: "Outside review", body: "Checked against official pages." },
+    { eyebrow: "Method", title: "Checked and dated", body: "Prices and limits change." },
   ] },
   { file: "search", headline: "Search the guide", support: "Pages, Bots, plugins, recipes, terms and releases.", cards: [] },
 ];

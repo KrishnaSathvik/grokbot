@@ -133,7 +133,6 @@ export const NAV_GROUPS: NavGroup[] = [
       { href: "/troubleshooting", label: "Troubleshooting" },
       { href: "/developers", label: "Developers" },
       { href: "/sources", label: "Sources" },
-      { href: "/submit", label: "Submit" },
     ],
   },
   {

@@ -28,8 +28,16 @@ function walk(dir: string, out: string[] = []): string[] {
 const urls = new Set<string>();
 for (const dir of DIRS) {
   for (const file of walk(path.join(ROOT, dir))) {
-    for (const m of readFileSync(file, "utf8").matchAll(/https:\/\/[^\s"'`)<>\]]+/g)) {
-      const url = m[0].replace(/[.,;:]+$/, "");
+    const text = readFileSync(file, "utf8");
+    // Imported datasets quote third-party URLs inside descriptions; only their link fields are links.
+    const pattern = file.includes(`${path.sep}generated${path.sep}`)
+      ? /"(?:url|addHref|href|repoUrl)":\s*"(https:\/\/[^"]+)"/g
+      : /(https:\/\/[^\s"'`)<>\]]+)/g;
+    for (const m of text.matchAll(pattern)) {
+      const url = m[1].replace(/[.,;:]+$/, "");
+      const after = text.slice(m.index! + m[0].length, m.index! + m[0].length + 2);
+      // Skip templates ("…/plugin/<id>") and base-URL constants (const DOCS = "https://…";).
+      if (after.startsWith("<") || (after === '";' && /const \w+ = "$/.test(text.slice(Math.max(0, m.index! - 40), m.index!)))) continue;
       try {
         const host = new URL(url).hostname;
         if (!SKIP_HOSTS.has(host) && !url.includes("${")) urls.add(url);
@@ -46,24 +54,44 @@ if (sampleArg > 0) {
   const n = Number(process.argv[sampleArg + 1] ?? 100);
   list = list.sort(() => Math.random() - 0.5).slice(0, n);
 }
-console.log(`Checking ${list.length} of ${urls.size} links…`);
 
-const results = await mapLimit(list, 6, async (url) => {
-  for (const method of ["HEAD", "GET"] as const) {
-    try {
-      const res = await fetch(url, { method, redirect: "follow", signal: AbortSignal.timeout(20_000), headers: { "User-Agent": "GrokBotExplainedLinkCheck/1.0" } });
-      if (res.ok) return { url, status: res.status };
-      if (method === "GET" || ![403, 405, 404].includes(res.status)) return { url, status: res.status };
-    } catch (err) {
-      if (method === "GET") return { url, status: 0, error: (err as Error).message };
-    }
+// Fetch each page once; check every #anchor used with it against the page's ids.
+const pages = new Map<string, Set<string>>();
+for (const url of list) {
+  const u = new URL(url);
+  const frag = decodeURIComponent(u.hash.slice(1));
+  u.hash = "";
+  const key = u.toString();
+  if (!pages.has(key)) pages.set(key, new Set());
+  if (frag) pages.get(key)!.add(frag);
+}
+console.log(`Checking ${pages.size} pages for ${list.length} of ${urls.size} links…`);
+
+/** True when the HTML (or a React Server Components payload in it) declares this id. */
+function hasAnchor(html: string, id: string): boolean {
+  const esc = id.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  return new RegExp(`id=\\\\?["']${esc}\\\\?["']|\\\\?"id\\\\?":\\\\?"${esc}\\\\?"|name=["']${esc}["']`).test(html);
+}
+
+interface Result { url: string; status: number; error?: string; missing: string[] }
+const results = await mapLimit([...pages.keys()], 6, async (url): Promise<Result> => {
+  const anchors = [...pages.get(url)!];
+  try {
+    const res = await fetch(url, { redirect: "follow", signal: AbortSignal.timeout(20_000), headers: { "User-Agent": "GrokBotExplainedLinkCheck/1.0" } });
+    if (!res.ok) return { url, status: res.status, missing: [] };
+    const html = anchors.length ? await res.text() : "";
+    if (!anchors.length) await res.body?.cancel();
+    return { url, status: res.status, missing: anchors.filter((a) => !hasAnchor(html, a)) };
+  } catch (err) {
+    return { url, status: 0, error: (err as Error).message, missing: [] };
   }
-  return { url, status: 0 };
 });
 
 const broken = results.filter((r) => r.status === 0 || (r.status >= 400 && ![401, 403, 429].includes(r.status)));
 const refused = results.filter((r) => [401, 403, 429].includes(r.status));
+const badAnchors = results.filter((r) => r.missing.length);
 for (const r of refused) console.log(`  ? ${r.status} ${r.url}`);
-for (const r of broken) console.log(`  ✗ ${r.status || "ERR"} ${r.url}`);
-console.log(`${results.length - broken.length - refused.length} ok, ${refused.length} refused automated checks, ${broken.length} broken`);
-if (broken.length) process.exitCode = 1;
+for (const r of broken) console.log(`  ✗ ${r.status || "ERR"} ${r.url}${r.error ? ` (${r.error})` : ""}`);
+for (const r of badAnchors) for (const a of r.missing) console.log(`  # missing anchor ${r.url}#${a}`);
+console.log(`${results.length - broken.length - refused.length} pages ok, ${refused.length} refused automated checks, ${broken.length} broken, ${badAnchors.reduce((n, r) => n + r.missing.length, 0)} missing anchors`);
+if (broken.length || badAnchors.length) process.exitCode = 1;

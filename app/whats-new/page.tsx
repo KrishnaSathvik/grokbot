@@ -4,7 +4,7 @@ import { Container } from "@/components/layout/Container";
 import { ContentHeader } from "@/components/layout/ContentHeader";
 import { breadcrumbs } from "@/components/reference/ReferencePage";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { BOT_NEWS, formatDate, latestRelease, PLATFORM_LABELS, type ReleasePlatform } from "@/lib/content/generated";
+import { BOT_NEWS, formatDate, latestRelease, NEWS_DATASET, PLATFORM_LABELS, type ReleasePlatform } from "@/lib/content/generated";
 import { absoluteUrl, pageMetadata } from "@/lib/site";
 
 const HREF = "/whats-new";
@@ -86,7 +86,7 @@ export default function Page() {
               </div>
             ))}
             <p className="mt-10 font-display text-[14px] text-muted">
-              Imported from <a href="https://grok.com/news">grok.com/news</a> and checked daily. Also available as{" "}
+              Imported from <a href="https://grok.com/news">grok.com/news</a>; last checked {formatDate(NEWS_DATASET.checkedAt)}. Also available as{" "}
               <a href={absoluteUrl("/rss.xml")}>RSS</a>.
             </p>
           </section>

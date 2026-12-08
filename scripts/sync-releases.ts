@@ -83,6 +83,14 @@ async function main() {
   const merged = new Map<string, Release>();
   for (const r of readDataset<Release>("releases")?.items ?? []) merged.set(r.id, r);
   for (const r of fresh) merged.set(r.id, r);
+  // The feed links each release to an #anchor, but the changelog page only
+  // renders its most recent entries. Keep an anchor only when the page has it,
+  // so every stored link lands where it says.
+  const page = await fetchText(PAGE_URL);
+  for (const r of merged.values()) {
+    const hash = new URL(r.url).hash.slice(1);
+    if (hash && !page.includes(`id="${hash}"`)) r.url = PAGE_URL;
+  }
   const items = [...merged.values()].sort(
     (a, b) => b.date.localeCompare(a.date) || a.platform.localeCompare(b.platform) || compareVersions(b.version, a.version),
   );

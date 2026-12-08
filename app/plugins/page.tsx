@@ -41,7 +41,7 @@ export default function Page() {
           </a>
           . <strong className="font-semibold">Connectors</strong> ({CONNECTORS.length}) are first-party app connections
           such as Gmail or GitHub; <strong className="font-semibold">plugins</strong> bundle skills, MCP servers and hooks
-          from other publishers. Imported daily; last changed {formatDate(PLUGINS_DATASET.updatedAt)}.
+          from other publishers. Imported from the official lists; last checked {formatDate(PLUGINS_DATASET.checkedAt)}.
         </p>
         <p className="mt-4 font-display text-[14px] text-muted">
           Connectors have a page here showing the Marketplace Bots that use them. Plugins link to their official listing.

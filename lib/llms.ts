@@ -21,7 +21,7 @@ function header(): string[] {
     "",
     "> An independent, plain-English guide to Grok Bot, SpaceXSI's always-on AI helpers: what it is, how it works, what it costs, what to trust it with, and every Bot, plugin and release on the official marketplaces. Not affiliated with SpaceXSI.",
     "",
-    `Last updated ${LAST_UPDATED_ISO}. Marketplace, plugin, release and announcement data is re-imported from official pages daily.`,
+    `Last updated ${LAST_UPDATED_ISO}. Marketplace, plugin, release and announcement data is imported from official pages and re-checked before each release of this guide.`,
     "",
     "## Key facts",
     "- Maker: SpaceXSI. Grok Bot 1.0 was released on 11 November 2026.",
