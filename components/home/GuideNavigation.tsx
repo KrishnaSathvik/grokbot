@@ -6,7 +6,7 @@ import { guidePage } from "@/data/navigation";
 const CARDS = [
   { href: "/how-it-works", blurb: "What it is, how it differs from Grok chat, and a morning with a helper from start to finish." },
   { href: "/jobs", blurb: "Practical work you could hand over, from inbox sorting to expenses, and how closely to watch each one." },
-  { href: "/avatar-system", blurb: "Make your own helper face: pick a shape, an expression and a colour." },
+  { href: "/avatar-system", blurb: "Make your own helper face: pick a shape, an expression and a color." },
   { href: "/getting-started", blurb: "Things to say on day one, how to pick a first job, and your first week stage by stage." },
 ];
 

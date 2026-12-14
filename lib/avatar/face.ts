@@ -30,7 +30,7 @@ export function mapFace(f: FacePose, fn: (e: EyePose, side: "left" | "right") =>
 }
 
 export interface ProjectedEye {
-  /** Centre, unit-radius space. */
+  /** Center, unit-radius space. */
   x: number;
   y: number;
   /** Half-axes, unit-radius space. */
@@ -44,7 +44,7 @@ export interface ProjectedEye {
 
 /**
  * Place an eye on a unit sphere and rotate the sphere by yaw/pitch/roll, then
- * project orthographically. Eyes sit a little forward and above centre so a
+ * project orthographically. Eyes sit a little forward and above center so a
  * head turn moves them along a curve rather than a straight slide.
  */
 export function projectEye(face: FacePose, side: "left" | "right"): ProjectedEye {

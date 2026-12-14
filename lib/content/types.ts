@@ -5,7 +5,7 @@
  *
  * Every record that states a product fact carries at least one official
  * source link. Editorial judgement (oversight levels, suggestions) is
- * labelled as such where it is rendered.
+ * labeled as such where it is rendered.
  */
 import type { BlogBlock } from "@/data/blog";
 

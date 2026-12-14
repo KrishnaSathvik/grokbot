@@ -25,13 +25,14 @@ export function PluginsExplorer({ plugins, categories }: { plugins: PluginCardDa
   const [shown, setShown] = useState(PAGE);
   const q = useDeferredValue(query.trim().toLowerCase());
 
-  const options = useMemo(
-    () => [
-      { value: ALL, label: "All", count: plugins.length },
-      ...categories.map((c) => ({ value: c.id, label: c.label, count: plugins.filter((p) => p.categories.includes(c.id)).length })),
-    ],
-    [plugins, categories],
-  );
+  // Category counts follow the Connectors / Plugins choice.
+  const options = useMemo(() => {
+    const ofKind = plugins.filter((p) => kind === "all" || p.kind === kind);
+    return [
+      { value: ALL, label: "All", count: ofKind.length },
+      ...categories.map((c) => ({ value: c.id, label: c.label, count: ofKind.filter((p) => p.categories.includes(c.id)).length })),
+    ];
+  }, [plugins, categories, kind]);
 
   const list = useMemo(
     () =>

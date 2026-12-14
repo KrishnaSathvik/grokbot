@@ -18,7 +18,7 @@ export const metadata: Metadata = pageMetadata(HREF);
 
 const FACTS = [
   { n: ALL_SHAPES.length, label: "Shapes", href: "#shapes" },
-  { n: COLORS.length, label: "Colours", href: "#colours" },
+  { n: COLORS.length, label: "Colors", href: "#colors" },
   { n: EXPRESSIONS.length, label: "Expressions", href: "#expressions" },
   { n: EXPORTED_STATES.length, label: "Animations", href: "#states" },
 ];
@@ -32,13 +32,13 @@ export default function Page() {
           <>
             One character.
             <br />
-            Hundreds of combinations.
+            Thousands of combinations.
           </>
         }
         aside={<HeroAvatar />}
       >
         <p>
-          Every helper gets a face: one simple shape, two eyes. Pick a body, an expression and a colour, and the product
+          Every helper gets a face: one simple shape, two eyes. Pick a body, an expression and a color, and the product
           animates it through what the helper is doing. Try your own below.
         </p>
         <ul className="mt-8 grid list-none grid-cols-2 gap-2 p-0 sm:grid-cols-4">
@@ -76,7 +76,7 @@ export default function Page() {
               Make your own
             </h2>
             <p className="container-read mt-5">
-              Pick a shape, an expression and a colour. The character keeps up.
+              Pick a shape, an expression and a color. The character keeps up.
             </p>
             <div className="mt-10">
               <AvatarStudio />

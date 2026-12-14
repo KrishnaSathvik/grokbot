@@ -91,8 +91,8 @@ export interface NavGroup {
 }
 
 /**
- * The site's grouped navigation: desktop dropdowns, the mobile menu and the
- * footer all read from here. Every page appears in exactly one group.
+ * The site's grouped navigation: the desktop dropdowns, the mobile menu, the
+ * sitemap and llms.txt all read from here. Every page appears in exactly one group.
  */
 export const NAV_GROUPS: NavGroup[] = [
   {

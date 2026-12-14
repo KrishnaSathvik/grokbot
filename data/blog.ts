@@ -182,7 +182,7 @@ const STARTER_POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Next: browse the full discovery list on In the wild, or jump to the 56 jobs catalogue and Getting started.",
+        text: "Next: browse the full discovery list on In the wild, or jump to the 56 jobs catalog and Getting started.",
       },
     ],
   },

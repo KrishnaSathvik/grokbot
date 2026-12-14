@@ -667,7 +667,7 @@ export const RECIPES: Recipe[] = [
     tools: ["Google Sheets", "Google Calendar"],
     outputs: ["List of upcoming renewals with notice dates", "Private calendar reminders", "Rows needing data"],
     permissions: ["Read one Google Sheet", "Create events on your own calendar"],
-    approvals: ["Cancelling or renewing any contract", "Contacting vendors"],
+    approvals: ["Canceling or renewing any contract", "Contacting vendors"],
     onFailure:
       "If the sheet structure changed and columns can’t be found, stop and describe what changed rather than guessing.",
     oversight: "low",
@@ -1345,7 +1345,7 @@ export const RECIPES: Recipe[] = [
     tools: ["Gmail", "Google Sheets"],
     outputs: ["Subscription table with yearly cost", "Keep, downgrade or cancel suggestions"],
     permissions: ["Search Gmail", "Create a Google Sheet"],
-    approvals: ["Cancelling or changing any subscription", "Signing in to subscription services"],
+    approvals: ["Canceling or changing any subscription", "Signing in to subscription services"],
     onFailure:
       "If receipts don’t show the amount or frequency, mark the row incomplete rather than estimating.",
     oversight: "approval",

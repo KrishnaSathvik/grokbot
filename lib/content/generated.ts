@@ -26,7 +26,20 @@ export const NEWS_DATASET = newsJson as Dataset<NewsPost>;
 export const COMMUNITY_DATASET = communityJson as Dataset<CommunitySnapshot>;
 
 export const BOTS = BOTS_DATASET.items;
-export const PLUGINS = PLUGINS_DATASET.items;
+/** Official listings with no category; shown as "Other" so category counts cover every listing. */
+export const OTHER_CATEGORY = "OTHER";
+
+/**
+ * Some official listings have no description, or a broken placeholder such as
+ * "$$4f" (the marketplace page itself shows "$4f"). Show a plain fallback instead.
+ */
+function cleanPlugin(p: MarketplacePlugin): MarketplacePlugin {
+  const raw = p.description.trim();
+  const description = !raw || /^\$+[0-9a-z]{1,6}$/i.test(raw) ? "No description on the official listing." : raw;
+  return { ...p, description, categories: p.categories.length ? p.categories : [OTHER_CATEGORY] };
+}
+
+export const PLUGINS = PLUGINS_DATASET.items.map(cleanPlugin);
 export const RELEASES = RELEASES_DATASET.items;
 export const NEWS = NEWS_DATASET.items;
 export const COMMUNITY = COMMUNITY_DATASET.items[0];
@@ -77,14 +90,15 @@ const CATEGORY_LABELS: Record<string, string> = {
   SALES: "Sales",
   SECURITY: "Security",
   TRAVEL_AND_LIFESTYLE: "Travel & lifestyle",
+  OTHER: "Other",
 };
 
 export function pluginCategoryLabel(id: string): string {
   return CATEGORY_LABELS[id] ?? id.charAt(0) + id.slice(1).toLowerCase().replace(/_/g, " ");
 }
 
-export const PLUGIN_CATEGORIES = [...new Set(PLUGINS.flatMap((p) => p.categories))].sort((a, b) =>
-  pluginCategoryLabel(a).localeCompare(pluginCategoryLabel(b)),
+export const PLUGIN_CATEGORIES = [...new Set(PLUGINS.flatMap((p) => p.categories))].sort(
+  (a, b) => Number(a === OTHER_CATEGORY) - Number(b === OTHER_CATEGORY) || pluginCategoryLabel(a).localeCompare(pluginCategoryLabel(b)),
 );
 
 export function connector(slug: string): MarketplacePlugin | undefined {

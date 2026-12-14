@@ -94,7 +94,7 @@ export const TROUBLESHOOTING_DOC: ReferenceDoc = {
           items: [
             "Keep Grok Bot open while authentication runs in your browser.",
             "Confirm the browser shows a successful sign-in, then return to the app yourself if it doesn’t regain focus.",
-            "Choose Sign in on the welcome screen again, or Sign in with Cursor from Settings if you’re already in the app.",
+            "Choose Sign in on the welcome screen again, or Sign in with Grok Build from Settings if you’re already in the app.",
             "Confirm the account actually has Grok Bot access.",
             "If your organization uses SSO, complete the organization login rather than using a personal account.",
             "If your access comes from a seat on a self-serve Grok Business plan, choose Sign in with Grok and use the Grok account that holds the seat.",

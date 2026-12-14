@@ -40,8 +40,8 @@ export const SOURCES: Source[] = [
   { kind: "official", title: "Grok Bot and X", href: "https://grok.com/news/grok-bot-and-x", description: "The X connector: searching posts, reading your timeline, checking mentions, and the free API credits." },
   { kind: "official", title: "Designing Grok Bot", href: "https://grok.com/news/designing-grok-bot", description: "SpaceXSI's write-up on how the avatar was designed." },
   // Community
-  { kind: "community", title: "Jérémy Perret — bloub", href: "https://github.com/jeremy-prt/bloub", description: "Open-source recreation of the avatar: its shapes, faces and colours." },
-  { kind: "community", title: "grokbots.ai/studio", href: "https://grokbots.ai/studio", description: "Community avatar studio: pick a shape, expression and colour, play every animation and download it." },
+  { kind: "community", title: "Jérémy Perret — bloub", href: "https://github.com/jeremy-prt/bloub", description: "Open-source recreation of the avatar: its shapes, faces and colors." },
+  { kind: "community", title: "grokbots.ai/studio", href: "https://grokbots.ai/studio", description: "Community avatar studio: pick a shape, expression and color, play every animation and download it." },
   { kind: "community", title: "GrokBotDev", href: "https://github.com/ZeroPointRepo/GrokBotDev", description: "Open directory of Grok Bot prompts, plugins and use cases." },
   { kind: "community", title: "UseGrokBot", href: "https://github.com/a70win-wq/usegrokbot", description: "Searchable library of public Grok Bot workflows with attribution." },
   { kind: "community", title: "botdirectory.ai", href: "https://github.com/elie222/botdirectory.ai", description: "Directory of reusable Bot briefs." },

@@ -65,11 +65,7 @@ export function FirstWeekTimeline({ stages }: { stages: WeekStage[] }) {
                 className={`block h-1 w-full transition-colors duration-200 ${selected ? "bg-ink" : "bg-rule group-hover:bg-muted"}`}
               />
               <span className="eyebrow mt-4">{s.day}</span>
-              <span
-                className={`mt-1.5 font-display font-extrabold tracking-tight ${
-                  selected ? "text-[clamp(1.5rem,2.6vw,2rem)] uppercase" : "text-[clamp(1.125rem,1.8vw,1.375rem)]"
-                }`}
-              >
+              <span className="mt-1.5 font-display text-[clamp(1.125rem,1.8vw,1.375rem)] font-extrabold tracking-tight">
                 {s.title}
               </span>
             </button>

@@ -16,7 +16,7 @@ export function StateExplorer() {
         <div className="text-center font-display sm:text-left">
           <p className="eyebrow text-muted">Animation</p>
           <p className="mt-1 text-[clamp(1.5rem,3vw,2rem)] font-extrabold tracking-tight" aria-live="polite">{active.name}</p>
-          <div role="group" aria-label="State preview colour" className="mt-5 flex justify-center gap-2 sm:justify-start">
+          <div role="group" aria-label="State preview color" className="mt-5 flex justify-center gap-2 sm:justify-start">
             {(["red", "cream"] as const).map((c) => (
               <button type="button" key={c} className="pill capitalize" aria-pressed={color === c} onClick={() => setColor(c)}>{c}</button>
             ))}

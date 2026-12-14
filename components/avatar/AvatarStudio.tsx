@@ -26,7 +26,7 @@ const PREVIEW_STATES: { id: AvatarState; label: string }[] = [
 
 const pick = <T,>(xs: readonly T[]): T => xs[Math.floor(Math.random() * xs.length)];
 
-/** Reads ?shape=&color=&expression= from a shared link; ignores anything not in the catalogues. */
+/** Reads ?shape=&color=&expression= from a shared link; ignores anything not in the catalogs. */
 function appearanceFromUrl(search: string): AvatarAppearance | null {
   const q = new URLSearchParams(search);
   const shape = ALL_SHAPES.find((s) => s.id === q.get("shape"))?.id;
@@ -39,6 +39,9 @@ function appearanceFromUrl(search: string): AvatarAppearance | null {
     expression: (expression ?? DEFAULT.expression) as AvatarExpression,
   };
 }
+
+const linkParams = (l: AvatarAppearance) => new URLSearchParams({ shape: l.shape, color: l.color, expression: l.expression }).toString();
+const isDefault = (l: AvatarAppearance) => l.shape === DEFAULT.shape && l.color === DEFAULT.color && l.expression === DEFAULT.expression;
 
 function download(href: string, filename: string) {
   const a = document.createElement("a");
@@ -92,7 +95,7 @@ function Group({ id, title, count, children }: { id: string; title: string; coun
 
 /**
  * Live character on the left, controls on the right: see it, change it, watch
- * it change. The three catalogues double as the controls.
+ * it change. The three catalogs double as the controls.
  */
 export function AvatarStudio() {
   const [look, setLook] = useState<AvatarAppearance>(DEFAULT);
@@ -103,11 +106,23 @@ export function AvatarStudio() {
     setLook((l) => ({ ...l, [key]: value }));
 
   // Apply a shared look once, after hydration, so server and client render the same first frame.
+  const synced = useRef(false);
   useEffect(() => {
     const shared = appearanceFromUrl(window.location.search);
     // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time sync from the URL
     if (shared) setLook(shared);
   }, []);
+
+  // Keep the address bar in step with the look, so a reload or a copied address keeps it.
+  useEffect(() => {
+    if (!synced.current) {
+      synced.current = true;
+      return;
+    }
+    const url = new URL(window.location.href);
+    url.search = isDefault(look) ? "" : linkParams(look);
+    window.history.replaceState(window.history.state, "", url.toString());
+  }, [look]);
 
   const shapeName = ALL_SHAPES.find((s) => s.id === look.shape)!.name;
   const exported = exportedAvatarAsset(look, state);
@@ -154,7 +169,7 @@ export function AvatarStudio() {
   };
   const copyLink = async () => {
     const url = new URL(window.location.href);
-    url.search = new URLSearchParams({ shape: look.shape, color: look.color, expression: look.expression }).toString();
+    url.search = linkParams(look);
     url.hash = "studio";
     try {
       await navigator.clipboard.writeText(url.toString());
@@ -231,7 +246,7 @@ export function AvatarStudio() {
       </div>
 
       <div className="flex min-w-0 flex-col gap-7">
-        <p className="eyebrow text-muted">Customise</p>
+        <p className="eyebrow text-muted">Customize</p>
         <Group id="shapes" title="Shape" count={SHAPES.length}>
           <div role="radiogroup" aria-label="Shape" className={`${row} sm:grid-cols-4`}>
             {SHAPES.map((s) => (
@@ -267,8 +282,8 @@ export function AvatarStudio() {
           </div>
         </Group>
 
-        <Group id="colours" title="Colour" count={COLORS.length}>
-          <div role="radiogroup" aria-label="Colour" className={`${row} sm:grid-cols-6`}>
+        <Group id="colors" title="Color" count={COLORS.length}>
+          <div role="radiogroup" aria-label="Color" className={`${row} sm:grid-cols-6`}>
             {COLORS.map((c) => (
               <Tile
                 key={c.id}
@@ -283,7 +298,7 @@ export function AvatarStudio() {
           </div>
         </Group>
         <p className="font-display text-[14px] text-muted">
-          Try a different shape, expression or colour. Your selections appear in the live preview.
+          Try a different shape, expression or color. Your selections appear in the live preview.
         </p>
       </div>
     </div>

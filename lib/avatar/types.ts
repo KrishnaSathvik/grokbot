@@ -93,7 +93,7 @@ export interface FacePose {
   pitch: number;
   /** Head tilt, degrees. */
   roll: number;
-  /** Horizontal distance from centre to each eye, fraction of radius. */
+  /** Horizontal distance from center to each eye, fraction of radius. */
   eyeSpacing: number;
   left: EyePose;
   right: EyePose;

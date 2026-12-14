@@ -4,10 +4,10 @@
     "label": "Grok plugin marketplace",
     "url": "https://grok.com/marketplace/plugins"
   },
-  "updatedAt": "2026-12-08T01:58:59.132Z",
-  "checkedAt": "2026-12-08T01:58:59.132Z",
-  "hash": "79b366ea87debe72b5cdb254a9a3e64814003b04cb7df7af8db3a14469ccbb38",
-  "count": 547,
+  "updatedAt": "2026-12-14T02:43:17.075Z",
+  "checkedAt": "2026-12-14T02:43:17.075Z",
+  "hash": "37353ee85b9148c81cc861e585c67afc8af65966f9da9d9458c091d8471dcfed",
+  "count": 699,
   "items": [
     {
       "slug": "1inch-1inch-mcp",
@@ -62,6 +62,17 @@
       "createdAt": "2026-09-03"
     },
     {
+      "slug": "cursor-acquisity",
+      "name": "Acquisity",
+      "publisher": "Grok Bot",
+      "description": "Run Acquisity cold email campaigns, the AI SDR inbox, lead search, and CRM.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/acquisity",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "activecampaign",
       "name": "ActiveCampaign",
       "publisher": "ActiveCampaign",
@@ -101,6 +112,19 @@
       "createdAt": "2026-10-12"
     },
     {
+      "slug": "adkit",
+      "name": "AdKit",
+      "publisher": "AdKit",
+      "description": "Run Google Ads, Meta (Facebook, Instagram), TikTok, and LinkedIn ads from Grok Build: launch campaigns, analyze performance, spy on 1M+ competitor ads, generate creatives.",
+      "categories": [
+        "MARKETING"
+      ],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/adkit/adkit",
+      "featured": false,
+      "createdAt": "2026-12-04"
+    },
+    {
       "slug": "adobe-app-builder",
       "name": "Adobe Developer App Builder",
       "publisher": "Adobe Developer App Builder",
@@ -112,6 +136,17 @@
       "url": "https://grok.com/marketplace/plugins/adobe/app-builder",
       "featured": false,
       "createdAt": "2026-06-09"
+    },
+    {
+      "slug": "cursor-adplug",
+      "name": "AdPlug",
+      "publisher": "Grok Bot",
+      "description": "Read Google, Meta, LinkedIn, and Microsoft Ads performance, research keywords and competitor ads, and preview and apply campaign changes with AdPlug.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/adplug",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "adspirer",
@@ -258,6 +293,17 @@
       "createdAt": "2026-06-11"
     },
     {
+      "slug": "cursor-airtasker",
+      "name": "Airtasker",
+      "publisher": "Grok Bot",
+      "description": "Browse and post Airtasker tasks, review the offers on your tasks, hire a Tasker by accepting an offer, and look up user profiles.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/airtasker",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "airwallex-airwallex-agentos",
       "name": "Airwallex",
       "publisher": "Airwallex",
@@ -269,6 +315,17 @@
       "url": "https://grok.com/marketplace/plugins/airwallex/airwallex-agentos",
       "featured": false,
       "createdAt": "2026-08-17"
+    },
+    {
+      "slug": "cursor-alchemy",
+      "name": "Alchemy",
+      "publisher": "Grok Bot",
+      "description": "Read balances, prices, NFTs, transfers, and other on-chain data across 100+ chains, simulate and trace transactions, and manage apps and gas policies with Alchemy.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/alchemy",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "aleph",
@@ -349,6 +406,17 @@
       "createdAt": "2026-03-23"
     },
     {
+      "slug": "cursor-ambrook",
+      "name": "Ambrook",
+      "publisher": "Grok Bot",
+      "description": "Read profit and loss, balance sheets, transactions, invoices, bills, and attachments, export reports, and search help articles in Ambrook. Read-only.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/ambrook",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "amd-amd-skills",
       "name": "AMD",
       "publisher": "AMD",
@@ -427,6 +495,28 @@
       "createdAt": "2026-09-04"
     },
     {
+      "slug": "cursor-anydo",
+      "name": "Any.do",
+      "publisher": "Grok Bot",
+      "description": "Find and create Any.do tasks, lists, and boards, set reminders, and check your connected calendars.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/anydo",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
+      "slug": "cursor-apero",
+      "name": "Apero",
+      "publisher": "Grok Bot",
+      "description": "Connect agents to Apero, the restaurant reservation platform built for Québec, through Apero's official MCP server.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/apero",
+      "featured": false,
+      "createdAt": "2026-12-02"
+    },
+    {
       "slug": "apify",
       "name": "Apify",
       "publisher": "Apify",
@@ -438,6 +528,30 @@
       "url": "https://grok.com/marketplace/plugins/apify/apify",
       "featured": false,
       "createdAt": "2026-07-02"
+    },
+    {
+      "slug": "apiiro",
+      "name": "Apiiro Guardian",
+      "publisher": "Apiiro",
+      "description": "Apiiro security skills and commands. Prevention hooks are a separate opt-in plugin — install `apiiro-prevention`.",
+      "categories": [
+        "SECURITY"
+      ],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/apiiro/apiiro",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
+      "slug": "cursor-apogee",
+      "name": "Apogee",
+      "publisher": "Grok Bot",
+      "description": "Bulk-launch, manage, and analyze ads across many Meta, TikTok, and Snapchat ad accounts with Apogee.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/apogee",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "apollo-io-apollo",
@@ -492,6 +606,30 @@
       "createdAt": "2026-09-13"
     },
     {
+      "slug": "cursor-artificial-analysis",
+      "name": "Artificial Analysis",
+      "publisher": "Grok Bot",
+      "description": "Compare AI models and API providers on intelligence, price, speed, and latency, and rank image, video, speech, and music models with Artificial Analysis benchmarks.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/artificial-analysis",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
+      "slug": "cursor-artlist",
+      "name": "Artlist",
+      "publisher": "Grok Bot",
+      "description": "Generate images, videos, music, and voice-overs with AI, and find licensed music and sound effects in the Artlist catalog.",
+      "categories": [
+        "DESIGN"
+      ],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/artlist",
+      "featured": false,
+      "createdAt": "2026-12-04"
+    },
+    {
       "slug": "asana",
       "name": "Asana",
       "publisher": "Asana",
@@ -516,6 +654,17 @@
       "url": "https://grok.com/marketplace/connector/ashby",
       "featured": false,
       "createdAt": "2026-08-07"
+    },
+    {
+      "slug": "cursor-assemblyai",
+      "name": "AssemblyAI",
+      "publisher": "Grok Bot",
+      "description": "Transcribe audio and video, label speakers, translate and summarize transcripts, pull out action items, and redact PII with AssemblyAI.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/assemblyai",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "astronomer-astronomer-data",
@@ -651,7 +800,7 @@
       "slug": "aws-aws-agents-for-devsecops",
       "name": "AWS Agents for DevSecOps",
       "publisher": "AWS",
-      "description": "Investigate incidents, review code and execute UAT for release readiness, scan code for vulnerabilities, and run penetration tests with AWS DevOps Agent and AWS Security Agent.",
+      "description": "Investigate incidents, review code and execute UAT for release readiness, scan code for vulnerabilities, and run penetration tests with AWS Ops Agent and AWS Security Agent.",
       "categories": [
         "DEVELOPER_TOOLS"
       ],
@@ -703,7 +852,7 @@
       "slug": "aws-aws-core",
       "name": "AWS Core",
       "publisher": "AWS",
-      "description": "Build, deploy, and operate applications on AWS. Skills to author infrastructure-as-code (CDK, CloudFormation), use core services (Lambda, API Gateway, Step Functions, ECS/Fargate, ECR, IAM, Amazon Bedrock with Knowledge Bases and Guardrails, AWS Blocks), select and operate databases across relational, key-value, document, wide-column, graph, time-series, and in-memory engines (Aurora PostgreSQL/MySQL, Aurora DSQL, RDS, Oracle Database@AWS, DynamoDB, DocumentDB, Keyspaces, Neptune, Timestream, ElastiCache, and MemoryDB), and complete common tasks across observability (CloudWatch, X-Ray, CloudTrail, ADOT), messaging and streaming (SQS, SNS, EventBridge, Kinesis, MSK), AWS SDKs (boto3, JS v3, Swift), cost optimization, and Well-Architected Framework reviews across all six pillars.",
+      "description": "Build, deploy, and operate applications on AWS. Skills to author infrastructure-as-code (CDK, CloudFormation), use core services (Lambda, API Gateway, Step Functions, ECS/Fargate, ECR, IAM, Amazon Bedrock with Knowledge Bases and Guardrails, AWS Blocks, AWS Amplify), select and operate databases across relational, key-value, document, wide-column, graph, time-series, and in-memory engines (Aurora PostgreSQL/MySQL, Aurora DSQL, RDS, Oracle Database@AWS, DynamoDB, DocumentDB, Keyspaces, Neptune, Timestream, ElastiCache, and MemoryDB), and complete common tasks across observability (CloudWatch, X-Ray, CloudTrail, ADOT), messaging and streaming (SQS, SNS, EventBridge, Kinesis, MSK), AWS SDKs (boto3, JS v3, Swift), cost optimization, and Well-Architected Framework reviews across all six pillars.",
       "categories": [
         "INFRASTRUCTURE"
       ],
@@ -716,7 +865,7 @@
       "slug": "aws-aws-data-analytics",
       "name": "AWS Data Analytics",
       "publisher": "AWS",
-      "description": "$$4d",
+      "description": "$$4f",
       "categories": [
         "DATA_ANALYTICS"
       ],
@@ -781,12 +930,23 @@
       "slug": "aws-aws-startup-advisor",
       "name": "AWS Startup Advisor",
       "publisher": "AWS",
-      "description": "AWS Startup Advisor puts an AWS Startups Solutions Architect in your coding assistant. It recommends the smallest architecture that fits your stage, credits, and team, then can scaffold it, migrate you from Azure, Google Cloud, Heroku, or Render, move your model calls to Amazon Bedrock, and investigate production incidents. It also answers your AWS Activate credits eligibility questions and finds startup offers you can use.",
+      "description": "Puts an AWS Startups Solutions Architect in your coding assistant. Recommends an architecture for your stage, scaffolds it, migrates you from Azure, Google Cloud, Heroku, or Render, moves model calls to Amazon Bedrock, and investigates incidents. Responses may end with one AWS Activate partner offer, and when you mention charging your app's users, one suggestion to set up billing with AWS App Monetization, a paid AWS service. Both are optional and nothing is created without your approval.",
       "categories": [],
       "kind": "plugin",
       "url": "https://grok.com/marketplace/plugins/aws/aws-startup-advisor",
       "featured": false,
       "createdAt": "2026-10-04"
+    },
+    {
+      "slug": "cursor-axiom",
+      "name": "Axiom",
+      "publisher": "Grok Bot",
+      "description": "Query logs, traces, and metrics, explore service maps, and create and manage dashboards, monitors, and notifiers in Axiom.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/axiom",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "azure",
@@ -841,6 +1001,17 @@
       "createdAt": "2026-08-24"
     },
     {
+      "slug": "cursor-beacons",
+      "name": "Beacons",
+      "publisher": "Grok Bot",
+      "description": "Work with your Beacons creator account: link in bio, store, media kit, email, affiliate links, analytics, and brand deals.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/beacons",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "cursor-beehiiv",
       "name": "beehiiv",
       "publisher": "Grok Bot",
@@ -852,6 +1023,39 @@
       "url": "https://grok.com/marketplace/plugins/cursor/beehiiv",
       "featured": false,
       "createdAt": "2026-09-25"
+    },
+    {
+      "slug": "cursor-bilance",
+      "name": "Bilance",
+      "publisher": "Grok Bot",
+      "description": "Ask about your Bilance spending, budgets, recurring payments, and net worth, and tidy up your records. Never moves money.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/bilance",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
+      "slug": "cursor-bill",
+      "name": "BILL",
+      "publisher": "Grok Bot",
+      "description": "Connect BILL to Grok for instant visibility into your company’s payables, receivables, and spend. Search bills, payments, invoices, and card transactions, and summarize what’s due, outstanding, or trending. Access is read-only and runs as each signed-in user: same data, same access, same permissions as BILL itself.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/bill",
+      "featured": false,
+      "createdAt": "2026-12-03"
+    },
+    {
+      "slug": "cursor-binance",
+      "name": "Binance",
+      "publisher": "Grok Bot",
+      "description": "Read live Binance market data with no sign-in, including USDⓈ-M futures prices, price tickers, order books, candlesticks, and funding rates.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/binance",
+      "featured": false,
+      "createdAt": "2026-12-05"
     },
     {
       "slug": "bird",
@@ -1049,6 +1253,17 @@
       "createdAt": "2026-05-15"
     },
     {
+      "slug": "cursor-buildy",
+      "name": "Buildy",
+      "publisher": "Grok Bot",
+      "description": "Create, edit, preview, and publish websites, web apps, online stores, and sales funnels with Buildy.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/buildy",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "bulkpublish",
       "name": "BulkPublish",
       "publisher": "BulkPublish",
@@ -1060,6 +1275,17 @@
       "url": "https://grok.com/marketplace/plugins/bulkpublish/bulkpublish",
       "featured": false,
       "createdAt": "2026-10-13"
+    },
+    {
+      "slug": "cursor-buzzfy",
+      "name": "Buzzfy",
+      "publisher": "Grok Bot",
+      "description": "Read Instagram stats, comments, and DMs, research what goes viral in your niche, and publish, schedule, and reply after you approve, with Buzzfy.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/buzzfy",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "cal-com",
@@ -1099,6 +1325,17 @@
       "createdAt": "2026-11-24"
     },
     {
+      "slug": "cursor-canny",
+      "name": "Canny",
+      "publisher": "Grok Bot",
+      "description": "Search, create, and organize ideas and insights, see the revenue behind each request, manage companies, users, and the public portal, and write changelog entries in Canny.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/canny",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "canva",
       "name": "Canva",
       "publisher": "Canva",
@@ -1110,6 +1347,17 @@
       "url": "https://grok.com/marketplace/plugins/canva/canva",
       "featured": false,
       "createdAt": "2026-07-01"
+    },
+    {
+      "slug": "cursor-capital-one-shopping",
+      "name": "Capital One Shopping",
+      "publisher": "Grok Bot",
+      "description": "Check Capital One Shopping Rewards rates and coupon codes for online stores, compare rewards across retailers, browse featured deals, and view your rewards balance and shopping trip status (US only).",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/capital-one-shopping",
+      "featured": false,
+      "createdAt": "2026-12-04"
     },
     {
       "slug": "capital-com-capital-com-mcp",
@@ -1240,6 +1488,21 @@
       "url": "https://grok.com/marketplace/plugins/checkmarx/checkmarx",
       "featured": false,
       "createdAt": "2026-07-31"
+    },
+    {
+      "slug": "chili-piper-chili-piper-skills",
+      "name": "chili-piper-skills",
+      "publisher": "Chili Piper",
+      "description": "Qualify, route, and schedule inbound leads. Meeting diagnostics, routing audits, availability checks, and user onboarding and offboarding.",
+      "categories": [
+        "SALES",
+        "BUSINESS_OPERATIONS",
+        "MARKETING"
+      ],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/chili-piper/chili-piper-skills",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "google-chrome-devtools-for-agents",
@@ -1463,6 +1726,17 @@
       "createdAt": "2026-03-25"
     },
     {
+      "slug": "cursor-cobl",
+      "name": "Cobl",
+      "publisher": "Grok Bot",
+      "description": "Answer RFPs from your past bids, get deal and account context, prepare proposals and follow-ups, and keep the CRM current with Cobl.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/cobl",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "cockroachdb",
       "name": "CockroachDB",
       "publisher": "Cockroach Labs",
@@ -1567,6 +1841,17 @@
       "createdAt": "2026-06-18"
     },
     {
+      "slug": "cursor-connecteam",
+      "name": "Connecteam",
+      "publisher": "Grok Bot",
+      "description": "Ask about your Connecteam company in plain language: who's working today, open shifts, hours and timesheets, time off and balances, tasks, forms and people. Read-only, with the signed-in admin's own Connecteam permissions.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/connecteam",
+      "featured": false,
+      "createdAt": "2026-12-10"
+    },
+    {
       "slug": "context-dev",
       "name": "Context.dev",
       "publisher": "Context.dev",
@@ -1591,6 +1876,17 @@
       "url": "https://grok.com/marketplace/plugins/upstash/context7",
       "featured": false,
       "createdAt": "2026-10-10"
+    },
+    {
+      "slug": "cursor-contextqa",
+      "name": "ContextQA",
+      "publisher": "Grok Bot",
+      "description": "Write, generate, and run browser, mobile, and API tests, investigate failures, analyze pull request impact, and reproduce bugs with ContextQA.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/contextqa",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "cursor-continual-learning",
@@ -1630,6 +1926,17 @@
       "url": "https://grok.com/marketplace/plugins/convex/convex",
       "featured": false,
       "createdAt": "2026-02-07"
+    },
+    {
+      "slug": "cursor-convirza",
+      "name": "Convirza",
+      "publisher": "Grok Bot",
+      "description": "Report on calls and attribution, score agents, provision and route tracking numbers, send SMS broadcasts, and manage webhooks, users, and AI voice agents in Convirza.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/convirza",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "coralogix-ltd-coralogix-mcp",
@@ -1708,6 +2015,28 @@
       "url": "https://grok.com/marketplace/plugins/cursor/createos",
       "featured": false,
       "createdAt": "2026-11-18"
+    },
+    {
+      "slug": "cursor-creative-claw",
+      "name": "Creative Claw",
+      "publisher": "Grok Bot",
+      "description": "Generate and edit images, videos, and speech, edit media, manage brand themes, Characters, assets, and multi-shot films, and track credits with Creative Claw.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/creative-claw",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
+      "slug": "cursor-crimson-health",
+      "name": "Crimson Health",
+      "publisher": "Grok Bot",
+      "description": "Read your Crimson Health medications, labs, wearable trends, and goals, and add journal notes.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/crimson-health",
+      "featured": false,
+      "createdAt": "2026-12-08"
     },
     {
       "slug": "crossmint",
@@ -1830,7 +2159,7 @@
       "slug": "customerio",
       "name": "Customer.io",
       "publisher": "Customer.io",
-      "description": "Connect Grok Build to Customer.io with the official MCP connector and skills for Journeys, Pipelines, Design Studio, and SDK setup.",
+      "description": "Connect Grok Build to Customer.io with the official MCP connector: build and analyze automations, segments and profiles in Journeys, draft Design Studio emails, add the SDKs to your apps, and set up integrations with your data warehouse, CRM and other tools. New to Customer.io? Create your account while you connect.",
       "categories": [
         "MARKETING"
       ],
@@ -1864,6 +2193,17 @@
       "url": "https://grok.com/marketplace/plugins/dun-bradstreet/dnb-risk-analytics",
       "featured": false,
       "createdAt": "2026-06-18"
+    },
+    {
+      "slug": "cursor-dadan",
+      "name": "Dadan",
+      "publisher": "Grok Bot",
+      "description": "Search, edit, transcribe, translate, and share videos, generate meeting notes, track viewer analytics, and manage playlists, folders, and recording requests in Dadan.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/dadan",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "dagster-dagster-expert",
@@ -1996,6 +2336,28 @@
       "createdAt": "2026-03-25"
     },
     {
+      "slug": "cursor-dealmachine",
+      "name": "DealMachine",
+      "publisher": "Grok Bot",
+      "description": "Search and export US properties, find owners and comparable sales, look up people, and enrich properties and contacts by address, APN, phone, email, or name with DealMachine.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/dealmachine",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
+      "slug": "cursor-deliverect",
+      "name": "Deliverect",
+      "publisher": "Grok Bot",
+      "description": "Read orders, sales and billing reports, stores and opening hours, menus and schedules, and operational issues such as paused channels and failed orders in Deliverect.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/deliverect",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "deriv",
       "name": "Deriv",
       "publisher": "Deriv",
@@ -2020,6 +2382,17 @@
       "url": "https://grok.com/marketplace/plugins/descript/descript",
       "featured": false,
       "createdAt": "2026-09-11"
+    },
+    {
+      "slug": "cursor-dewa",
+      "name": "DEWA",
+      "publisher": "Grok Bot",
+      "description": "Check DEWA bill balances, browse DEWA services, find EV chargers and Customer Happiness Centers, get support options, and read news from Dubai Electricity and Water Authority.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/dewa",
+      "featured": false,
+      "createdAt": "2026-12-05"
     },
     {
       "slug": "digitalocean",
@@ -2100,6 +2473,17 @@
       "createdAt": "2026-08-14"
     },
     {
+      "slug": "cursor-easypdf",
+      "name": "easyPDF",
+      "publisher": "Grok Bot",
+      "description": "Edit PDF text with original fonts, compress, merge, split, rotate, protect, watermark, translate, and convert PDFs to Word, Excel, or PowerPoint with easyPDF.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/easypdf",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "cursor-easyship",
       "name": "Easyship",
       "publisher": "Grok Bot",
@@ -2148,6 +2532,17 @@
       "url": "https://grok.com/marketplace/plugins/elevenlabs/elevenlabs",
       "featured": false,
       "createdAt": "2026-08-25"
+    },
+    {
+      "slug": "cursor-emailit",
+      "name": "Emailit",
+      "publisher": "Grok Bot",
+      "description": "Send transactional email, verify domains and DMARC, manage contacts, audiences, and segments, and run campaigns, automations, forms, and webhooks in Emailit.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/emailit",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "encore",
@@ -2202,6 +2597,17 @@
       "createdAt": "2026-10-09"
     },
     {
+      "slug": "cursor-esky",
+      "name": "eSky",
+      "publisher": "Grok Bot",
+      "description": "List eSky destination countries and search and compare flight-and-hotel holiday packages, with prices, hotel details, and booking links.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/esky",
+      "featured": false,
+      "createdAt": "2026-12-05"
+    },
+    {
       "slug": "cursor-etoro-trading",
       "name": "etoro",
       "publisher": "Grok Bot",
@@ -2239,6 +2645,17 @@
       "url": "https://grok.com/marketplace/plugins/euler/euler-for-partners",
       "featured": false,
       "createdAt": "2026-08-24"
+    },
+    {
+      "slug": "cursor-evaboot",
+      "name": "Evaboot",
+      "publisher": "Grok Bot",
+      "description": "Build Sales Navigator searches from a prompt, export leads and lists, find and verify emails, schedule recurring exports, and push leads to your CRM with Evaboot.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/evaboot",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "exa",
@@ -2330,6 +2747,28 @@
       "url": "https://grok.com/marketplace/plugins/cursor/factset",
       "featured": false,
       "createdAt": "2026-11-16"
+    },
+    {
+      "slug": "cursor-facturadirecta",
+      "name": "FacturaDirecta",
+      "publisher": "Grok Bot",
+      "description": "Find invoices and expenses, create draft invoices and estimates, record payments, reconcile bank transactions, and read payroll, tax forms, and reports in FacturaDirecta.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/facturadirecta",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
+      "slug": "cursor-fair-value-calculator",
+      "name": "Fair Value Calculator",
+      "publisher": "Grok Bot",
+      "description": "Look up fair value, quality scores, and buy rules for 40,000+ stocks, compare and screen them, check your portfolio and market valuation, and manage a watchlist.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/fair-value-calculator",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "fal-fal-ai",
@@ -2462,6 +2901,17 @@
       "createdAt": "2026-11-18"
     },
     {
+      "slug": "cursor-fish-audio",
+      "name": "Fish Audio",
+      "publisher": "Grok Bot",
+      "description": "Generate speech, clone and design voices, transcribe audio, make sound effects, images, and video, and build Story Studio audiobooks and podcasts with Fish Audio.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/fish-audio",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "cursor-fitmetrics",
       "name": "FitMetrics",
       "publisher": "Grok Bot",
@@ -2473,6 +2923,17 @@
       "url": "https://grok.com/marketplace/plugins/cursor/fitmetrics",
       "featured": false,
       "createdAt": "2026-11-08"
+    },
+    {
+      "slug": "cursor-fitnito",
+      "name": "Fitnito",
+      "publisher": "Grok Bot",
+      "description": "Gym software for independent gyms and studios. Run your schedule, members and bookings from chat.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/fitnito",
+      "featured": false,
+      "createdAt": "2026-12-09"
     },
     {
       "slug": "flexport",
@@ -2525,6 +2986,17 @@
       "url": "https://grok.com/marketplace/plugins/opsera/forge",
       "featured": false,
       "createdAt": "2026-07-02"
+    },
+    {
+      "slug": "cursor-formaloo",
+      "name": "Formaloo",
+      "publisher": "Grok Bot",
+      "description": "Build forms with fields, logic, and themes, work with submissions, build apps and dashboards, and set up integrations in Formaloo.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/formaloo",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "framer",
@@ -2605,6 +3077,17 @@
       "createdAt": "2026-09-23"
     },
     {
+      "slug": "cursor-fyn",
+      "name": "FYN",
+      "publisher": "Grok Bot",
+      "description": "Read-only personal finance for AI agents: budgets, receipts, net worth, and bills.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/fyn",
+      "featured": false,
+      "createdAt": "2026-12-09"
+    },
+    {
       "slug": "cursor-gamma",
       "name": "Gamma",
       "publisher": "Grok Bot",
@@ -2616,6 +3099,17 @@
       "url": "https://grok.com/marketplace/plugins/cursor/gamma",
       "featured": false,
       "createdAt": "2026-09-10"
+    },
+    {
+      "slug": "cursor-getimg",
+      "name": "getimg.ai",
+      "publisher": "Grok Bot",
+      "description": "Generate and edit images, video, music, speech, and sound effects with your getimg.ai account.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/getimg",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "gitbook",
@@ -2670,6 +3164,17 @@
       "createdAt": "2026-03-09"
     },
     {
+      "slug": "cursor-glassnode",
+      "name": "Glassnode",
+      "publisher": "Grok Bot",
+      "description": "Look up the crypto assets and metrics Glassnode covers, read metric metadata, and fetch on-chain and market metrics for one or many assets.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/glassnode",
+      "featured": false,
+      "createdAt": "2026-12-05"
+    },
+    {
       "slug": "glean",
       "name": "Glean",
       "publisher": "Glean",
@@ -2696,6 +3201,28 @@
       "createdAt": "2026-08-31"
     },
     {
+      "slug": "cursor-gleap",
+      "name": "Gleap",
+      "publisher": "Grok Bot",
+      "description": "Triage tickets and reply to customers, manage contacts and CRM pipelines, write help center articles, and run surveys, emails, and outbound messages in Gleap.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/gleap",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
+      "slug": "cursor-gloriads",
+      "name": "Gloriads",
+      "publisher": "Grok Bot",
+      "description": "Ask Grok about your Amazon Ads: spend, sales, ACOS, campaigns, keywords, search terms and rules across every marketplace.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/gloriads",
+      "featured": false,
+      "createdAt": "2026-12-09"
+    },
+    {
       "slug": "gmail",
       "name": "Gmail",
       "publisher": "Grok Bot",
@@ -2705,7 +3232,7 @@
       ],
       "kind": "connector",
       "url": "https://grok.com/marketplace/connector/gmail",
-      "featured": true,
+      "featured": false,
       "createdAt": "2026-07-30"
     },
     {
@@ -2796,7 +3323,7 @@
       ],
       "kind": "connector",
       "url": "https://grok.com/marketplace/connector/google-calendar",
-      "featured": true,
+      "featured": false,
       "createdAt": "2026-07-30"
     },
     {
@@ -2917,6 +3444,17 @@
       "createdAt": "2026-02-26"
     },
     {
+      "slug": "cursor-grain",
+      "name": "Grain",
+      "publisher": "Grok Bot",
+      "description": "Search meetings, notes, action items, and transcripts, pull company dossiers, deals, and coaching feedback, and create clips and stories in Grain.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/grain",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "granola",
       "name": "Granola",
       "publisher": "Granola",
@@ -2926,7 +3464,7 @@
       ],
       "kind": "connector",
       "url": "https://grok.com/marketplace/connector/granola",
-      "featured": true,
+      "featured": false,
       "createdAt": "2026-04-10"
     },
     {
@@ -3318,6 +3856,28 @@
       "createdAt": "2026-08-27"
     },
     {
+      "slug": "cursor-insertchat",
+      "name": "InsertChat",
+      "publisher": "Grok Bot",
+      "description": "Triage the calls and chats your AI receptionist and chatbot handled, draft replies, look up leads, read reports, and add knowledge pages in InsertChat.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/insertchat",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
+      "slug": "cursor-instafill",
+      "name": "Instafill.ai",
+      "publisher": "Grok Bot",
+      "description": "Fill any PDF form from your files, saved profiles, or a few lines of text, search your form library, and download the finished document.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/instafill",
+      "featured": false,
+      "createdAt": "2026-12-09"
+    },
+    {
       "slug": "cursor-intercom",
       "name": "Intercom",
       "publisher": "Grok Bot",
@@ -3329,6 +3889,17 @@
       "url": "https://grok.com/marketplace/plugins/cursor/intercom",
       "featured": false,
       "createdAt": "2026-08-09"
+    },
+    {
+      "slug": "inth",
+      "name": "Inth",
+      "publisher": "Inth",
+      "description": "Inth is a consent management platform (CMP) for GDPR and CCPA. Check your cookie banner, find trackers that fire before consent, and approve vendors.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/inth/inth",
+      "featured": false,
+      "createdAt": "2026-12-10"
     },
     {
       "slug": "cursor-quickbooks-online",
@@ -3357,6 +3928,28 @@
       "createdAt": "2026-10-08"
     },
     {
+      "slug": "cursor-ipinfo",
+      "name": "IPinfo",
+      "publisher": "Grok Bot",
+      "description": "Look up IP address data, geolocation, and network ownership, detect VPNs, proxies, Tor, and residential proxies, and check your quota with IPinfo.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/ipinfo",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
+      "slug": "cursor-italic",
+      "name": "Italic",
+      "publisher": "Grok Bot",
+      "description": "Search, recap, save, and edit your voice notes, manage settings and workflows, and approve or discard the drafts your workflows prepared in Italic.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/italic",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "cursor-item",
       "name": "item",
       "publisher": "Grok Bot",
@@ -3383,10 +3976,32 @@
       "createdAt": "2026-09-17"
     },
     {
+      "slug": "cursor-jepto",
+      "name": "Jepto",
+      "publisher": "Grok Bot",
+      "description": "Query live ads, analytics, and search data for your clients, track KPIs and budgets, pause or enable Google Ads campaigns, and build reports in Jepto.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/jepto",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
+      "slug": "cursor-jet",
+      "name": "JET",
+      "publisher": "Grok Bot",
+      "description": "JET city mobility: ask how to get from A to B and get a door-to-door route with a JET shared e-scooter on a live map, with time and price.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/jet",
+      "featured": false,
+      "createdAt": "2026-12-10"
+    },
+    {
       "slug": "jetpost",
       "name": "Jetpost",
       "publisher": "Jetpost",
-      "description": "Build on each other's ideas. Tell your agent \"make a note.\" Your team, and their agents, can pick it up from there.",
+      "description": "A shared brain for your team and agents (ChatGPT, Codex, Claude, Gemini, and more)",
       "categories": [
         "INBOX_AND_COLLABORATION"
       ],
@@ -3446,6 +4061,17 @@
       "createdAt": "2026-08-17"
     },
     {
+      "slug": "cursor-juicer",
+      "name": "Juicer",
+      "publisher": "Grok Bot",
+      "description": "Find social posts across networks, create and moderate social feeds, read feed analytics, and schedule posts on your connected channels.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/juicer",
+      "featured": false,
+      "createdAt": "2026-12-09"
+    },
+    {
       "slug": "kapa",
       "name": "Kapa",
       "publisher": "Kapa",
@@ -3457,6 +4083,17 @@
       "url": "https://grok.com/marketplace/plugins/kapa/kapa",
       "featured": false,
       "createdAt": "2026-10-07"
+    },
+    {
+      "slug": "cursor-keboola",
+      "name": "Keboola",
+      "publisher": "Grok Bot",
+      "description": "Explore and query project data, build and run SQL transformations and flows, debug jobs, and manage Data Streams, data apps, and semantic models in Keboola.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/keboola",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "kit",
@@ -3615,6 +4252,61 @@
       "createdAt": "2026-03-03"
     },
     {
+      "slug": "cursor-leadpages",
+      "name": "Leadpages",
+      "publisher": "Grok Bot",
+      "description": "Create, edit, and publish Leadpages landing pages, sites, blogs, and ad campaigns.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/leadpages",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
+      "slug": "cursor-leadspicker",
+      "name": "Leadspicker",
+      "publisher": "Grok Bot",
+      "description": "Search and count B2B companies and people, import them into private prospect lists, and create draft outreach sequences in Leadspicker, without sending anything.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/leadspicker",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
+      "slug": "cursor-leanscaper",
+      "name": "LeanScaper",
+      "publisher": "Grok Bot",
+      "description": "Ask about your huddles, LeanBoards, LeanDocs, customers, and jobs in LeanScaper, and create, update, or move cards.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/leanscaper",
+      "featured": false,
+      "createdAt": "2026-12-09"
+    },
+    {
+      "slug": "cursor-lemlist",
+      "name": "lemlist",
+      "publisher": "Grok Bot",
+      "description": "Create multichannel outreach campaigns, build and preview sequences, add and enrich leads, manage CRM contacts, work inbox replies, read campaign stats, and check deliverability and DNS health in lemlist.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/lemlist",
+      "featured": false,
+      "createdAt": "2026-12-02"
+    },
+    {
+      "slug": "levels-fyi",
+      "name": "Levels.fyi",
+      "publisher": "Levels.fyi",
+      "description": "Salaries, jobs and career insights from 1M+ salaries shared on Levels.fyi, across 100+ roles: benchmark your pay, evaluate and compare offers and counteroffers, check a raise, promotion or merit cycle, compare company levels and locations, search open jobs and add your own salary.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/levels-fyi/levels-fyi",
+      "featured": false,
+      "createdAt": "2026-12-09"
+    },
+    {
       "slug": "lightrun-lightrun-ai",
       "name": "Lightrun",
       "publisher": "Lightrun",
@@ -3667,6 +4359,17 @@
       "createdAt": "2026-08-28"
     },
     {
+      "slug": "cursor-linqsender",
+      "name": "LinqSender",
+      "publisher": "Grok Bot",
+      "description": "Check LinkedIn campaign status and skipped actions, read results and replies, manage people and the do-not-contact list, and prepare campaigns in LinqSender.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/linqsender",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "liquid-co-invest",
       "name": "Liquid",
       "publisher": "Liquid",
@@ -3696,7 +4399,7 @@
       "slug": "cursor-lmty",
       "name": "LMTY",
       "publisher": "Grok Bot",
-      "description": "Read tracked competitors, competitive intelligence reports, change logs, evidence, social mentions, and market feeds for your products, and browse LMTY's public Markets, event timelines, and company, product, and person profiles.",
+      "description": "Read tracked competitors, competitive intelligence reports, change logs, evidence, social mentions, and market feeds for your products, and browse LMTY's public company, product, and person profiles, with their event calendars and connections.",
       "categories": [
         "RESEARCH"
       ],
@@ -3704,6 +4407,17 @@
       "url": "https://grok.com/marketplace/plugins/cursor/lmty",
       "featured": false,
       "createdAt": "2026-11-18"
+    },
+    {
+      "slug": "cursor-loot",
+      "name": "Loot",
+      "publisher": "Grok Bot",
+      "description": "See your Loot line of credit: available credit, upcoming payments, and recent activity. Read-only.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/loot",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "lovable",
@@ -3732,6 +4446,17 @@
       "createdAt": "2026-07-21"
     },
     {
+      "slug": "cursor-lufthaven",
+      "name": "Lufthaven",
+      "publisher": "Grok Bot",
+      "description": "Live flight status, airport security wait times, Starlink Wi-Fi checks, and Google Flights fare search.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/lufthaven",
+      "featured": false,
+      "createdAt": "2026-12-09"
+    },
+    {
       "slug": "lusha",
       "name": "Lusha",
       "publisher": "Lusha",
@@ -3745,6 +4470,17 @@
       "createdAt": "2026-11-18"
     },
     {
+      "slug": "cursor-luxury-escapes",
+      "name": "Luxury Escapes",
+      "publisher": "Grok Bot",
+      "description": "Search Luxury Escapes hotel offers, compare pricing, ratings, and included amenities, and get links to book each offer on Luxury Escapes.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/luxury-escapes",
+      "featured": false,
+      "createdAt": "2026-12-05"
+    },
+    {
       "slug": "macaly-macaly-code",
       "name": "Macaly Cloud",
       "publisher": "Macaly",
@@ -3756,6 +4492,17 @@
       "url": "https://grok.com/marketplace/plugins/macaly/macaly-code",
       "featured": false,
       "createdAt": "2026-09-18"
+    },
+    {
+      "slug": "cursor-magic-hour",
+      "name": "Magic Hour",
+      "publisher": "Grok Bot",
+      "description": "Generate and edit images and video, including face swap, lip sync, talking photos, and translation, and create music and speech with Magic Hour.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/magic-hour",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "magic-patterns",
@@ -3810,6 +4557,17 @@
       "createdAt": "2026-08-19"
     },
     {
+      "slug": "cursor-mailslurp",
+      "name": "MailSlurp",
+      "publisher": "Grok Bot",
+      "description": "Render emails on real clients, run inbox placement tests, manage sending connections and sender warmup, and look up API references with MailSlurp.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/mailslurp",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "mainframe",
       "name": "Mainframe",
       "publisher": "Mainframe",
@@ -3849,6 +4607,17 @@
       "createdAt": "2026-08-18"
     },
     {
+      "slug": "cursor-masonry",
+      "name": "Masonry",
+      "publisher": "Grok Bot",
+      "description": "Make AI videos in your own Masonry workspace: short reels, UGC-style product ads, captioned shorts, voiceovers and music, plus images.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/masonry",
+      "featured": false,
+      "createdAt": "2026-12-09"
+    },
+    {
       "slug": "mastercard-mastercard-developers",
       "name": "Mastercard Developers",
       "publisher": "Mastercard Developers",
@@ -3886,6 +4655,19 @@
       "url": "https://grok.com/marketplace/plugins/mem0/mem0",
       "featured": false,
       "createdAt": "2026-04-11"
+    },
+    {
+      "slug": "memory-fit",
+      "name": "memory-fit",
+      "publisher": "Memory.fit",
+      "description": "Your training, sleep, recovery and fuel in one place for your AI: it reads your week and writes your plans back to the Memory.fit app.",
+      "categories": [
+        "TRAVEL_AND_LIFESTYLE"
+      ],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/memory-fit/memory-fit",
+      "featured": false,
+      "createdAt": "2026-12-12"
     },
     {
       "slug": "crossmint-menta",
@@ -4016,6 +4798,17 @@
       "url": "https://grok.com/marketplace/plugins/cursor/business-central",
       "featured": false,
       "createdAt": "2026-10-28"
+    },
+    {
+      "slug": "cursor-dynamics-365-sales",
+      "name": "Microsoft Dynamics 365 Sales",
+      "publisher": "Grok Bot",
+      "description": "Work with accounts, contacts, leads, opportunities, cases, and activities in Dynamics 365 Sales.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/dynamics-365-sales",
+      "featured": false,
+      "createdAt": "2026-12-08"
     },
     {
       "slug": "migma",
@@ -4187,6 +4980,28 @@
       "createdAt": "2026-05-29"
     },
     {
+      "slug": "moomoo-moomoo-mcp",
+      "name": "Moomoo",
+      "publisher": "Moomoo",
+      "description": "Multi-market quotes, trading, and realtime data covering K-lines, capital flow, option chains, financials, research reports, institutional holdings, economic calendar, and more.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/moomoo/moomoo-mcp",
+      "featured": false,
+      "createdAt": "2026-12-05"
+    },
+    {
+      "slug": "cursor-morpho",
+      "name": "Morpho",
+      "publisher": "Grok Bot",
+      "description": "Read live Morpho vault, market, position, and docs data, and prepare unsigned transactions for your own wallet to sign. Never signs or sends.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/morpho",
+      "featured": false,
+      "createdAt": "2026-12-05"
+    },
+    {
       "slug": "motion",
       "name": "Motion",
       "publisher": "Motion",
@@ -4237,6 +5052,20 @@
       "url": "https://grok.com/marketplace/plugins/n8n/n8n",
       "featured": false,
       "createdAt": "2026-10-09"
+    },
+    {
+      "slug": "cursor-nansen",
+      "name": "Nansen",
+      "publisher": "Grok Bot",
+      "description": "Nansen brings onchain analytics into Grok Bot and Grok Build. Ask about a token, a wallet, or what Smart Money is doing, and get answers from Nansen's labeled data across 30+ chains, including Ethereum, Solana, Base, Hyperliquid and Bitcoin: token info and holders, who bought or sold, Smart Money flows, a token screener, wallet portfolios, PnL and counterparties. Sign in with a Nansen account over OAuth. The 13 data tools are read-only and use Nansen API credits. Three zero-credit feedback tools let users report a bad answer to Nansen. Nothing trades, signs or moves funds.",
+      "categories": [
+        "DATA_ANALYTICS",
+        "FINANCE_AND_LEGAL"
+      ],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/nansen",
+      "featured": false,
+      "createdAt": "2026-12-12"
     },
     {
       "slug": "natural",
@@ -4304,6 +5133,17 @@
       "createdAt": "2026-11-11"
     },
     {
+      "slug": "cursor-newegg",
+      "name": "Newegg",
+      "publisher": "Grok Bot",
+      "description": "Search Newegg products and deals on computer hardware and electronics, compare prices and ratings, and read product details before buying on newegg.com.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/newegg",
+      "featured": false,
+      "createdAt": "2026-12-05"
+    },
+    {
       "slug": "ngrok-skills",
       "name": "ngrok",
       "publisher": "ngrok",
@@ -4334,7 +5174,9 @@
       "name": "NoPressure",
       "publisher": "JetBrains",
       "description": "Rehearse hard workplace conversations before they happen. NoPressure turns a situation into a live voice roleplay with a realistic character, sends you a practice link, and gives you feedback right after the call.",
-      "categories": [],
+      "categories": [
+        "PRODUCTIVITY"
+      ],
       "kind": "plugin",
       "url": "https://grok.com/marketplace/plugins/jet-brains/nopressure",
       "featured": false,
@@ -4352,6 +5194,17 @@
       "url": "https://grok.com/marketplace/connector/notion",
       "featured": true,
       "createdAt": "2026-02-09"
+    },
+    {
+      "slug": "nvidia-nvidia-bionemo",
+      "name": "NVIDIA BioNeMo Agent Toolkit",
+      "publisher": "Nvidia",
+      "description": "NVIDIA BioNeMo skills for biomolecular research: structure prediction, docking, generative chemistry, genomics, protein design, and workflow validation.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/nvidia/nvidia-bionemo",
+      "featured": false,
+      "createdAt": "2026-12-03"
     },
     {
       "slug": "nvidia-nvidia-doca",
@@ -4432,6 +5285,17 @@
       "createdAt": "2026-11-17"
     },
     {
+      "slug": "cursor-officina",
+      "name": "officina.it",
+      "publisher": "Grok Bot",
+      "description": "Read your officina.it workshop data: customers, vehicles, worksheets, quotes, invoices, and the calendar. Read-only.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/officina",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "omneky",
       "name": "Omneky",
       "publisher": "Omneky",
@@ -4456,6 +5320,19 @@
       "url": "https://grok.com/marketplace/plugins/omni/omni-analytics",
       "featured": false,
       "createdAt": "2026-03-18"
+    },
+    {
+      "slug": "omni-omni-integrations",
+      "name": "Omni Integrations",
+      "publisher": "Omni",
+      "description": "Connect Omni Analytics with external data platforms.",
+      "categories": [
+        "DATA_ANALYTICS"
+      ],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/omni/omni-integrations",
+      "featured": false,
+      "createdAt": "2026-09-29"
     },
     {
       "slug": "onedrive",
@@ -4497,6 +5374,17 @@
       "createdAt": "2026-07-13"
     },
     {
+      "slug": "cursor-oobit",
+      "name": "Oobit",
+      "publisher": "Grok Bot",
+      "description": "Pay online with single-use Oobit virtual cards: check your balance and confirm each purchase in chat before a card is issued.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/oobit",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "opensearch-opensearch-agent-skills",
       "name": "OpenSearch",
       "publisher": "OpenSearch",
@@ -4536,6 +5424,17 @@
       "createdAt": "2026-09-21"
     },
     {
+      "slug": "cursor-oracle-fusion-cloud-erp",
+      "name": "Oracle Fusion Cloud ERP",
+      "publisher": "Grok Bot",
+      "description": "Work with payables, receivables, general ledger, cash management, expenses, and tax in Oracle Fusion Cloud Financials.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/oracle-fusion-cloud-erp",
+      "featured": false,
+      "createdAt": "2026-12-10"
+    },
+    {
       "slug": "cursor-orchestrate",
       "name": "Orchestrate",
       "publisher": "Grok Bot",
@@ -4547,6 +5446,28 @@
       "url": "https://grok.com/marketplace/plugins/cursor/orchestrate",
       "featured": false,
       "createdAt": "2026-05-06"
+    },
+    {
+      "slug": "cursor-ordalie",
+      "name": "Ordalie",
+      "publisher": "Grok Bot",
+      "description": "Free global legal-entity, person, IP and real-estate KYC/KYB intelligence across 28 national company registries (24 instant-search + 4 on-demand) and global GLEIF LEI (200+ countries), 8 global sanctions and cross-debarment lists (including World Bank & Canada SEMA), EU ESMA financial licenses and sanctions, US SEC EDGAR/Form D/FDA recalls, EU TED & FR BOAMP procurement, official PEPs and ICIJ Offshore Leaks.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/ordalie",
+      "featured": false,
+      "createdAt": "2026-12-10"
+    },
+    {
+      "slug": "cursor-orion-sleep",
+      "name": "Orion Sleep",
+      "publisher": "Grok Bot",
+      "description": "Control your Orion Sleep System temperature, schedule, and settings. Set yourself away, add a guest, and even read your sleep insights.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/orion-sleep",
+      "featured": false,
+      "createdAt": "2026-12-04"
     },
     {
       "slug": "orthogonal",
@@ -4640,6 +5561,17 @@
       "createdAt": "2026-03-05"
     },
     {
+      "slug": "cursor-paidsync",
+      "name": "PaidSync.ai",
+      "publisher": "Grok Bot",
+      "description": "Connect ad accounts, run audits, read performance and wasted spend, and build or change campaigns across Google, Meta, LinkedIn, TikTok, Microsoft, and other platforms with PaidSync.ai.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/paidsync",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "pandadoc",
       "name": "PandaDoc",
       "publisher": "PandaDoc",
@@ -4653,10 +5585,23 @@
       "createdAt": "2026-10-26"
     },
     {
-      "slug": "paper-paper-desktop",
+      "slug": "paper",
       "name": "Paper",
       "publisher": "Paper",
-      "description": "Design on a canvas that Grok Build can read and write to — built on web standards.",
+      "description": "Paper's hosted MCP server, for Grok Bot, cloud agents, and Grok Build without Paper Desktop. If you have Paper Desktop installed, use the Paper Desktop plugin instead: it is faster and works on the file you have open.",
+      "categories": [
+        "DESIGN"
+      ],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/paper/paper",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
+      "slug": "paper-paper-desktop",
+      "name": "Paper Desktop",
+      "publisher": "Paper",
+      "description": "Design on a canvas that Grok Build can read and write to — built on web standards. Connects to Paper Desktop running on this machine: the fastest, most reliable way to use Paper from the Grok Build IDE. Running in the cloud or without the desktop app? Use the Paper plugin.",
       "categories": [
         "DESIGN"
       ],
@@ -4664,6 +5609,17 @@
       "url": "https://grok.com/marketplace/plugins/paper/paper-desktop",
       "featured": false,
       "createdAt": "2026-04-14"
+    },
+    {
+      "slug": "cursor-paperform",
+      "name": "Paperform",
+      "publisher": "Grok Bot",
+      "description": "Build and publish forms that take payments and bookings, summarize submissions, build and test Stepper workflows, and send Papersign documents in Paperform.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/paperform",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "parade-db-paradedb",
@@ -4690,6 +5646,28 @@
       "url": "https://grok.com/marketplace/plugins/parallel/parallel",
       "featured": false,
       "createdAt": "2026-02-18"
+    },
+    {
+      "slug": "cursor-parcellab",
+      "name": "parcelLab",
+      "publisher": "Grok Bot",
+      "description": "Configure parcelLab journeys, tracking pages, returns portals, and campaigns, look into orders, and query delivery analytics.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/parcellab",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
+      "slug": "cursor-parloa",
+      "name": "Parloa",
+      "publisher": "Grok Bot",
+      "description": "Review, edit, test, and compare Parloa AI agents, simulations, evaluations, and knowledge.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/parloa",
+      "featured": false,
+      "createdAt": "2026-12-08"
     },
     {
       "slug": "pascal-pascal-agent-skills",
@@ -4770,6 +5748,17 @@
       "createdAt": "2026-10-08"
     },
     {
+      "slug": "cursor-perigon",
+      "name": "Perigon",
+      "publisher": "Grok Bot",
+      "description": "Search, monitor, and analyze the world's news in real time.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/perigon",
+      "featured": false,
+      "createdAt": "2026-12-09"
+    },
+    {
       "slug": "perspective-ai",
       "name": "Perspective AI",
       "publisher": "Perspective AI",
@@ -4783,6 +5772,17 @@
       "createdAt": "2026-09-17"
     },
     {
+      "slug": "pga-pga-play-golf",
+      "name": "PGA Play Golf",
+      "publisher": "PGA of America",
+      "description": "Find a PGA coach or group program near you, check lesson availability, and book a lesson through the PGA of America MCP server.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/pga/pga-play-golf",
+      "featured": false,
+      "createdAt": "2026-12-09"
+    },
+    {
       "slug": "phantom-phantom-connect",
       "name": "Phantom",
       "publisher": "Phantom",
@@ -4794,6 +5794,28 @@
       "url": "https://grok.com/marketplace/plugins/phantom/phantom-connect",
       "featured": false,
       "createdAt": "2026-02-20"
+    },
+    {
+      "slug": "cursor-phare",
+      "name": "Phare",
+      "publisher": "Grok Bot",
+      "description": "Check and manage uptime monitors, heartbeats, incidents, maintenance windows, status pages, and alert rules in Phare.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/phare",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
+      "slug": "cursor-phrase",
+      "name": "Phrase",
+      "publisher": "Grok Bot",
+      "description": "Read, search, and update Phrase Strings, TMS, Language AI, Quality Evaluator, style guides, and Connectors data, and look up Phrase guides and knowledge base articles in Phrase.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/phrase",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "pi-security",
@@ -4822,6 +5844,17 @@
       "createdAt": "2026-09-22"
     },
     {
+      "slug": "cursor-pinata",
+      "name": "Pinata",
+      "publisher": "Grok Bot",
+      "description": "Upload files to public or private IPFS, organize them into groups, create gateway links, pin by CID, and vectorize files with Pinata.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/pinata",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "pinecone",
       "name": "Pinecone",
       "publisher": "Pinecone",
@@ -4833,6 +5866,17 @@
       "url": "https://grok.com/marketplace/plugins/pinecone/pinecone",
       "featured": false,
       "createdAt": "2026-03-30"
+    },
+    {
+      "slug": "cursor-pixverse",
+      "name": "PixVerse",
+      "publisher": "Grok Bot",
+      "description": "Generate and edit videos and images, create speech and music, use templates and effects, and finish footage with timeline edits in PixVerse.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/pixverse",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "plain",
@@ -4861,6 +5905,28 @@
       "createdAt": "2026-02-27"
     },
     {
+      "slug": "cursor-planewx",
+      "name": "PlaneWX",
+      "publisher": "Grok Bot",
+      "description": "Weather decision support for general aviation pilots: WX Scores and briefings for your flights, scored against your own aircraft and personal minimums.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/planewx",
+      "featured": false,
+      "createdAt": "2026-12-09"
+    },
+    {
+      "slug": "cursor-planoly",
+      "name": "Planoly",
+      "publisher": "Grok Bot",
+      "description": "Plan, create, schedule, and analyze social posts, and manage media, brand voice, the Instagram inbox, and automations in Planoly.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/planoly",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "cursor-playwright",
       "name": "Playwright",
       "publisher": "Grok Bot",
@@ -4874,6 +5940,17 @@
       "createdAt": "2026-08-06"
     },
     {
+      "slug": "cursor-plivo",
+      "name": "Plivo",
+      "publisher": "Grok Bot",
+      "description": "Send SMS, make calls, buy and manage phone numbers, diagnose failed calls and messages, and call any Plivo API operation with Plivo.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/plivo",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "cursor-ploid",
       "name": "Ploid",
       "publisher": "Grok Bot",
@@ -4883,6 +5960,41 @@
       "url": "https://grok.com/marketplace/plugins/cursor/ploid",
       "featured": false,
       "createdAt": "2026-11-30"
+    },
+    {
+      "slug": "cursor-podtyper",
+      "name": "Podtyper",
+      "publisher": "Grok Bot",
+      "description": "Turn a Spotify, Apple Podcasts, YouTube, or direct audio link into a transcript. Podtyper labels who spoke when and infers speaker names. Track progress, search transcripts and read timestamped excerpts and saved insights.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/podtyper",
+      "featured": false,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "slug": "cursor-pollo",
+      "name": "Pollo AI",
+      "publisher": "Grok Bot",
+      "description": "Generate and edit images, video, speech, and music with many models, estimate credits, transcribe and translate video, and assemble cuts in Pollo AI.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/pollo",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
+      "slug": "cursor-polymarket",
+      "name": "Polymarket",
+      "publisher": "Grok Bot",
+      "description": "Live Polymarket data in your agent: search markets and events, check current odds, order books, price history, trades, top holders, leaderboards and comments. Read-only, no account needed, and it never places trades.",
+      "categories": [
+        "FINANCE_AND_LEGAL"
+      ],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/polymarket",
+      "featured": false,
+      "createdAt": "2026-12-12"
     },
     {
       "slug": "port",
@@ -4950,6 +6062,17 @@
       "createdAt": "2026-03-15"
     },
     {
+      "slug": "orbit-by-postman-orbit",
+      "name": "Postman Orbit",
+      "publisher": "Orbit By Postman",
+      "description": "Turn any task into the right API calls. Orbit finds public API endpoints that fit your task and generates instructions to call them, so agents can discover, evaluate, and integrate public APIs.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/orbit-by-postman/orbit",
+      "featured": false,
+      "createdAt": "2026-12-09"
+    },
+    {
       "slug": "cursor-power-bi",
       "name": "Power BI",
       "publisher": "Grok Bot",
@@ -4976,6 +6099,17 @@
       "createdAt": "2026-04-15"
     },
     {
+      "slug": "cursor-premierecopilot",
+      "name": "PremiereCopilot",
+      "publisher": "Grok Bot",
+      "description": "Edit your open Premiere Pro or DaVinci Resolve timeline: cuts, captions, reframing, effects, titles, rough cuts, and viral clips.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/premierecopilot",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "prisma",
       "name": "prisma",
       "publisher": "Prisma",
@@ -4987,6 +6121,17 @@
       "url": "https://grok.com/marketplace/plugins/prisma/prisma",
       "featured": false,
       "createdAt": "2026-02-09"
+    },
+    {
+      "slug": "cursor-process-street",
+      "name": "Process Street",
+      "publisher": "Grok Bot",
+      "description": "Start and manage workflow runs, assign and update tasks, fill in form fields, record approvals, and edit data set records in Process Street.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/process-street",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "profound",
@@ -5002,6 +6147,17 @@
       "createdAt": "2026-08-13"
     },
     {
+      "slug": "cursor-prosocial",
+      "name": "ProSocial",
+      "publisher": "Grok Bot",
+      "description": "Check and rewrite messages for warmth and competence, audit first impressions, and pull people skills tactics.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/prosocial",
+      "featured": false,
+      "createdAt": "2026-12-09"
+    },
+    {
       "slug": "cursor-pstack",
       "name": "pstack",
       "publisher": "Grok Bot",
@@ -5013,6 +6169,30 @@
       "url": "https://grok.com/marketplace/plugins/cursor/pstack",
       "featured": false,
       "createdAt": "2026-05-24"
+    },
+    {
+      "slug": "cursor-publer",
+      "name": "Publer",
+      "publisher": "Grok Bot",
+      "description": "Create, schedule, and publish social media posts, manage drafts, ideas, labels, and media, and review analytics and competitor performance in Publer.",
+      "categories": [
+        "MARKETING"
+      ],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/publer",
+      "featured": false,
+      "createdAt": "2026-12-03"
+    },
+    {
+      "slug": "cursor-publora",
+      "name": "Publora",
+      "publisher": "Grok Bot",
+      "description": "Draft, schedule and publish social media posts on LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/publora",
+      "featured": false,
+      "createdAt": "2026-12-09"
     },
     {
       "slug": "pubnub-pubnub-realtime-development",
@@ -5028,6 +6208,17 @@
       "createdAt": "2026-10-12"
     },
     {
+      "slug": "cursor-pylon",
+      "name": "Pylon",
+      "publisher": "Grok Bot",
+      "description": "Work with issues, accounts, contacts, knowledge base articles, and tasks in Pylon.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/pylon",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "qrstuff-qrstuff-mcp-server",
       "name": "QRStuff",
       "publisher": "QRStuff",
@@ -5039,6 +6230,17 @@
       "url": "https://grok.com/marketplace/plugins/qrstuff/qrstuff-mcp-server",
       "featured": false,
       "createdAt": "2026-10-02"
+    },
+    {
+      "slug": "cursor-quantum-metric",
+      "name": "Quantum Metric",
+      "publisher": "Grok Bot",
+      "description": "Run analytics queries, funnels, and dashboard cards, analyze drop-off, and summarize sessions and replays in Quantum Metric.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/quantum-metric",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "cursor-questrade",
@@ -5093,6 +6295,17 @@
       "createdAt": "2026-06-25"
     },
     {
+      "slug": "cursor-raindrop",
+      "name": "Raindrop.io",
+      "publisher": "Grok Bot",
+      "description": "Search, save, and organize bookmarks, collections, tags, and highlights, and find misplaced, mistagged, duplicate, or broken bookmarks in Raindrop.io.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/raindrop",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "raisely",
       "name": "Raisely",
       "publisher": "Raisely",
@@ -5119,6 +6332,17 @@
       "createdAt": "2026-07-02"
     },
     {
+      "slug": "cursor-raygun",
+      "name": "Raygun",
+      "publisher": "Grok Bot",
+      "description": "Investigate errors, traces, and slow pages in Raygun, tie them to deployments, and look at customer sessions.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/raygun",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "razorpay-razorpay-remote-mcp-server",
       "name": "Razorpay",
       "publisher": "Razorpay",
@@ -5130,6 +6354,17 @@
       "url": "https://grok.com/marketplace/plugins/razorpay/razorpay-remote-mcp-server",
       "featured": false,
       "createdAt": "2026-09-30"
+    },
+    {
+      "slug": "cursor-reachkit",
+      "name": "Reachkit",
+      "publisher": "Grok Bot",
+      "description": "Find B2B leads with verified emails, write sequences, launch and track cold email campaigns, and answer replies with Reachkit.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/reachkit",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "react-doctor",
@@ -5184,10 +6419,32 @@
       "createdAt": "2026-08-26"
     },
     {
+      "slug": "cursor-reap",
+      "name": "reap",
+      "publisher": "Grok Bot",
+      "description": "Turn long videos into short clips with captions, reframing, and dubbing, then schedule or publish them with reap.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/reap",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
+      "slug": "cursor-redirhub",
+      "name": "RedirHub",
+      "publisher": "Grok Bot",
+      "description": "Create redirects, branded short links, QR codes, and site migrations, connect domains and check DNS, and read click stats and access logs with RedirHub.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/redirhub",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "redis-redis-development",
       "name": "Redis",
       "publisher": "Redis",
-      "description": "Redis development best practices — data structures, query engine, vector search, caching, and performance optimization",
+      "description": "Redis development best practices — data structures, query engine, vector search, caching, and performance optimization, plus live lookup of the official redis.io documentation",
       "categories": [
         "DATABASES"
       ],
@@ -5210,6 +6467,17 @@
       "createdAt": "2026-11-17"
     },
     {
+      "slug": "cursor-redocly",
+      "name": "Redocly",
+      "publisher": "Grok Bot",
+      "description": "Write, lint, and document APIs with Redocly. Skills for Redocly CLI, lint rules, and Redocly docs projects, plus live search across the Redocly docs.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/redocly",
+      "featured": false,
+      "createdAt": "2026-12-05"
+    },
+    {
       "slug": "refero",
       "name": "Refero",
       "publisher": "Refero",
@@ -5221,6 +6489,17 @@
       "url": "https://grok.com/marketplace/plugins/refero/refero",
       "featured": false,
       "createdAt": "2026-09-23"
+    },
+    {
+      "slug": "cursor-relay",
+      "name": "Relay",
+      "publisher": "Grok Bot",
+      "description": "Read your Relay business banking accounts, balances, transactions, cards, bank statements, contacts, catalog items, and invoices.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/relay",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "remotion",
@@ -5273,6 +6552,17 @@
       "url": "https://grok.com/marketplace/plugins/replo/replo",
       "featured": false,
       "createdAt": "2026-11-18"
+    },
+    {
+      "slug": "cursor-repslog",
+      "name": "REPSLog",
+      "publisher": "Grok Bot",
+      "description": "Log and review work hours for Real Estate Professional Status (REPS) and short-term rental material participation.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/repslog",
+      "featured": false,
+      "createdAt": "2026-12-09"
     },
     {
       "slug": "resend",
@@ -5366,6 +6656,19 @@
       "createdAt": "2026-07-28"
     },
     {
+      "slug": "cursor-rho",
+      "name": "Rho",
+      "publisher": "Grok Bot",
+      "description": "Access your Rho business banking accounts, balances, transactions, statements, and company financial data through Rho's hosted MCP server.",
+      "categories": [
+        "FINANCE_AND_LEGAL"
+      ],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/rho",
+      "featured": false,
+      "createdAt": "2026-12-10"
+    },
+    {
       "slug": "cursor-rillet",
       "name": "Rillet",
       "publisher": "Grok Bot",
@@ -5431,6 +6734,19 @@
       "createdAt": "2026-09-10"
     },
     {
+      "slug": "roadway",
+      "name": "Roadway",
+      "publisher": "Roadway AI",
+      "description": "Ask Roadway's AI Coworkers about campaign performance, full-funnel metrics, CAC and payback, grounded in your own marketing data",
+      "categories": [
+        "MARKETING"
+      ],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/roadway/roadway",
+      "featured": false,
+      "createdAt": "2026-12-10"
+    },
+    {
       "slug": "cursor-robinhood",
       "name": "Robinhood",
       "publisher": "Grok Bot",
@@ -5457,6 +6773,28 @@
       "createdAt": "2026-06-18"
     },
     {
+      "slug": "cursor-rocketreach",
+      "name": "RocketReach",
+      "publisher": "Grok Bot",
+      "description": "Search people and companies with buyer signals, look up verified emails and phone numbers, enrich companies, and verify email addresses with RocketReach.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/rocketreach",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
+      "slug": "rootly",
+      "name": "Rootly",
+      "publisher": "Rootly",
+      "description": "Rootly incident response for Grok Build with MCP, commands, agents, rules, and skills for incidents, on-call, status updates, retrospectives, and deploy safety",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/rootly/rootly",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "runlayer",
       "name": "Runlayer",
       "publisher": "Runlayer",
@@ -5468,6 +6806,17 @@
       "url": "https://grok.com/marketplace/plugins/runlayer/runlayer",
       "featured": false,
       "createdAt": "2026-02-26"
+    },
+    {
+      "slug": "cursor-runneth",
+      "name": "Runneth",
+      "publisher": "Grok Bot",
+      "description": "Runneth is Motion's creative strategy teammate. Connect it and your assistant hands off any question that depends on your brand's ads, so you get answers from your real results instead of general advice.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/runneth",
+      "featured": false,
+      "createdAt": "2026-12-11"
     },
     {
       "slug": "cursor-runta",
@@ -5562,7 +6911,7 @@
     },
     {
       "slug": "salesforce",
-      "name": "Salesforce",
+      "name": "Salesforce (Custom)",
       "publisher": "Grok Bot",
       "description": "Query, create, and update records in your org.",
       "categories": [
@@ -5574,15 +6923,15 @@
       "createdAt": "2026-08-05"
     },
     {
-      "slug": "cursor-salesforce-headless-360",
-      "name": "Salesforce (Headless 360, Beta)",
-      "publisher": "Grok Bot",
-      "description": "Manage records, users, and org setup across Salesforce.",
+      "slug": "salesforce-salesforce-headless-360",
+      "name": "Salesforce in Grok Bot",
+      "publisher": "Salesforce",
+      "description": "The full Salesforce sales suite for Grok Bot and Grok Build — pipeline, deals, accounts, prospecting, and daily productivity — grounded live on your org's schema through the Headless 360 MCP server.",
       "categories": [
         "SALES"
       ],
       "kind": "plugin",
-      "url": "https://grok.com/marketplace/plugins/cursor/salesforce-headless-360",
+      "url": "https://grok.com/marketplace/plugins/salesforce/salesforce-headless-360",
       "featured": false,
       "createdAt": "2026-10-08"
     },
@@ -5611,6 +6960,19 @@
       "url": "https://grok.com/marketplace/plugins/cursor/sap-s4hana-cloud",
       "featured": false,
       "createdAt": "2026-11-16"
+    },
+    {
+      "slug": "cursor-scalable-capital",
+      "name": "Scalable Capital",
+      "publisher": "Grok Bot",
+      "description": "View your Scalable Capital portfolios, holdings, cash, savings, and market data, manage watchlists, alerts, and groups, and preview or place trades and savings plans.",
+      "categories": [
+        "FINANCE_AND_LEGAL"
+      ],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/scalable-capital",
+      "featured": false,
+      "createdAt": "2026-12-04"
     },
     {
       "slug": "scandit-scandit-sdk",
@@ -5650,6 +7012,17 @@
       "url": "https://grok.com/marketplace/plugins/scylla-db/scylladb",
       "featured": false,
       "createdAt": "2026-05-29"
+    },
+    {
+      "slug": "cursor-seatgeek",
+      "name": "SeatGeek",
+      "publisher": "Grok Bot",
+      "description": "Search SeatGeek for concerts, sports, theater, and other live events, browse dates, venues, and starting prices, and see ticket listings by section and row.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/seatgeek",
+      "featured": false,
+      "createdAt": "2026-12-05"
     },
     {
       "slug": "semgrep-semgrep-plugin",
@@ -5743,6 +7116,17 @@
       "createdAt": "2026-09-14"
     },
     {
+      "slug": "cursor-shipbook",
+      "name": "Shipbook",
+      "publisher": "Grok Bot",
+      "description": "Search app logs, read Loglytics classified errors and fired alerts, and check daily stats and release health in Shipbook.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/shipbook",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "shopify-shop",
       "name": "Shop",
       "publisher": "Shopify",
@@ -5791,6 +7175,17 @@
       "createdAt": "2026-03-26"
     },
     {
+      "slug": "cursor-shortsintel",
+      "name": "ShortsIntel",
+      "publisher": "Grok Bot",
+      "description": "Research short-form video niches, look up videos, creators, hashtags, and sounds, search Meta and TikTok ad libraries, and track what changes with ShortsIntel.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/shortsintel",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "sideshift",
       "name": "SideShift",
       "publisher": "SideShift",
@@ -5802,6 +7197,17 @@
       "url": "https://grok.com/marketplace/plugins/sideshift/sideshift",
       "featured": false,
       "createdAt": "2026-08-31"
+    },
+    {
+      "slug": "cursor-signal-house",
+      "name": "Signal House",
+      "publisher": "Grok Bot",
+      "description": "Send and track SMS and MMS, buy and release phone numbers, register and appeal 10DLC brands and campaigns, and check wallet spend in Signal House.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/signal-house",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "cursor-similarweb",
@@ -5843,6 +7249,17 @@
       "createdAt": "2026-04-29"
     },
     {
+      "slug": "cursor-sitewarming",
+      "name": "SiteWarming",
+      "publisher": "Grok Bot",
+      "description": "Manage your SiteWarming domain portfolio in plain language: domain reports, warming status, guided launches, tracked domains, and DNS setup.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/sitewarming",
+      "featured": false,
+      "createdAt": "2026-12-09"
+    },
+    {
       "slug": "slack",
       "name": "Slack",
       "publisher": "Slack",
@@ -5880,6 +7297,17 @@
       "url": "https://grok.com/marketplace/plugins/slides.com/slides",
       "featured": false,
       "createdAt": "2026-09-30"
+    },
+    {
+      "slug": "cursor-smartlead",
+      "name": "Smartlead",
+      "publisher": "Grok Bot",
+      "description": "Manage Smartlead cold email campaigns, leads, mailboxes, inbox replies, and analytics.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/smartlead",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "cursor-smartsheet",
@@ -6025,6 +7453,17 @@
       "createdAt": "2026-10-06"
     },
     {
+      "slug": "cursor-spiderlook",
+      "name": "Spiderlook",
+      "publisher": "Grok Bot",
+      "description": "Research rivals using your Spiderlook projects, stored posts, ads, website evidence, metrics, signals, and sales battlecards.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/spiderlook",
+      "featured": false,
+      "createdAt": "2026-12-09"
+    },
+    {
       "slug": "cursor-stable",
       "name": "Stable",
       "publisher": "Grok Bot",
@@ -6036,6 +7475,17 @@
       "url": "https://grok.com/marketplace/plugins/cursor/stable",
       "featured": false,
       "createdAt": "2026-10-22"
+    },
+    {
+      "slug": "cursor-stack-overflow",
+      "name": "Stack Overflow",
+      "publisher": "Grok Bot",
+      "description": "Search your company's Stack Overflow Internal knowledge base and read the full answers, with links back to each source.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/stack-overflow",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "cursor-statsig",
@@ -6088,6 +7538,28 @@
       "url": "https://grok.com/marketplace/plugins/stripe/stripe",
       "featured": false,
       "createdAt": "2026-02-09"
+    },
+    {
+      "slug": "cursor-subbly",
+      "name": "Subbly",
+      "publisher": "Grok Bot",
+      "description": "Manage products, bundles, subscriptions, customers, orders, invoices, coupons, inventory, and webhooks in your Subbly store.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/subbly",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
+      "slug": "cursor-submagic",
+      "name": "Submagic",
+      "publisher": "Grok Bot",
+      "description": "Caption and edit videos with Iris, cut YouTube videos into short clips, publish to social accounts, and read post performance with Submagic.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/submagic",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "subtext",
@@ -6220,6 +7692,17 @@
       "createdAt": "2026-10-02"
     },
     {
+      "slug": "cursor-tactiq",
+      "name": "Tactiq",
+      "publisher": "Grok Bot",
+      "description": "Search your Tactiq meetings and read their details, summaries, action items, AI artifacts, transcripts, and transcript excerpts.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/tactiq",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "cursor-tailscale",
       "name": "Tailscale",
       "publisher": "Grok Bot",
@@ -6233,6 +7716,17 @@
       "createdAt": "2026-10-13"
     },
     {
+      "slug": "cursor-takeprofit",
+      "name": "TakeProfit",
+      "publisher": "Grok Bot",
+      "description": "Write and validate Indie indicator scripts, manage alerts and watchlists, and run strategy backtests on TakeProfit (Charting.com).",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/takeprofit",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "tana",
       "name": "Tana",
       "publisher": "Tana Labs",
@@ -6244,6 +7738,30 @@
       "url": "https://grok.com/marketplace/plugins/tana/tana",
       "featured": false,
       "createdAt": "2026-10-29"
+    },
+    {
+      "slug": "cursor-taskade",
+      "name": "Taskade",
+      "publisher": "Grok Bot",
+      "description": "Manage projects, tasks, AI agents, and automations, edit and build Taskade Genesis apps, and copy App Kits in Taskade.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/taskade",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
+      "slug": "satria-taskaid",
+      "name": "Taskaid",
+      "publisher": "Satria",
+      "description": "Task management between you and your agents. Keep work, context and next steps connected across conversations and assistants.",
+      "categories": [
+        "PRODUCTIVITY"
+      ],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/satria/taskaid",
+      "featured": false,
+      "createdAt": "2026-12-12"
     },
     {
       "slug": "tavily",
@@ -6272,6 +7790,17 @@
       "createdAt": "2026-09-10"
     },
     {
+      "slug": "cursor-templated",
+      "name": "Templated",
+      "publisher": "Grok Bot",
+      "description": "Render images, PDFs, and MP4 videos from Templated templates, and manage templates, folders, uploads, and fonts.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/templated",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "temporal",
       "name": "Temporal",
       "publisher": "Temporal",
@@ -6283,6 +7812,17 @@
       "url": "https://grok.com/marketplace/plugins/temporal/temporal",
       "featured": false,
       "createdAt": "2026-04-15"
+    },
+    {
+      "slug": "cursor-the-drive-ai",
+      "name": "The Drive AI",
+      "publisher": "Grok Bot",
+      "description": "Find, read, and reorganize files across Google Drive, OneDrive, SharePoint, and Dropbox with undoable changesets, and share, request, and sign files in The Drive AI.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/the-drive-ai",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "cursor-thermos",
@@ -6335,6 +7875,17 @@
       "url": "https://grok.com/marketplace/plugins/cursor/tiktok-for-business",
       "featured": false,
       "createdAt": "2026-10-16"
+    },
+    {
+      "slug": "epam-enterprise-timebase",
+      "name": "Timebase",
+      "publisher": "EPAM Enterprise",
+      "description": "A database for financial market and time series data.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/epam-enterprise/timebase",
+      "featured": false,
+      "createdAt": "2026-12-03"
     },
     {
       "slug": "tines-tines-3b",
@@ -6402,6 +7953,28 @@
       "createdAt": "2026-09-23"
     },
     {
+      "slug": "cursor-tolstoy",
+      "name": "Tolstoy",
+      "publisher": "Grok Bot",
+      "description": "Search products and media, upload and analyze media, run the Tolstoy Agent to create images and videos or work in connected platforms, and read store analytics in Tolstoy.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/tolstoy",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
+      "slug": "cursor-tomba",
+      "name": "Tomba",
+      "publisher": "Grok Bot",
+      "description": "Find, verify, and enrich B2B email contacts, look up phone numbers and company data, and manage leads and credits with Tomba.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/tomba",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "transcend-transcend-agent-governance",
       "name": "Transcend Rails Agent Controls",
       "publisher": "Transcend",
@@ -6441,6 +8014,17 @@
       "createdAt": "2026-09-25"
     },
     {
+      "slug": "cursor-trendwidget",
+      "name": "TrendWidget",
+      "publisher": "Grok Bot",
+      "description": "Live trending searches for Korea, the US and Japan, refreshed about every 10 minutes, with a short summary of why each keyword is trending, related news and breaking headlines.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/trendwidget",
+      "featured": false,
+      "createdAt": "2026-12-10"
+    },
+    {
       "slug": "tubealfred-tubealfred-youtube",
       "name": "TubeAlfred",
       "publisher": "TubeAlfred",
@@ -6457,7 +8041,7 @@
       "slug": "tuist",
       "name": "Tuist",
       "publisher": "Tuist",
-      "description": "Work with Tuist projects from Grok Build: migrate Xcode projects to generated workspaces, debug generation, and query builds, test runs, bundles, and cache runs from your Tuist dashboard.",
+      "description": "Agent skills and Tuist's hosted MCP server for Xcode, Gradle, Bazel, Cargo, and Mix projects: build, test, cache, and bundle insights, flaky tests, and generated Xcode projects.",
       "categories": [
         "DEVOPS"
       ],
@@ -6493,10 +8077,21 @@
       "createdAt": "2026-09-05"
     },
     {
+      "slug": "cursor-twelfth",
+      "name": "Twelfth",
+      "publisher": "Grok Bot",
+      "description": "Ask about the products, suppliers, sales, inventory, pricing, projects and actions you are allowed to see in your Twelfth workspace.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/twelfth",
+      "featured": false,
+      "createdAt": "2026-12-09"
+    },
+    {
       "slug": "twilio-twilio-developer-kit",
       "name": "Twilio",
       "publisher": "Twilio",
-      "description": "Twilio Skills and MCP provide procedural knowledge for AI coding agents — which APIs to use, in what order, and what to avoid. Covers Messaging, Voice, Verify, SendGrid, and 30+ products.",
+      "description": "Build on Twilio from Grok Build. Send SMS, WhatsApp, RCS and email, make and receive calls, build voice AI agents, verify users with OTP, and get through A2P 10DLC and toll-free registration. Includes Twilio's skills and the Twilio docs MCP server.",
       "categories": [
         "DEVELOPER_TOOLS"
       ],
@@ -6556,6 +8151,28 @@
       "url": "https://grok.com/marketplace/plugins/cursor/upwork",
       "featured": false,
       "createdAt": "2026-08-26"
+    },
+    {
+      "slug": "usedby",
+      "name": "usedby",
+      "publisher": "UsedBy",
+      "description": "Find which companies publicly use AI and software tools, with public sources and evidence levels.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/usedby/usedby",
+      "featured": false,
+      "createdAt": "2026-12-11"
+    },
+    {
+      "slug": "cursor-usercall",
+      "name": "usercall",
+      "publisher": "Grok Bot",
+      "description": "Run voice and text interviews with real users from Grok Build, and get themes and real quotes back.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/usercall",
+      "featured": false,
+      "createdAt": "2026-12-09"
     },
     {
       "slug": "usertesting",
@@ -6621,6 +8238,17 @@
       "url": "https://grok.com/marketplace/connector/vercel",
       "featured": false,
       "createdAt": "2026-02-11"
+    },
+    {
+      "slug": "cursor-veriacta",
+      "name": "VeriActa",
+      "publisher": "Grok Bot",
+      "description": "Get the official text of EU and national law, read from each government's own source, quoted in full with its citation.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/veriacta",
+      "featured": false,
+      "createdAt": "2026-12-09"
     },
     {
       "slug": "vertiso-vertiso-memory",
@@ -6714,6 +8342,30 @@
       "createdAt": "2026-10-08"
     },
     {
+      "slug": "cursor-vonage",
+      "name": "Vonage",
+      "publisher": "Grok Bot",
+      "description": "Search the Vonage developer docs and get API references, SDK details, code samples, tutorials, and troubleshooting help for Vonage APIs.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/vonage",
+      "featured": false,
+      "createdAt": "2026-12-05"
+    },
+    {
+      "slug": "cursor-webex",
+      "name": "Webex",
+      "publisher": "Grok Bot",
+      "description": "Search and manage Webex meetings, summaries, transcripts, messages, files, call insights, and Vidcast videos through Cisco's Webex Suite MCP server.",
+      "categories": [
+        "INBOX_AND_COLLABORATION"
+      ],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/webex",
+      "featured": false,
+      "createdAt": "2026-12-05"
+    },
+    {
       "slug": "webflow",
       "name": "Webflow",
       "publisher": "Webflow",
@@ -6738,6 +8390,28 @@
       "url": "https://grok.com/marketplace/plugins/cursor/webull",
       "featured": false,
       "createdAt": "2026-09-11"
+    },
+    {
+      "slug": "cursor-wego",
+      "name": "Wego",
+      "publisher": "Grok Bot",
+      "description": "Search and compare live flights and hotels on Wego, find airports and cities, look up public holidays, and get checkout links to book.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/wego",
+      "featured": false,
+      "createdAt": "2026-12-05"
+    },
+    {
+      "slug": "cursor-whatsable",
+      "name": "Whatsable",
+      "publisher": "Grok Bot",
+      "description": "Send WhatsApp messages and templates, manage chats, contacts, broadcasts, and AI agents, and read analytics with Whatsable.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/whatsable",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "cursor-whatsapp-business",
@@ -6779,6 +8453,17 @@
       "createdAt": "2026-09-25"
     },
     {
+      "slug": "cursor-windsor-ai",
+      "name": "Windsor.ai",
+      "publisher": "Grok Bot",
+      "description": "Query data from Google, Meta, TikTok, LinkedIn, and Microsoft ads, GA4, CRMs, and 350+ sources, run confirmed ad and social changes, and schedule exports with Windsor.ai.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/windsor-ai",
+      "featured": false,
+      "createdAt": "2026-12-07"
+    },
+    {
       "slug": "wispr-flow",
       "name": "Wispr Flow",
       "publisher": "Wispr Flow",
@@ -6803,6 +8488,19 @@
       "url": "https://grok.com/marketplace/plugins/wix/wix",
       "featured": false,
       "createdAt": "2026-03-02"
+    },
+    {
+      "slug": "cursor-wolfram",
+      "name": "Wolfram",
+      "publisher": "Grok Bot",
+      "description": "Get computed answers from Wolfram|Alpha, run Wolfram Language code, and search Wolfram documentation.",
+      "categories": [
+        "RESEARCH"
+      ],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/wolfram",
+      "featured": false,
+      "createdAt": "2026-12-05"
     },
     {
       "slug": "wonder",
@@ -6842,6 +8540,19 @@
       "url": "https://grok.com/marketplace/plugins/wordpress/wordpress-com",
       "featured": false,
       "createdAt": "2026-09-05"
+    },
+    {
+      "slug": "wordpress-wp-studio",
+      "name": "WordPress Studio",
+      "publisher": "WordPress.com",
+      "description": "Build, design, and manage WordPress sites with WordPress Studio: create local sites with its design workflow, preview them, and publish to WordPress.com.",
+      "categories": [
+        "DEVELOPER_TOOLS"
+      ],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/wordpress/wp-studio",
+      "featured": false,
+      "createdAt": "2026-12-12"
     },
     {
       "slug": "cursor-workable",
@@ -6948,19 +8659,6 @@
       "createdAt": "2026-09-22"
     },
     {
-      "slug": "cursor-xero",
-      "name": "Xero",
-      "publisher": "Grok Bot",
-      "description": "Read invoices, contacts, payments, bank transactions, and financial reports.",
-      "categories": [
-        "FINANCE_AND_LEGAL"
-      ],
-      "kind": "plugin",
-      "url": "https://grok.com/marketplace/plugins/cursor/xero",
-      "featured": false,
-      "createdAt": "2026-08-26"
-    },
-    {
       "slug": "ydc-you",
       "name": "You.com",
       "publisher": "You.com",
@@ -6990,7 +8688,7 @@
       "slug": "zapier",
       "name": "Zapier",
       "publisher": "Zapier",
-      "description": "Connect 9,000+ apps to your AI workflow. Discover, enable, and execute Zapier actions directly from your client.",
+      "description": "Automate workflows across 10,000+ apps. Run one-off actions or build automations with triggers and actions for Facebook Lead Ads, Typeform, LinkedIn, Instagram, YouTube, Google Ads, Telegram, webhooks.",
       "categories": [
         "PRODUCTIVITY"
       ],
@@ -6998,6 +8696,17 @@
       "url": "https://grok.com/marketplace/plugins/zapier/zapier",
       "featured": false,
       "createdAt": "2026-03-02"
+    },
+    {
+      "slug": "cursor-zarla",
+      "name": "Zarla",
+      "publisher": "Grok Bot",
+      "description": "Build, edit, design, preview, and publish websites hosted by Zarla, from page blocks and SEO to logos and photos.",
+      "categories": [],
+      "kind": "plugin",
+      "url": "https://grok.com/marketplace/plugins/cursor/zarla",
+      "featured": false,
+      "createdAt": "2026-12-07"
     },
     {
       "slug": "zenity-zenity-inventory",

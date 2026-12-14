@@ -4,11 +4,337 @@
     "label": "Grok Bot release notes",
     "url": "https://grok.com/product/bot/changelog"
   },
-  "updatedAt": "2026-12-08T02:32:37.528Z",
-  "checkedAt": "2026-12-08T02:32:37.528Z",
-  "hash": "54f3b8956483b6f72ffdc66586660e0d911e8e8decc5d5956edb51a8a607f27e",
-  "count": 88,
+  "updatedAt": "2026-12-14T02:43:17.540Z",
+  "checkedAt": "2026-12-14T02:43:17.540Z",
+  "hash": "11549a986897a11412f177fac60b1b3071c7c7eb38ad59b85d7b650686c08f0f",
+  "count": 93,
   "items": [
+    {
+      "id": "desktop-1.11.1",
+      "platform": "desktop",
+      "version": "1.11.1",
+      "title": "Point and Chat, Pages maps, and auto-approve",
+      "date": "2026-12-11",
+      "url": "https://grok.com/product/bot/changelog#v1.11.1",
+      "sections": [
+        {
+          "heading": "New",
+          "items": [
+            "On macOS, Point and Chat opens from the menu bar or its keyboard shortcut so you can point a Bot at anything on your screen and ask or start work in context.",
+            "Pages can include interactive street maps for places, spots, and routes.",
+            "You can ask a Bot in chat to turn purchase auto-approve on or off, or say \"pay now, auto approve\" to approve a single-item or multi-item order on the spot.",
+            "A Bot can edit a named Google Slides deck in place, duplicate slides, skip the outline for one- or two-slide edits, and style a new deck from a PDF, image, HTML, or Google Slides reference.",
+            "When a security key has more than one account for a site, you can choose which account to sign in with.",
+            "The team audit log records when a guardrail or hook blocks or pauses an agent's action."
+          ]
+        },
+        {
+          "heading": "Improved",
+          "items": [
+            "Dictation in chat and New chat stays one continuous gesture as the mic button grows into a stop, timer, and waveform pill, and dictated words fade in as you speak.",
+            "Calls to your own verified number dial immediately without an approval card once phone call terms are accepted, a Bot says when a call cannot leave a voicemail, and voicemails play without pausing after the introduction.",
+            "Pay on a single order stays available for 24 hours before asking to check the price again, and items stay in your shopping cart for 14 days.",
+            "Finance transaction and spending cards can filter by up to five categories at once.",
+            "On the dashboard, a Bot's Billing and Monthly spend limit settings are combined into one Spend section, and the account picker labels team and enterprise seats.",
+            "Search uses a more compact layout, the Browse Team Bots row shows your three most-used Team Bots side by side, and hidden Team Bots include an Add action to restore them.",
+            "See more on an email reply draft opens the full email with nested quotes, Library sections show 10 rows before Show more, reactions sit cleanly on bubbles, and Show more animates smoothly on long messages.",
+            "Finished PowerPoint decks save with versioned filenames, include a companion PDF for new decks, and refine slide lint checks for line breaks and decorative shapes.",
+            "Before saving a routine, a Bot checks the connectors it needs and asks you to connect any missing ones; runs that need a Mac or phone app pause and explain why, and Create a routine starts a guided setup request.",
+            "Tailscale sign-in and join errors explain what happened and how to fix it, the Tailscale row in Settings describes what it routes, and a Bot opens tailnet pages in the tailnet browser.",
+            "Auto-review summarizes large media blobs in connector calls, flags fewer ordinary workspace file writes for approval, and no longer double-escalates paired file write and shell actions.",
+            "Long-running background helpers check in with progress updates and wrap up research when hitting their time limit, and tasks started from a voice call stick closely to what you asked.",
+            "When a reopened flight's price has expired, the Bot searches that trip again automatically, and searches without fare rules note when other fares on the same flights include bags, changes, or refunds.",
+            "Helper app lookup cards fold cleanly in chat, and when an X post or X Chat draft has no card the Bot shows the exact draft text and asks before sending.",
+            "A Bot's Knowledge tab shows how many additional skills it can use, Private skills load from the server library when the Bot's computer is unavailable, and desktop dialogs use updated layouts including radio-button account pickers.",
+            "When your plan does not include building published apps, the Bot explains the upgrade or billing step needed and offers to build a Page instead."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "items": [
+            "Downloading a Bot's HTML, SVG, XML, or code file saves it under its own name, copying from a Slack draft preserves link URLs, order cards wrap long item titles in full, and clicking a Coding row opens the run again.",
+            "The unread dock badge clears using server read state, Open Grok Bot brings the app forward after sign-in on Windows and Linux, the Back shortcut closes an open Bot exchange first, and a Bot shows as working as soon as your message is accepted.",
+            "Calls to a shared Bot keep its saved voice, description, and playback speed, Bots set to Claudia keep that voice on calls, and the disconnect chime finishes after hanging up.",
+            "Zero-due card holds are recognized in more English, Spanish, French, and German wordings, restaurant confirmations work across more European and East Asian languages and survive partial browser stops, and stalled dining runs recover or stop sooner.",
+            "Product search uses your country, payment-provider popups open in the Bot's browser, cancelling checkout revokes open linked-card approvals, replacement order cards stay held after an unconfirmed checkout, and saved logins work on newer domain suffixes.",
+            "When an outbound call fails before connecting, the Bot says nothing was dialed and offers to retry, and an answered call where nobody spoke reports no transcript instead of inventing dialogue.",
+            "Library saves now support up to 10,000 files instead of stopping at 1,000, a Bot keeps secrets out of attached files as well as chat messages, and image descriptions work reliably again.",
+            "Sharing a personal Bot in place succeeds on the first try and updates immediately after joining a team, Usage shows when auto top-up pauses after card declines, plugin sign-ins clearly say when a Client ID and Client Secret are needed, and Create address requires a name.",
+            "Server-saved routines still load when a Bot's computer does not respond, the routine dialog close button stays clickable, sending a Gmail draft retries brief quota errors, and one-time check-in asks stay out of standing check-in rules.",
+            "Paperclip files in Teams channels load as the sender, Slack searches return Team Bot mentions, teammates' own Team Bot chats keep turn order and check their connectors before browsing, and the Bot retries a page once after a site-side network error."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "android-1.31.0",
+      "platform": "android",
+      "version": "1.31.0",
+      "title": "Shopping cart, routine purchases, and Pages",
+      "date": "2026-12-10",
+      "url": "https://grok.com/product/bot/changelog",
+      "sections": [
+        {
+          "heading": "New",
+          "items": [
+            "A product offers Add to cart, and once the cart holds something a Cart button sits above the message field. Cart lists your items with their quantities, Checkout asks the Bot to check out, and while checkout waits on you, lines read Needs your input and the menu offers Cancel checkout.",
+            "Routine purchase offers appear as interactive cards in chat. Pick a Ship to address and Pay with method right on the card, then tap Buy then to arm the routine or Stop buying to cancel.",
+            "Hold a card in chat, such as a flight, reservation, ticket, or finance card, to react to it, and double-tap a message to like it with a heart. Requires Grok Bot 1.29.0 or later.",
+            "Shared Page links from colleagues open directly inside the app instead of jumping to the browser. When a Page cannot be opened, you can choose Open externally or Copy link.",
+            "Places gathered directly by your Bot appear as place cards with category labels, source credits, Website, and Directions, and can include Google Places ratings, hours, photos, addresses, and phone numbers.",
+            "Share on an address, a place card, or a place, hotel, or car rental details screen opens the share sheet with the name, address, and a maps link.",
+            "Dragging across the thumbnail strip in the photo viewer scrubs through photos with haptic feedback on each photo.",
+            "Tapping the seller pill on a product page opens the store listing in the in-app browser, and multi-store menus add Open in browser."
+          ]
+        },
+        {
+          "heading": "Improved",
+          "items": [
+            "Settings groups Notifications, Appearance, Language, and Haptics under a new General section, makes Haptics a direct switch, and puts Connect apps under Apps. Time zone opens a searchable picker with Set automatically, and Subscription lists Help Center, Privacy Policy, and Terms of Service.",
+            "A phone call in chat opens on its own page with call actions in the header. Requires Grok Bot 1.29.0 or later.",
+            "Places, hotels, and car rentals open in the same detail sheet style as products. Requires Grok Bot 1.29.0 or later.",
+            "Pressing Back on the last screen sends the app to the background so reopening returns directly to where you left off instead of rebuilding from the splash screen.",
+            "The attach menu lists Photo or video, Take photo, Scan document, and Choose file in a consistent order.",
+            "Place tiles without photos show category icons, and the places map filter adds Lodging, Fitness, Health, Services, Entertainment, and Transit.",
+            "Flight cards and detail sheets hide unknown bag, change, and refund rows, label free changes as No change fee, and call out fees that exceed the fare.",
+            "Order card labels, status lines, Gift, Refund, and secondary details use clearer grey styling.",
+            "Push notification avatars adapt to light and dark color schemes while preserving uploaded Bot photos.",
+            "Chat photos and videos fade in smoothly over placeholders without layout jumps, Google Docs, Sheets, and Slides links display their own app icons, and Page preview cards show a shimmer placeholder during Bot switches.",
+            "Recent chats and prefetched Bots open directly on saved messages instead of a full-screen spinner, and Bot rows on the home list show a shimmer placeholder while previews load.",
+            "Routine instructions display Slack people and channels by name instead of raw identifiers. Picking a day on a weather card updates the forecast right away, and finance cards list up to five filtered categories in the subtitle.",
+            "Usage meters are labeled Weekly usage and On-demand, Manage your devices shows which app registered each device, and account-switch prompts and link error dialogs are translated into all supported languages."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "items": [
+            "Switching to a cached Bot shows its messages right away instead of flashing a loading spinner. Messages arriving from notifications or live streams while a chat opens stay in chronological order, and notification taps keep loading until the reply appears.",
+            "A voice call stays connected when another app takes audio focus and continues on the phone if a Bluetooth headset loses audio while connecting. Requires Grok Bot 1.28.0 or later.",
+            "Voice calls open and greet in the Bot's saved voice language instead of defaulting to English. Outbound call cards start their timer and offer Take over once the other side picks up, and scrubbing a call recording holds the chosen timestamp.",
+            "Autofill fills saved card and address fields on forms that open over chat. Requires Grok Bot 1.29.0 or later.",
+            "Dictated text from the composer mic inserts at the cursor or replaces highlighted text instead of always appending at the end. Three-digit numbered lists stay on one line, and the thinking mascot stays steady on new chats.",
+            "Sending three or more photos displays thumbnails right away, and stalled attachment or video downloads resume instead of dropping. Photo viewer images stay centered with steady thumbnail-strip fades.",
+            "A personal Bot's Library lists files saved by the Bot even when never sent in chat without duplicating chat files, and hand-written skills named reference stay visible in Skills.",
+            "Tapping Checkout in the cart closes open product pages underneath so you return directly to chat, and shopping grids and product pages offer Retry and Close if a card fails to load.",
+            "Free places are labeled Free on place lists and carousels, mixed place cards credit each source individually, and Directions works reliably for places gathered by the Bot.",
+            "Suggested updates to an existing routine show Update with Runs and Instructions instead of Add.",
+            "Folding or unfolding a foldable phone during sign-in keeps the sign-in browser open in front, and pressing Back during the first-run tour steps back a screen instead of exiting the app.",
+            "Text message bubbles no longer vanish for a frame when closing the long-press menu, and Bot templates with inline recipes load reliably.",
+            "Bot links wait for routing and active account checks before falling back to the browser or showing an error, and tapping an unreadable email inbox notification opens Connect apps directly to Email.",
+            "New accounts wait for access and Bot counts before routing, and Try again reloads the account row. Create new Bot keeps a solid backdrop behind Create while scrolling, Rename focuses the name field after sliding in, and Bot name fields ignore hardware Tab keys."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desktop-1.10.2",
+      "platform": "desktop",
+      "version": "1.10.2",
+      "title": "Settings redesign, check-ins, and Team Bots",
+      "date": "2026-12-10",
+      "url": "https://grok.com/product/bot/changelog#v1.10.2",
+      "sections": [
+        {
+          "heading": "New",
+          "items": [
+            "Team Bots can be shared with another team in your organization or with the whole organization.",
+            "You can give a Bot standing instructions for the messages it starts on its own: what to raise, what to skip, how often to write, and the tone.",
+            "When a helper keeps working in the background, the Bot sends a short progress update instead of staying quiet.",
+            "Before signing in to a site for the first time, a Bot checks whether you already have an account there and asks whether to use it or sign up for a new one.",
+            "Videos a linked teammate shares in Slack are saved so a Bot can watch them.",
+            "A Team Bot's AWS plugin takes an access key, secret, session token, and region, and the Bot calls AWS with them."
+          ]
+        },
+        {
+          "heading": "Improved",
+          "items": [
+            "Settings opens in a larger window with fewer pages: Account and Bot have their own pages, updates moved into General, and computer controls moved into Permissions. Requires Grok Bot 1.9.0 or later.",
+            "Asked for a table for a party on a date, a Bot checks live availability nearby before recommending places, and it recognizes Chinese, Japanese, and Korean booking pages and confirmation screens.",
+            "When you ask a Bot to place a phone call in another language, it uses that language for the entire opening.",
+            "Shopping cards include an about paragraph and a few reasons drawn from the full product listing.",
+            "A Gmail routine you just turned on no longer acts on mail from before it started, and a one-off routine set for an exact minute runs within seconds of it.",
+            "Web search results carry a publication date, so answers about dated pages use the right year, and on a voice call a search of past chats returns more of each match.",
+            "A connector call with a long list of short items is checked in parts, so it asks for your approval only when a part needs it.",
+            "When a model isn't available to you, the refusal names it, and Auto says it couldn't find an available model.",
+            "Pay on an order that uses Link shows Confirm in Link instead of asking you to pay again.",
+            "When a Bot finishes a slide deck, it checks the PowerPoint file for errors and fixes them before sending it.",
+            "When a Bot changes a file attached to an email you haven't sent, the draft card is replaced with a new one."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "items": [
+            "When Gmail's quota runs out, a Bot stops retrying and says so, a draft you already chose to send waits and tries again, and a routine's large Gmail call can still go through.",
+            "A booked card appears only after the reservation is confirmed, including after you sign in on the site and hand the computer back, and a confirmation page is no longer mistaken for an unfinished checkout.",
+            "When a phone call never starts, the Bot tells you nothing was dialed and offers to try again.",
+            "After you press Pay and the order isn't confirmed, a Bot no longer sends another order card on its own, a cart line already bought isn't bought again, and an X Money card can cover tax or shipping differences up to 5 percent (between $1 and $20) over the approved total.",
+            "Spend over time, Cost per output, and Routines on the dashboard load instead of timing out on merged teams and teams with shared credit, and a busy routine shows its real run count and cost per run.",
+            "Team connectors use the team's network route, a connect card clears after you sign in, a Slack sign-in button still arrives after a reply, and a connector that can't register asks for a Client ID and Client Secret.",
+            "Outside Slack, replies show people's names instead of raw Slack mention codes, and a video you upload in Slack loads even when Slack transcribed it.",
+            "Email search works again for older mailboxes, and an email that can't be indexed can still be found by its subject and text.",
+            "A teammate's message to a Team Bot gets a reply on the default model when the owner's model isn't available to them, and a Bot keeps answering when a model fails over.",
+            "Tailscale connectors and hosts route correctly again, and a device waiting for approval is named on its card.",
+            "Before saying it can't do something, a Bot checks Grok Bot's docs, a question about whether check-ins cost money or a yes to a usage offer gets a usage review, and the working line says sending or paying only once that happens.",
+            "Deleting a file frees attachment space so a refused send can go through, and a Bot no longer retries an unavailable Google Slides import in a loop."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desktop-1.10.0",
+      "platform": "desktop",
+      "version": "1.10.0",
+      "title": "Hidden Bots, animated pictures, app connecting",
+      "date": "2026-12-09",
+      "url": "https://grok.com/product/bot/changelog#v1.10.0",
+      "sections": [
+        {
+          "heading": "New",
+          "items": [
+            "Drag a Bot onto Hidden Bots to hide it, or drag it back onto the list to show it again.",
+            "A Bot with a custom picture animates that picture while it works, thinks and listens. Requires Grok Bot 1.3.0 or later.",
+            "The Bot won't call a number on the Do Not Call list, and tells you that person asked not to be called.",
+            "Team admins can hand a Team Bot to a new owner with Transfer ownership, and the Bot shows Transferring while it moves.",
+            "When Private Inference is locked for your team or organization, every member uses it, and changes to who is enrolled are refused."
+          ]
+        },
+        {
+          "heading": "Improved",
+          "items": [
+            "Names, prices, figures and the text on Bot pages, places, events and results can be selected and copied, while labels and controls still can't.",
+            "Purchases you set to approve automatically can pay for a one-item order you asked for even if you never saw its product card, within your order and per-order limits. An order that doesn't match waits for Pay.",
+            "Connect apps has taller Connect buttons, shows Add a custom connector only under the whole catalog, and marks a connector your team admin blocked with a Blocked by team admin pill.",
+            "The Tailscale page lists Accounts, one row for each tailnet you can use, and the Bot's computer reaches short names and 100.x addresses on your tailnet.",
+            "Replying to a message shows a compact quote chip beside your text, notices share one card with a Dismiss button, and the quick reaction bar has larger emoji.",
+            "A Page link in a file, the Library, routine instructions or a Bot's knowledge opens in the app, and saving a file the Bot sent saves code as .txt and refuses types it doesn't allow.",
+            "When you ask to clean up your inbox, the Bot now always offers every suggested sender on one card where you can tick several.",
+            "After a product search, the Bot offers to buy only options a source said are in stock, and offers to tell you when a sold-out one is back.",
+            "Flight search can show fares in the currency you use, and asking to cancel a flight before its ticket is issued shows a cancel card that waits for the ticket, then cancels for the refund shown."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "items": [
+            "While you scroll a chat, replies with images, tables, lists, headings and code blocks keep their own space instead of overlapping the next message. A message that can't be shown reads Couldn't render this, and the rest of the chat stays.",
+            "When you switch accounts or sign out, calls, actions, dialogs, toasts and voice picks from the account you left stay with it, and its teams and tool permissions are never shown as yours.",
+            "When you can't use the Bot's computer view, the Computer tab says Bot's computer view isn't available instead of offering Wake. Opening a waking computer drops stale can't-reach messages, and a busy screen offers Cancel.",
+            "Checking out or going back to chat from the cart lands you in the chat, and paid cart lines clear once a replacement order is placed. When Pay can't go through, the order card asks you to try Pay again or shows Check price again.",
+            "When booking a restaurant, the Bot reports a reservation as done only after it sees a confirmation, checks for one before submitting again, and asks you for payment when the restaurant wants a card or deposit.",
+            "When a saved flight price has expired, Book searches again and keeps the same flight and fare. Canceling a flight tries the airline again after a temporary error, and a ticket that can still be voided shows its refund card.",
+            "An X Money payment you approve in the X app after the Bot stopped waiting still goes through, and the Bot tells you it is done. Requires Grok Bot 1.4.0 or later.",
+            "An image that is slow to load, such as while the Bot's computer wakes, shows Couldn't load image with Retry and loads once the computer is up.",
+            "A Bot's computer no longer freezes when its system log fills, a chat with very large messages opens and the Bot answers, and when a site blocks the Bot's browser it clears that site's bot-check cookies and reloads once.",
+            "Saving a file on a slow connection finishes instead of ending on Couldn't save this file, and a refused image save shows the same Couldn't save this file box.",
+            "Opening Connect apps lets you type in its search at once, a renamed connector account shows its new name at once, and a refused sign-in says Authentication failed with the reason.",
+            "Names that only your tailnet's nameservers or search domains know now open on the Bot's computer, and after a Tailscale sign-in the tab says All set! Feel free to return to Grok Bot.",
+            "A routine run that fails is marked failed in its run history instead of staying running, a run waits for a helper's result before it reports, and a scheduled automation waits longer for its connectors to load.",
+            "In a meeting, the Bot's voice plays without chopping, and the report afterward says what it didn't do and why instead of listing it under Next Steps.",
+            "On a call the Bot places, the live transcript and Take over show as soon as it connects, and during a voice call the call bar's controls and the Bot's picture are back to their earlier size.",
+            "A Bot's Notifications switch keeps what you saved after a reload, and mouse Back and Forward step through an open dialog instead of switching the Bot behind it.",
+            "When a chat can't post to Slack, the Bot says nothing was sent instead of claiming it was, and a teammate's answer on a helper's approval card reaches that helper.",
+            "On a phone your organization manages, sign-in follows its device sign-in policy, and pull request cards on the phone show the live merge status."
+          ]
+        },
+        {
+          "heading": "Removed",
+          "items": [
+            "A Personal tailnet you never connected is left off the Tailscale page when your team has a company tailnet.",
+            "When the Bot starts or mentions a cloud agent, it sends a link named after the agent instead of a card.",
+            "Only members your organization enrolls use Private Inference, and an enrolled member can't switch back to the standard models."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desktop-1.9.0",
+      "platform": "desktop",
+      "version": "1.9.0",
+      "title": "In-chat cart, flight details, and Connect apps",
+      "date": "2026-12-08",
+      "url": "https://grok.com/product/bot/changelog#v1.9.0",
+      "sections": [
+        {
+          "heading": "New",
+          "items": [
+            "A product offers Add to cart. Once the cart holds something, a Cart button with the item count shows in the chat's header. Cart lists your items by store, Checkout asks the Bot to check out, and Clear cart, Remove and Cancel checkout are in its menus.",
+            "The account menu adds Changelog.",
+            "With Outlook connected, the Bot can save a whole message as an .eml file.",
+            "In Settings under Computer, Trusted CA certificates lets you add and remove the certificate authorities that the Bot's computer and your connectors trust."
+          ]
+        },
+        {
+          "heading": "Improved",
+          "items": [
+            "A flight's details spell out its bag and change rules, such as No change fee, where they used to say the rules were not given. A search can also list the fare that includes a bag or a change you asked for, and More flights opens without the chat jumping.",
+            "When no airline site is on record for a fare, the Bot looks up who sells those flights by flight number and asks you before it books there.",
+            "A voice call opens out of the Bot's name pill in the chat header into one bar with the Bot's picture and the call controls, and folds back into the pill when you hang up.",
+            "In Connect apps, View all on Recommended for you filters the list in place, every row under Installed shows its state, such as Connected or Blocked by team admin, and a row reads Connecting… while its sign-in is open in your browser.",
+            "In Connect apps, a connected app shows a gray Connected badge with a check, a connector's page no longer shows Share, and an app that failed to connect reads Couldn't connect instead of Error.",
+            "A routine's Instructions open in place with Show more and Show less instead of in a floating card.",
+            "A routine's filters and instructions show Slack people and channels by name.",
+            "In Settings under Bot, each Timezone row lists its GMT offset, the zone's name and a city, and Search timezone finds a zone by a city in it or by an offset.",
+            "On a weather card, picking a day shows that day at once, pointing at an hour shows its chance of rain, and the card is shorter.",
+            "A place's page puts Call, Website and Directions together, and place cards name more kinds of places, such as Lodging.",
+            "Double-clicking the divider of the sidebar or of the Bot details pane puts that pane back at its default width.",
+            "A picture or video opened full screen follows the app's light or dark theme instead of always using a dark backdrop.",
+            "While your computer is offline, Settings and Connect apps say Offline or Available when you're back online instead of showing a spinner.",
+            "The Couldn't start Grok Bot screen offers Reload beside Try again, and the screen shown when the Bot's computer can't start offers Try again.",
+            "When the network you are on blocks the Bot's computer screen, the screen pane says the screen is blocked on this network and that it comes back on its own when you switch networks, and it offers Retry.",
+            "While a new Bot is still being created, a message waiting to send shows its pictures and files, reads Sending…, and offers Cancel.",
+            "In a window narrower than 640 pixels, the Settings navigation collapses to a rail of icons.",
+            "A reply the Bot sent to Slack shows a line under it that reads Sent to Slack, or Sent to and the channel's name for a public channel, in place of the Slack pill inside the reply. The line opens the message in Slack.",
+            "A Team Bot that another Bot asked can reply to a Team Bot you already chat with, and Bots stop after 20 messages between them.",
+            "In Search, Team Bots you have not added list the ones shared with you first, then the ones more people use.",
+            "In a Bot's profile, Shared connectors are listed as rows like the ones in Connect apps, with a check at the end of a connector the Bot already has.",
+            "An app card from a connector can show in the chat for any connector that offers one, not only for a short list of them.",
+            "An Auto-review approval card names the website an action is on.",
+            "Asked where to turn on approving purchases without asking, the Bot points to the Confirm purchases row under Vault, Payments in Settings.",
+            "On your own Bot computer, your personal Tailscale network works in every chat except group chats, including direct messages with your team's Team Bots.",
+            "In Settings under Computer, a Tailscale row offers Sign out."
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "items": [
+            "Copy in a message's More menu copies the text you highlighted in that message, and the whole message when nothing in it is highlighted.",
+            "While you are composing a character with an input method, Enter and the arrow keys no longer send the message or move a highlight.",
+            "A voice call that drops redials the same conversation. Its opening greeting comes in the voice language you set, and what the Bot says on a call stays on the call, not in the text chat.",
+            "Stopping voice dictation before you say anything goes back to the message box without showing Transcribing….",
+            "Quote pills in the message box stay on screen when the box is hidden and shown again.",
+            "Switching between the light and dark theme changes the colors at once instead of fading.",
+            "Keyboard focus shows a visible ring again on controls such as Find in chat, the Connect apps search and choice fields in chat.",
+            "In the command palette, moving with the arrow keys leaves only the current row highlighted.",
+            "In dark mode, the New messages pill is readable.",
+            "In a short window, the purchase, invite and Add Bot template dialogs keep their buttons on screen and scroll the rest. A dialog that is busy, such as Import from CSV while it imports, no longer closes on a click outside it.",
+            "While you control the Bot's computer, the arrow keys stay in its screen. If the view of the computer fails, it says Can't show the Bot's computer and offers Retry.",
+            "Saving a file the Bot sent tries a stalled part again instead of failing the save.",
+            "A computer is listed under the name your operating system gives it, without a .local ending.",
+            "When Settings can't load the computer's update status, it says Couldn't load computer update status and offers Try again.",
+            "Unsaved typing on a skill's page stays when you switch chats or open Settings, and closing the page asks Discard changes? first.",
+            "After you edit a skill by hand, the Bot's next edit of that skill keeps your changes.",
+            "Private skills stops loading after 30 seconds when the Bot's computer does not answer, and shows Couldn't load skills with Try again.",
+            "A personal Bot's Library lists the files saved for it even when you are on no team.",
+            "Copy image on a picture inside a Page copies that picture.",
+            "Removing an app in Connect apps also ends a sign-in to it that had not finished.",
+            "A connector that nobody has signed in to shows Connect at the top of its page and hides Accounts until the first sign-in.",
+            "When a connector's sign-in server refuses Grok Bot, the sign-in says so instead of showing a general failure.",
+            "In the details pane, a routine's switch takes one change at a time and shows as busy until that change is saved.",
+            "A routine does not post its warning to connect an account again when a connect card for that account was posted recently.",
+            "A routine that listens to a connected app waits and tries again when the app limits its requests or has a server error, instead of being paused as broken.",
+            "A routine that watches a connected app still picks up items that arrive past the number it reads in one check.",
+            "A Slack message that starts a routine starts one run even when Slack delivers it twice, and angle brackets and ampersands typed in a Slack message reach the Bot as typed.",
+            "A routine that listens in Slack or Microsoft Teams no longer shows a working status in a thread unless the Bot has posted there or is tagged.",
+            "An approval card for saving a file that isn't text shows its path, size and type instead of its raw contents.",
+            "When sending invites fails, the Invite teammates dialog stays open and says Couldn't set up your team. Try again. A link that can't be made says Couldn't get an invite link.",
+            "A failed order's receipt gives the short reason the store or bank showed.",
+            "Shopping cards no longer show a site's icon as a product photo, and a shipment update that repeats its tracking link is still sent.",
+            "A list of products priced in a currency that has no symbol, such as kr or CHF, is sent as product cards.",
+            "Buy now asks whether to approve later purchases automatically only when the price is in US dollars.",
+            "A phone call card keeps following the call's new lines after you scroll up a little and stop."
+          ]
+        }
+      ]
+    },
     {
       "id": "android-1.30.0",
       "platform": "android",
@@ -1431,7 +1757,7 @@
       "version": "1.0.1",
       "title": "Meetings, Microsoft Teams, and shared connectors",
       "date": "2026-11-11",
-      "url": "https://grok.com/product/bot/changelog#v1.0.1",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -1617,7 +1943,7 @@
       "version": "0.79.3",
       "title": "Shared page themes and call card fixes",
       "date": "2026-11-06",
-      "url": "https://grok.com/product/bot/changelog#v0.79.3",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -1656,7 +1982,7 @@
       "version": "0.79.2",
       "title": "New app icon and gift requests",
       "date": "2026-11-05",
-      "url": "https://grok.com/product/bot/changelog#v0.79.2",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",
@@ -1745,7 +2071,7 @@
       "version": "0.78.5",
       "title": "Scheduled reorders and Slack linking",
       "date": "2026-11-04",
-      "url": "https://grok.com/product/bot/changelog#v0.78.5",
+      "url": "https://grok.com/product/bot/changelog",
       "sections": [
         {
           "heading": "New",

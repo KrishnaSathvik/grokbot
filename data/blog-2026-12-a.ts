@@ -55,11 +55,11 @@ export const BLOG_DEC_A: BlogPost[] = [
       },
       {
         type: "p",
-        text: "The announcement grouped the release into three improvements. Multiplayer teammates: you can share Bots and bring them into Slack, Microsoft Teams and video calls. Proactive teammates: Bots can recognise work that needs doing and offer to take it on. More capable teammates: Bots are faster and more reliable in the browser and with complex work such as documents and presentations.",
+        text: "The announcement grouped the release into three improvements. Multiplayer teammates: you can share Bots and bring them into Slack, Microsoft Teams and video calls. Proactive teammates: Bots can recognize work that needs doing and offer to take it on. More capable teammates: Bots are faster and more reliable in the browser and with complex work such as documents and presentations.",
       },
       {
         type: "p",
-        text: "It also listed smaller changes since beta. Bots handle sign-ins more smoothly, have improved connections to Gmail, Google Calendar and GitHub, and understand better when you have already authorised an action. Team Bots gained settings and analytics so you can manage what a Team Bot knows and see how your team uses it.",
+        text: "It also listed smaller changes since beta. Bots handle sign-ins more smoothly, have improved connections to Gmail, Google Calendar and GitHub, and understand better when you have already authorized an action. Team Bots gained settings and analytics so you can manage what a Team Bot knows and see how your team uses it.",
       },
       {
         type: "p",
@@ -142,7 +142,7 @@ export const BLOG_DEC_A: BlogPost[] = [
           "Pages can pull live data from connected apps, and each person who opens the same Page sees their own data from their own apps.",
           "Buttons on a Page can run a Bot’s routines, or take an action in a connected app after you confirm.",
           "The first time a Page reads, changes or runs something in a connected app, it asks you once for that Page.",
-          "Pages can use D3 and three.js, plus photos, screenshots, generated images and brand colours.",
+          "Pages can use D3 and three.js, plus photos, screenshots, generated images and brand colors.",
           "Pages are now available on Enterprise teams. The Files and results documentation still says otherwise, so the release notes are the newer source here.",
         ],
       },
@@ -333,7 +333,7 @@ export const BLOG_DEC_A: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Switching is optional and permanent. A completed switch can’t be undone, and Support can’t undo it. Old plans you select are cancelled at checkout with a prorated refund, but a Cursor subscription billed through the Apple App Store has to be cancelled through Apple.",
+        text: "Switching is optional and permanent. A completed switch can’t be undone, and Support can’t undo it. Old plans you select are canceled at checkout with a prorated refund, but a Cursor subscription billed through the Apple App Store has to be canceled through Apple.",
       },
       {
         type: "p",
@@ -356,7 +356,7 @@ export const BLOG_DEC_A: BlogPost[] = [
       { type: "h2", text: "Where to go next" },
       {
         type: "p",
-        text: "Our Pricing page keeps the plan table current, and Trust & cost covers how to estimate usage before you automate. For keeping routines inside your budget, see Routines. If you haven’t set up a Bot yet, start with Getting started.",
+        text: "Trust & cost has the current plan prices and covers how to estimate usage before you automate. For keeping routines inside your budget, see Routines. If you haven’t set up a Bot yet, start with Getting started.",
       },
     ],
   },
@@ -770,7 +770,7 @@ export const BLOG_DEC_A: BlogPost[] = [
       },
       {
         type: "p",
-        text: "The 1.2.3 release notes add some detail on structure: the Bot keeps separate memories for people and organisations, your profile, your standing instructions, and your projects.",
+        text: "The 1.2.3 release notes add some detail on structure: the Bot keeps separate memories for people and organizations, your profile, your standing instructions, and your projects.",
       },
       { type: "h2", text: "When it saves something" },
       {

@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useRouter, useSearchParams } from "next/navigation";
+import { useSearchParams } from "next/navigation";
 import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import type { SearchEntry, SearchKind } from "@/lib/search/index";
 
@@ -27,7 +27,6 @@ function score(e: SearchEntry, words: string[]): number {
 /** Client-side search over /search-index.json. The query lives in the URL (?q=) so results can be shared. */
 export function SiteSearch() {
   const params = useSearchParams();
-  const router = useRouter();
   const [query, setQuery] = useState(params.get("q") ?? "");
   const [index, setIndex] = useState<SearchEntry[] | null>(null);
   const [error, setError] = useState(false);
@@ -45,13 +44,15 @@ export function SiteSearch() {
     };
   }, []);
 
+  // Keep ?q= in step with the box, and drop it when the box is cleared. The native history API keeps
+  // useSearchParams in sync without a round trip.
   useEffect(() => {
     const t = window.setTimeout(() => {
       const url = q ? `/search?q=${encodeURIComponent(q)}` : "/search";
-      router.replace(url, { scroll: false });
+      if (`${window.location.pathname}${window.location.search}` !== url) window.history.replaceState(null, "", url);
     }, 300);
     return () => window.clearTimeout(t);
-  }, [q, router]);
+  }, [q]);
 
   const results = useMemo(() => {
     if (!index || !q) return [];
@@ -97,7 +98,7 @@ export function SiteSearch() {
             ? "Loading the index…"
             : q
               ? `${results.length} ${results.length === 1 ? "result" : "results"}`
-              : `${index.length} pages, Bots, recipes, terms and releases to search.`}
+              : `${index.length} pages, Bots, recipes and terms to search.`}
       </p>
       {results.length > 0 ? (
         <div role="group" aria-label="Filter results" className="mt-4 flex flex-wrap gap-1.5">

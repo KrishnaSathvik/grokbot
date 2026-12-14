@@ -4,7 +4,7 @@ import { Container } from "@/components/layout/Container";
 import { ContentHeader } from "@/components/layout/ContentHeader";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbs } from "@/components/reference/ReferencePage";
-import { BOTS, CONNECTORS, PLUGIN_CATEGORIES, pluginCategoryLabel, PLUGINS, PLUGINS_DATASET } from "@/lib/content/generated";
+import { BOTS, CONNECTORS, formatDate, PLUGIN_CATEGORIES, pluginCategoryLabel, PLUGINS, PLUGINS_DATASET } from "@/lib/content/generated";
 import { pageMetadata } from "@/lib/site";
 
 const HREF = "/plugins";
@@ -38,7 +38,8 @@ export default function Page() {
           <a href={PLUGINS_DATASET.source.url} target="_blank" rel="noopener">
             Grok Bot plugin marketplace
           </a>
-          . <strong className="font-semibold">Connectors</strong> ({CONNECTORS.length}) link Grok Bot to apps such as
+          , checked {formatDate(PLUGINS_DATASET.checkedAt.slice(0, 10))}. A few listings sit in two categories, so
+          the category counts can add up to slightly more. <strong className="font-semibold">Connectors</strong> ({CONNECTORS.length}) link Grok Bot to apps such as
           Gmail or GitHub. <strong className="font-semibold">Plugins</strong> add extra tools made by other companies.
         </p>
       </ContentHeader>

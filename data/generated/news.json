@@ -4,11 +4,27 @@
     "label": "Grok news",
     "url": "https://grok.com/news"
   },
-  "updatedAt": "2026-12-08T01:58:46.178Z",
-  "checkedAt": "2026-12-08T01:58:46.178Z",
-  "hash": "660c8c6efc30429eb648e6d4ecdf23613c5309133285653fb229779462b8fa1a",
-  "count": 59,
+  "updatedAt": "2026-12-14T02:43:17.800Z",
+  "checkedAt": "2026-12-14T02:43:17.800Z",
+  "hash": "8dc6b50810666c335fa090692ce093ca27483fc75f8fcbd1d22db305523c2f08",
+  "count": 61,
   "items": [
+    {
+      "slug": "idc-marketscape-leader-agentic-coding-software-engineering-technologies",
+      "title": "SpaceXSI named a Leader in the IDC MarketScape for Agentic Coding and Software Engineering",
+      "description": "IDC MarketScape evaluates 12 vendors comparing product offerings, capabilities and strategies, and current and future market success.",
+      "product": "build",
+      "date": "2026-12-10",
+      "url": "https://grok.com/news/idc-marketscape-leader-agentic-coding-software-engineering-technologies"
+    },
+    {
+      "slug": "the-total-economic-impact-of-grok-build",
+      "title": "The Total Economic Impact™ of Grok Build",
+      "description": "Cost Savings and business benefits enabled by Grok Build coding agents.",
+      "product": "build",
+      "date": "2026-12-07",
+      "url": "https://grok.com/news/the-total-economic-impact-of-grok-build"
+    },
     {
       "slug": "post-quantum-migration-with-grok-build",
       "title": "Migrate to Post-Quantum Cryptography with Grok Build",

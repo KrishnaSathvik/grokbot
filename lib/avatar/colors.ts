@@ -17,7 +17,7 @@ export const COLORS: readonly ColorEntry[] = [
   { id: "blue", name: "Blue", hex: "#3b93f0" },
   { id: "purple", name: "Purple", hex: "#8b5cf6" },
   { id: "pink", name: "Pink", hex: "#e152b0" },
-  { id: "grey", name: "Grey", hex: "#a3a3a3" },
+  { id: "grey", name: "Gray", hex: "#a3a3a3" },
   { id: "cream", name: "Cream", hex: "#f1efe9" },
 ] as const;
 
@@ -25,7 +25,7 @@ export const COLOR_IDS = COLORS.map((c) => c.id) as AvatarColor[];
 
 export function colorHex(id: AvatarColor): string {
   const entry = COLORS.find((c) => c.id === id);
-  if (!entry) throw new Error(`Unknown avatar colour: ${id}`);
+  if (!entry) throw new Error(`Unknown avatar color: ${id}`);
   return entry.hex;
 }
 

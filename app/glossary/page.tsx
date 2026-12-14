@@ -47,14 +47,14 @@ export default function Page() {
           {GLOSSARY.length} terms you meet in Grok Bot, each in a sentence or two.
         </p>
         <nav aria-label="Jump to letter" className="mt-5 flex flex-wrap gap-x-3 gap-y-1 font-display text-[15px] font-semibold">
-          {letters.map((l) => <a key={l} href={`#letter-${l}`} className="no-underline hover:underline">{l}</a>)}
+          {letters.map((l) => <a key={l} href={`#letter-${l}`} data-filter-jump className="no-underline hover:underline">{l}</a>)}
         </nav>
       </ContentHeader>
       <main id="main" className="pb-24 pt-2 md:pb-32">
         <Container>
           <h2 className="visually-hidden">Terms</h2>
           <div className="container-read">
-            <DomFilter placeholder="Search terms…" noun={["term", "terms"]}>
+            <DomFilter placeholder="Search terms…" noun={["term", "terms"]} total={GLOSSARY.length}>
               {letters.map((l) => (
                 <section key={l} id={`letter-${l}`} data-filter-group aria-label={l} className="mt-8">
                   <p aria-hidden="true" className="font-display text-[28px] font-extrabold">{l}</p>

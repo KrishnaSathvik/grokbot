@@ -57,7 +57,7 @@ export interface MarketplaceBot {
   categories: string[];
   /** Listed under "From Grok Bot Team". */
   fromGrokBotTeam: boolean;
-  /** The listing's avatar, in the official shape and colour vocabulary. */
+  /** The listing's avatar, in the official shape and color vocabulary. */
   avatar: { shape: string; color: string };
   /** "Add to Grok Bot" link. */
   addHref: string;

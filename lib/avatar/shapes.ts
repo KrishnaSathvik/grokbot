@@ -270,7 +270,7 @@ export function shapeProfile(shape: AvatarShape): RadialProfile {
   return p;
 }
 
-/** Extra silhouettes owned by animation states (not part of the public shape catalogue). */
+/** Extra silhouettes owned by animation states (not part of the public shape catalog). */
 export const egg = () =>
   normalizeProfile(
     profileFrom((t) => {

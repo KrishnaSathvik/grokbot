@@ -1,6 +1,8 @@
 "use client";
 
-import { useId, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
+
+const STORAGE_KEY = "first-job-checklist";
 
 export interface Criterion {
   title: string;
@@ -11,6 +13,25 @@ export interface Criterion {
 export function FirstJobChecklist({ criteria }: { criteria: Criterion[] }) {
   const [ticked, setTicked] = useState<boolean[]>(() => criteria.map(() => false));
   const base = useId();
+  const loaded = useRef(false);
+
+  // Restore ticks after hydration, then save each change, so a reload keeps them.
+  useEffect(() => {
+    if (!loaded.current) {
+      loaded.current = true;
+      try {
+        const saved = JSON.parse(window.localStorage.getItem(STORAGE_KEY) ?? "null");
+        if (Array.isArray(saved) && saved.length === criteria.length) {
+          // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time restore from storage
+          setTicked(saved.map(Boolean));
+        }
+      } catch {}
+      return;
+    }
+    try {
+      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(ticked));
+    } catch {}
+  }, [ticked, criteria.length]);
   const n = ticked.filter(Boolean).length;
   const verdict =
     n === 0

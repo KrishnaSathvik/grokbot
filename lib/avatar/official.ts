@@ -2,7 +2,7 @@ import type { AvatarAppearance, AvatarColor, AvatarExpression, AvatarShape } fro
 
 /**
  * The official Bot Marketplace describes each listing's avatar with a shape
- * and colour name. These maps translate that vocabulary into this guide's
+ * and color name. These maps translate that vocabulary into this guide's
  * engine. Shapes without an exact counterpart use the nearest procedural
  * silhouette; the result is an approximation, not official artwork.
  */

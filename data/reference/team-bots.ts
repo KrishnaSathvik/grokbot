@@ -168,7 +168,7 @@ export const TEAM_BOTS_DOC: ReferenceDoc = {
             ["Plan", "A Team or Enterprise plan. On The X Subscription, team seats are Premium, Super or Ultra; Plus isn’t available for teams."],
             ["People", "At least one other person on your team."],
             ["Where it runs", "In the cloud. A Bot that runs on your own computer stays personal."],
-            ["Launch status", "Team Bots launched in public beta on Teams and Enterprise plans on September 28, 2026."],
+            ["Launch status", "Team Bots launched in public beta on Team and Enterprise plans on September 28, 2026."],
           ],
         },
       ],

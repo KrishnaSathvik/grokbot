@@ -31,7 +31,7 @@ describe("colour catalogue", () => {
       Blue: "#3b93f0",
       Purple: "#8b5cf6",
       Pink: "#e152b0",
-      Grey: "#a3a3a3",
+      Gray: "#a3a3a3",
       Cream: "#f1efe9",
     });
   });

@@ -48,7 +48,7 @@ const OGS: Og[] = [
     { eyebrow: "Official", title: "Guides & stories", body: "From SpaceXSI." },
     { eyebrow: "Marketplace", title: "Bots to import", body: "Ready-made setups." },
     { eyebrow: "GitHub", title: "Open source", body: "Public repositories." },
-    { eyebrow: "Community", title: "Use cases", body: "Labelled as the poster’s own." },
+    { eyebrow: "Community", title: "Use cases", body: "Labeled as the poster’s own." },
   ] },
   { file: "bots", headline: "Every Marketplace Bot, explained", support: "The apps, routines and skills of each one, and what to check before you add it.", cards: [
     { eyebrow: "Sales", title: "Account Research Desk", body: "Pre-call briefs and account plans." },
@@ -148,7 +148,7 @@ const OGS: Og[] = [
   ] },
   { file: "avatar-system", headline: "The avatar system", support: "One simple shape, two eyes. How every helper gets a face.", cards: [
     { eyebrow: "Body", title: "20 shapes", body: "Circle to egg." },
-    { eyebrow: "Colour", title: "12 colours", body: "Ink to cream." },
+    { eyebrow: "Color", title: "12 colors", body: "Ink to cream." },
     { eyebrow: "Face", title: "16 expressions", body: "Neutral, attentive, surprised…" },
     { eyebrow: "Motion", title: "15 animations", body: "States that show status." },
   ] },

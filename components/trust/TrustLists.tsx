@@ -19,7 +19,6 @@ function Column({ title, items, marker, primary }: { title: string; items: strin
       <ul className="mt-5 list-none p-0">
         {items.map((it) => (
           <li key={it} className="border-t border-rule py-3.5 text-[16px] leading-[1.5]">
-            <span className="visually-hidden">{marker === "check" ? "Hand over: " : "Review: "}</span>
             {it}
           </li>
         ))}

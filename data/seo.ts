@@ -26,12 +26,12 @@ export const PAGE_SEO = {
     "support": "Practical Grok Bot use cases across research, writing, operations, recruiting, travel, and personal admin."
   },
   "/avatar-system": {
-    "title": "Grok Bot Avatar System — Shapes, Colours, Expressions & Animations",
-    "description": "Explore the Grok Bot avatar system: shapes, colours, expressions, state previews, and a live studio showing how the character is customized.",
+    "title": "Grok Bot Avatar System — Shapes, Colors, Expressions & Animations",
+    "description": "Explore the Grok Bot avatar system: shapes, colors, expressions, state previews, and a live studio showing how the character is customized.",
     "ogTitle": "Grok Bot Avatar System",
-    "ogDescription": "Explore Grok Bot’s avatar system: 20 shapes, 12 colours, 16 expressions, and 15 animation states.",
+    "ogDescription": "Explore Grok Bot’s avatar system: 20 shapes, 12 colors, 16 expressions, and 15 animation states.",
     "headline": "Avatar system",
-    "support": "Shapes, colours, expressions and state previews."
+    "support": "Shapes, colors, expressions and state previews."
   },
   "/getting-started": {
     "title": "Getting Started With Grok Bot — What to Say and Your First Week",

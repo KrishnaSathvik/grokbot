@@ -94,7 +94,7 @@ export const TEMPLATES_DOC: ReferenceDoc = {
         },
         {
           type: "p",
-          text: "The official guides site also has a template gallery page that lists 56 ready-made Bots in nine groups: General, Sales, Marketing, Customer Success & Support, Recruiting & People, Operations & Finance, Product, Engineering, and Life & Leverage.",
+          text: "The official guides site also has a template gallery page that sorts ready-made Bots into nine groups: General, Sales, Marketing, Customer Success & Support, Recruiting & People, Operations & Finance, Product, Engineering, and Life & Leverage.",
         },
       ],
     },
@@ -104,13 +104,12 @@ export const TEMPLATES_DOC: ReferenceDoc = {
       blocks: [
         {
           type: "p",
-          text: "The Bot Marketplace at grok.com/marketplace describes itself as ready-made Bots from the Grok Bot team and the people who use it. On December 8, 2026 it held 94 listings. A listing can sit in more than one category, so the counts below add up to more than 94.",
+          text: "The Bot Marketplace at grok.com/marketplace describes itself as ready-made Bots from the Grok Bot team and the people who use it. On December 8, 2026 it held 94 listings, 56 of them from the Grok Bot Team. Some listings sit in more than one category and four have none, so the rows below add up to 98, not 94.",
         },
         {
           type: "table",
           headers: ["Category", "Listings"],
           rows: [
-            ["From Grok Bot Team", "56"],
             ["Marketing", "27"],
             ["Sales", "23"],
             ["Personal", "15"],
@@ -119,6 +118,7 @@ export const TEMPLATES_DOC: ReferenceDoc = {
             ["Design", "6"],
             ["Operations", "5"],
             ["Recruiting & People", "2"],
+            ["No category", "4"],
           ],
         },
         {

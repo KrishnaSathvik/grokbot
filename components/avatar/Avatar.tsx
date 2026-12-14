@@ -20,6 +20,15 @@ export interface AvatarProps {
   procedural?: boolean;
 }
 
+/** True for body colors too pale to show cut-out eyes against a white page. */
+function isLight(hex: string): boolean {
+  const m = /^#([0-9a-f]{6})$/i.exec(hex);
+  if (!m) return false;
+  const n = parseInt(m[1], 16);
+  const [r, g, b] = [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b > 225;
+}
+
 function EffectNode({ e }: { e: Effect }) {
   const o = e.opacity ?? 1;
   switch (e.kind) {
@@ -137,6 +146,24 @@ export function Avatar({ appearance, state = "idle", pose, time, size = 64, clas
         <EffectNode key={`b${i}`} e={e} />
       ))}
       <rect x="0" y="0" width="100" height="100" fill={model.fill} mask={`url(#${maskId})`} />
+      {isLight(model.fill) ? (
+        // A light body would leave white cut-out eyes on a white page. Match the supplied cream artwork instead:
+        // dark eyes and a faint outline.
+        <g transform={model.bodyTransform}>
+          <path d={model.bodyPath} fill="none" stroke="#c9c6bd" strokeWidth={0.6} />
+          {model.eyes.map((e, i) => (
+            <ellipse
+              key={i}
+              cx={e.cx}
+              cy={e.cy}
+              rx={e.rx}
+              ry={e.ry}
+              fill="#0a0a0c"
+              transform={`rotate(${e.rotation} ${e.cx} ${e.cy})`}
+            />
+          ))}
+        </g>
+      ) : null}
       {model.front.map((e, i) => (
         <EffectNode key={`f${i}`} e={e} />
       ))}

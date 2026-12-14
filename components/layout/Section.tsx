@@ -14,17 +14,21 @@ export function Section({
   children,
   className = "",
   labelledBy,
+  filterGroup,
 }: {
   id: string;
   tone?: Tone;
   children: ReactNode;
   className?: string;
   labelledBy?: string;
+  /** Mark as a DomFilter group, hidden when none of its items match. */
+  filterGroup?: boolean;
 }) {
   return (
     <section
       id={id}
       aria-labelledby={labelledBy ?? `${id}-title`}
+      data-filter-group={filterGroup ? "" : undefined}
       className={`section-pad ${toneClass[tone]} ${className}`}
     >
       {children}

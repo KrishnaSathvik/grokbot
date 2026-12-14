@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { DomFilter } from "@/components/directory/DomFilter";
 import {
   WILD_PROJECTS,
   WILD_SECTIONS,
@@ -9,7 +10,11 @@ import {
 
 function WildCard({ project }: { project: WildProject }) {
   return (
-    <article className="border-t border-ink pt-5">
+    <article
+      data-filter-item
+      data-filter-text={`${project.project} ${project.whatItDoes}`.toLowerCase()}
+      className="border-t border-ink pt-5"
+    >
       <h3 className="font-display text-[clamp(1.25rem,2vw,1.5rem)] font-extrabold leading-tight">
         <Link href={`/in-the-wild/${project.slug}`} className="arrow-link no-underline hover:underline">
           {project.project}
@@ -26,7 +31,7 @@ function SectionBlock({ id }: { id: WildSection }) {
   if (!meta || projects.length === 0) return null;
 
   return (
-    <section aria-labelledby={`${id}-title`} className="mt-14 first:mt-0 md:mt-16">
+    <section data-filter-group aria-labelledby={`${id}-title`} className="mt-14 first:mt-0 md:mt-16">
       <h2 id={`${id}-title`} className="text-section">
         {meta.title}
       </h2>
@@ -42,13 +47,14 @@ function SectionBlock({ id }: { id: WildSection }) {
 
 export function WildExplorer() {
   return (
-    <div>
-      <p className="font-display text-[14px] text-muted">
-        {WILD_PROJECTS.length} {WILD_PROJECTS.length === 1 ? "entry" : "entries"}
-      </p>
+    <DomFilter
+      placeholder="Search projects…"
+      noun={["entry", "entries"]}
+      total={WILD_PROJECTS.length}
+    >
       {WILD_SECTIONS.map((s) => (
         <SectionBlock key={s.id} id={s.id} />
       ))}
-    </div>
+    </DomFilter>
   );
 }

@@ -16,7 +16,7 @@ export type JobCadence = "one-off" | "recurring" | "monitoring";
 export type JobOversight = "low" | "review" | "approval";
 
 export interface Job {
-  /** URL-safe id, unique across the catalogue; ready for a future /jobs/[slug] route. */
+  /** URL-safe id, unique across the catalog; ready for a future /jobs/[slug] route. */
   slug: string;
   category: JobCategory;
   title: string;
@@ -123,7 +123,7 @@ export const JOBS: Job[] = [
   j("Technical", "speed-checks", "Speed checks", "Looks at what's running slowly and comes back with a short, readable summary.", "one-off", "low"),
   j("Technical", "trying-to-break-it", "Trying to break it", "Clicks through your product the way an awkward customer would and reports everything that falls over.", "one-off", "low"),
   j("Technical", "quick-mock-ups", "Quick mock-ups", "Turns an idea into something you can click on and sends you the link.", "one-off", "review"),
-  j("Technical", "keeping-jobs-moving", "Keeping jobs moving", "Starts the long-running jobs, watches them, chases whatever gets stuck, and summarises the lot.", "monitoring", "low"),
+  j("Technical", "keeping-jobs-moving", "Keeping jobs moving", "Starts the long-running jobs, watches them, chases whatever gets stuck, and summarizes the lot.", "monitoring", "low"),
   j("Personal", "travel", "Travel", "Compares flights and hotels against your preferences, checks with you, then books and adds it to your calendar.", "one-off", "approval"),
   j("Personal", "flat-hunting", "Flat hunting", "Filters new listings, emails to arrange viewings, and applies for the ones you like.", "monitoring", "approval"),
   j("Personal", "subscriptions", "Subscriptions", "Finds what you're quietly paying for, suggests what to cut, and cancels whatever you approve.", "one-off", "approval"),

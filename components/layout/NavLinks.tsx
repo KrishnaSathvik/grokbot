@@ -42,7 +42,8 @@ export function NavLinks({ groups }: { groups: NavGroup[] }) {
   return (
     <div ref={root} className="flex items-center gap-1">
       {groups.map((g) => {
-        const active = g.pages.some((p) => isCurrentPath(pathname, p.href));
+        // The home page sits under Learn as "Overview", but it shouldn't mark a menu as the current section.
+        const active = pathname !== "/" && g.pages.some((p) => isCurrentPath(pathname, p.href));
         const expanded = open === g.id;
         return (
           <div key={g.id} className="relative">

@@ -75,8 +75,7 @@ export function BotsExplorer({ bots, categories }: { bots: BotCardData[]; catego
                     </Link>
                   </h3>
                   <p className="mt-1 text-[13px] text-muted">
-                    {b.categories.join(" · ")}
-                    {b.fromGrokBotTeam ? " · Grok Bot Team" : ""}
+                    {[...b.categories, b.creator, b.fromGrokBotTeam ? "Grok Bot Team" : ""].filter(Boolean).join(" · ")}
                   </p>
                 </div>
               </div>

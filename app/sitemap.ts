@@ -33,6 +33,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   if (!SITE_INDEXABLE) return [];
   const url = (href: string) => `${SITE_URL}${href === "/" ? "/" : href}`;
 
+  // /search is left out on purpose: it is marked noindex, since its results are just links to the pages listed here.
+
   const pages = NAV_PAGES.map((p) => ({
     url: url(p.href),
     lastModified: lastModified(p.href),
